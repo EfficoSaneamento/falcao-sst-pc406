@@ -11,6 +11,7 @@ https://efficosaneamento.github.io/falcao-sst-pc406/
 - Não coloque aqui planilhas, exportações, tokens ou senhas.
 
 ## Como atualizar
-1. Baixe o app novamente do Experience Builder e substitua `index.html` e `cdn/`.
-2. Em `cdn/<N>/config.json`, troque `"clientId": ""` por `"clientId": "lNYt5AOFsvNkreve"` e apague `web.config`.
+1. Baixe o app novamente do Experience Builder (.zip).
+2. `powershell -ExecutionPolicy Bypass -File .\atualizar-site.ps1 -Zip "<caminho do zip>"`
+   (troca index.html e cdn/, coloca o clientId do login, apaga web.config e mantém a versão anterior).
 3. `git add -A && git commit -m "Atualização" && git push`.

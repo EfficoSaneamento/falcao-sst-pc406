@@ -1,0 +1,56 @@
+/* Ajustes visuais do Falcão SST (aplicados por cima do widget falcao-operacional, que não tem fonte aqui).
+   Carregado pelo index.html; o atualizar-site.ps1 reinsere o <link> a cada novo download.
+   Prefixo "html body .fo-app" para vencer o CSS do widget, que é injetado depois. */
+
+/* 1. Cabeçalho compacto: marca numa faixa baixa + abas finas */
+html body .fo-app .fo-brand { min-height: 0; padding: 10px 24px; gap: 16px; }
+html body .fo-app .fo-brand > img:first-child { width: 150px; max-height: 46px; }
+html body .fo-app .fo-brand > img:nth-of-type(2) { width: 40px; height: 46px; }
+html body .fo-app .fo-brand > span { height: 32px; }
+html body .fo-app .fo-brand b { font-size: 20px; }
+html body .fo-app .fo-brand small { font-size: 12px; letter-spacing: 1px; }
+
+html body .fo-app .fo-header nav { padding: 0 16px; gap: 2px; background: #1f3b4d; }
+html body .fo-app .fo-header nav button {
+  flex: 0 1 auto; min-width: 0; min-height: 44px; padding: 0 18px;
+  background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0;
+  color: #d5e0e3; font-size: 14px; font-weight: 600;
+}
+html body .fo-app .fo-header nav button:hover { color: #fff; background: rgba(255, 255, 255, .06); }
+html body .fo-app .fo-header nav button[aria-current=page] { background: transparent; color: #fff; border-bottom-color: #bfd49c; }
+html body .fo-app .fo-header nav span { display: none; }
+
+/* 2. Nota repetida no canto do cabeçalho: o cartão grande já mostra */
+html body .fo-app .fo-header-score { display: none; }
+
+/* 4. Filtros numa linha baixa */
+html body .fo-app .fo-filters { padding: 10px 14px; gap: 12px; margin-bottom: 14px; align-items: end; }
+html body .fo-app .fo-filters label { font-size: 12px; gap: 3px; min-width: 130px; }
+html body .fo-app .fo-filters input, html body .fo-app .fo-filters select { padding: 6px 8px; }
+html body .fo-app .fx-periodo { display: flex; gap: 6px; flex-wrap: wrap; margin: -4px 0 14px; }
+html body .fo-app .fx-periodo button { font-size: 13px; padding: 5px 12px; border-radius: 999px; }
+html body .fo-app .fx-periodo button[aria-pressed=true] { background: #1f3b4d; color: #fff; border-color: #1f3b4d; }
+
+/* 5. Cartões lisos: o número em destaque, sem faixas diagonais */
+html body .fo-app .fo-score-hero { background: #1f3b4d; border-left: 6px solid #687b58; }
+html body .fo-app .fo-kpi { background: #fff; border-top: 3px solid #687b58; box-shadow: none; }
+html body .fo-app .fo-kpi.accent { background: #1f3b4d; border-top-color: #bfd49c; }
+html body .fo-app .fo-panel > h2 { background: #1f3b4d; font-size: 16px; }
+
+/* 3. Explicação do que falta para a nota */
+html body .fo-app .fx-falta { margin-top: 6px; font-size: 13px; line-height: 1.4; color: #e8efe9; }
+html body .fo-app .fx-falta b { color: #fff; }
+
+/* 7. Nota técnica vira um "ⓘ" */
+html body .fo-app .fx-info { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #627a79; cursor: help; margin-top: 8px; }
+html body .fo-app .fx-info::before { content: "ⓘ"; font-size: 15px; }
+
+/* Aviso de homologação mais discreto (continua visível) */
+html body .fo-app .fo-notice { font-size: 13px; padding: 6px 12px; margin-bottom: 14px; }
+
+@media (max-width: 760px) {
+  html body .fo-app .fo-brand { padding: 8px 12px; }
+  html body .fo-app .fo-brand > img:first-child { width: 110px; }
+  html body .fo-app .fo-header nav { overflow-x: auto; padding: 0 6px; }
+  html body .fo-app .fo-header nav button { padding: 0 12px; white-space: nowrap; font-size: 13px; }
+}
