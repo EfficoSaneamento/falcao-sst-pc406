@@ -1,0 +1,87 @@
+{
+  "page": "overview",
+  "portalUrl": "https://efficoutilities.maps.arcgis.com",
+  "security": {
+    "scopedItemId": null,
+    "readGroupIds": [],
+    "editGroupIds": [],
+    "serverIsolationVerified": false,
+    "verificationEvidence": null,
+    "sourceMode": "authenticatedFiltered"
+  },
+  "scoreFields": {},
+  "trafficRules": null,
+  "scoring": {
+    "aggregation": "monthlyMeans",
+    "fieldIncludesSstAndPenalties": true,
+    "requireAllBaseComponents": true,
+    "excludeMissingMonths": true,
+    "corporateWeight": "equalContracts",
+    "recognitionBasis": "periodConsolidated",
+    "maximum": null
+  },
+  "contract": {
+    "pc": "403",
+    "name": "PC 403 - MODELAGEM SABESP",
+    "globalId": null,
+    "director": "Cintia Yuri Matsuguma Rossi",
+    "manager": "Natalia de Jesus Ferreira Cunha",
+    "sourceId": "10403"
+  },
+  "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+  "surveyIntegration": {
+    "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+    "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+    "rootKeyField": "id_pc",
+    "rootReadonlyVerified": true,
+    "editContractModeVerified": false
+  },
+  "deadlinePolicy": {
+    "days": "calendar",
+    "startField": "data_ocorreica",
+    "approved": true,
+    "source": "Confirmado pelo usuÃ¡rio em 23/11/2026"
+  },
+  "monitoring": {
+    "intervalMs": 30000,
+    "reconcileMs": 300000,
+    "focusMs": 20000,
+    "overviewMs": 10000,
+    "transitionMs": 2500,
+    "alertMs": 5000,
+    "zoom": 16,
+    "animations": true,
+    "sound": false,
+    "photos": false
+  },
+  "risk": {
+    "version": "IRA experimental 1.0",
+    "weights": [
+      0.3,
+      0.15,
+      0.2,
+      0.15,
+      0.1,
+      0.1
+    ],
+    "thresholds": [
+      25,
+      50,
+      75
+    ],
+    "severity": {
+      "desvio": 1,
+      "incidente": 3,
+      "acidente": 8,
+      "fatalidade": 10
+    },
+    "minInspections": 3,
+    "frequencySaturation": 5,
+    "horizonDays": 30
+  },
+  "map": {
+    "basemap": "gray-vector",
+    "referenceExtent": null,
+    "operationalExtent": null
+  }
+}

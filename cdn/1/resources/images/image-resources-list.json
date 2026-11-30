@@ -1,0 +1,50 @@
+{
+  "1753818760510": {
+    "originalName": "logo_effico.png",
+    "fileName": "1753818760510.png",
+    "size": 9045,
+    "url": "${appResourceUrl}/images/widget_7/1753818760510.png",
+    "created": 1753818760510,
+    "resourcesPrefix": "images/widget_7",
+    "referredIds": [],
+    "originId": "1753818760510",
+    "fileFormat": "image/png",
+    "originalWidth": 1080,
+    "originalHeight": 288
+  },
+  "1780407483346": {
+    "originalName": "Effico Saneamento (verde espinafre).png.png",
+    "fileName": "1780407483346.png",
+    "size": 44812,
+    "url": "${appResourceUrl}/images/widget_7/1780407483346.png",
+    "created": 1780407483346,
+    "resourcesPrefix": "images/widget_7",
+    "referredIds": [],
+    "originId": "1780407483346",
+    "fileFormat": "image/png",
+    "originalWidth": 3091,
+    "originalHeight": 800
+  },
+  "1780407513511": {
+    "file": {},
+    "fileName": "1780407513511.jpeg",
+    "url": "${appResourceUrl}/images/templates/1780407513511.jpeg",
+    "referredIds": [],
+    "fileFormat": "image/jpeg",
+    "originId": "1780407483346",
+    "resourcesPrefix": "images/templates"
+  },
+  "1780929434491": {
+    "originalName": "Effico Saneamento (cinza elefante).png.png",
+    "fileName": "1780929434491.png",
+    "size": 44406,
+    "url": "${appResourceUrl}/images/widget_7/1780929434491.png",
+    "created": 1780929434491,
+    "resourcesPrefix": "images/widget_7",
+    "referredIds": [],
+    "originId": "1780929434491",
+    "fileFormat": "image/png",
+    "originalWidth": 3091,
+    "originalHeight": 800
+  }
+}

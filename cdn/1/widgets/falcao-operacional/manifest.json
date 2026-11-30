@@ -1,0 +1,21 @@
+{
+  "name": "falcao-operacional",
+  "label": "Falcão SST | Operacional",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "EFFICO",
+  "description": "Gestão operacional por contrato, com acesso ArcGIS restrito e componentes compartilhados.",
+  "properties": {
+    "notShareDynamicModules": true,
+    "hasSettingPage": false
+  },
+  "translatedLocales": [
+    "pt-br",
+    "en"
+  ],
+  "defaultSize": {
+    "width": 1200,
+    "height": 800
+  }
+}
