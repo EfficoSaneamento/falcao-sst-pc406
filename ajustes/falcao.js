@@ -25,9 +25,12 @@
 
   function atalhosPeriodo(filtros) {
     var datas = filtros.querySelectorAll('input[type=date]');
-    if (datas.length < 2) return;
     var barra = filtros.previousElementSibling;
-    if (!barra || !barra.classList.contains('fx-periodo')) {
+    if (barra && !barra.classList.contains('fx-periodo')) barra = null;
+    // só onde os filtros estão na tela (o Monitoramento tem filtros ocultos)
+    var visivel = datas.length >= 2 && filtros.getClientRects().length > 0 && !filtros.closest('.fo-monitor');
+    if (!visivel) { if (barra) barra.remove(); return; }
+    if (!barra) {
       if (filtros.parentNode.querySelector('.fo-quick')) return; // a página já tem atalhos próprios
       barra = document.createElement('div');
       barra.className = 'fx-periodo';
@@ -93,6 +96,11 @@
     document.querySelectorAll('.fo-app').forEach(function (app) {
       try {
         app.querySelectorAll('.fo-filters').forEach(atalhosPeriodo);
+        // barra que perdeu o filtro ao lado (a tela foi redesenhada)
+        app.querySelectorAll('.fx-periodo').forEach(function (b) {
+          var f = b.nextElementSibling;
+          if (!f || !f.classList.contains('fo-filters')) b.remove();
+        });
         explicarNota(app);
         notaTecnica(app);
       } catch (e) { if (window.console) console.warn('falcao ajustes', e); }
@@ -100,6 +108,6 @@
   }
   new MutationObserver(function () {
     if (!agendado) { agendado = true; requestAnimationFrame(rodar); }
-  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value'] });
+  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'style', 'class', 'hidden'] });
   document.addEventListener('change', function () { requestAnimationFrame(rodar); }, true);
 })();
