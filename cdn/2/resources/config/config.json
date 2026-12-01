@@ -283,7 +283,7 @@
   "widgets": {
     "widget_oper_overview": {
       "id": "widget_oper_overview",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Visão Geral",
       "config": {
@@ -298,15 +298,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -372,12 +378,18 @@
           "referenceExtent": null,
           "operationalExtent": null
         },
-        "_defaultstr": "{\"page\":\"overview\",\"portalUrl\":\"https://efficoutilities.maps.arcgis.com\",\"security\":{\"scopedItemId\":null,\"readGroupIds\":[],\"editGroupIds\":[],\"serverIsolationVerified\":false,\"verificationEvidence\":null,\"sourceMode\":\"authenticatedFiltered\"},\"scoreFields\":{},\"trafficRules\":null,\"scoring\":{\"aggregation\":\"monthlyMeans\",\"fieldIncludesSstAndPenalties\":true,\"requireAllBaseComponents\":true,\"excludeMissingMonths\":true,\"corporateWeight\":\"equalContracts\",\"recognitionBasis\":\"periodConsolidated\",\"maximum\":null},\"contract\":{\"pc\":\"406\",\"name\":\"PC 406 - CPM GLOBAL AQUA\",\"globalId\":null,\"director\":\"\",\"manager\":\"\",\"sourceId\":\"10406\"},\"sourceReferenceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"surveyIntegration\":{\"formItemId\":\"4510fd444b534dac81680fdf9fedc8c0\",\"serviceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"rootKeyField\":\"id_pc\",\"rootReadonlyVerified\":true,\"editContractModeVerified\":false},\"deadlinePolicy\":{\"days\":\"calendar\",\"startField\":\"data_ocorreica\",\"approved\":true,\"source\":\"Confirmado pelo usuário em 23/11/2026\"},\"monitoring\":{\"intervalMs\":30000,\"reconcileMs\":300000,\"focusMs\":20000,\"overviewMs\":10000,\"transitionMs\":2500,\"alertMs\":5000,\"zoom\":16,\"animations\":true,\"sound\":false,\"photos\":false},\"risk\":{\"version\":\"IRA experimental 1.0\",\"weights\":[0.3,0.15,0.2,0.15,0.1,0.1],\"thresholds\":[25,50,75],\"severity\":{\"desvio\":1,\"incidente\":3,\"acidente\":8,\"fatalidade\":10},\"minInspections\":3,\"frequencySaturation\":5,\"horizonDays\":30},\"map\":{\"basemap\":\"gray-vector\",\"referenceExtent\":null,\"operationalExtent\":null}}"
+        "_defaultstr": "{\"page\":\"overview\",\"portalUrl\":\"https://efficoutilities.maps.arcgis.com\",\"security\":{\"scopedItemId\":null,\"readGroupIds\":[],\"editGroupIds\":[],\"serverIsolationVerified\":false,\"verificationEvidence\":null,\"sourceMode\":\"authenticatedFiltered\"},\"scoreFields\":{},\"trafficRules\":{\"yellow\":1000,\"green\":2000},\"scoring\":{\"aggregation\":\"monthly\",\"fieldIncludesSstAndPenalties\":true,\"requireAllBaseComponents\":true,\"excludeMissingMonths\":true,\"corporateWeight\":\"equalContracts\",\"recognitionBasis\":\"periodConsolidated\",\"maximum\":2300,\"methodology\":\"institutional-arcade\",\"competencePolicy\":\"explicit-most-recent\",\"minimum\":-10000},\"contract\":{\"pc\":\"406\",\"name\":\"PC 406 - CPM GLOBAL AQUA\",\"globalId\":null,\"director\":\"\",\"manager\":\"\",\"sourceId\":\"10406\"},\"sourceReferenceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"surveyIntegration\":{\"formItemId\":\"4510fd444b534dac81680fdf9fedc8c0\",\"serviceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"rootKeyField\":\"id_pc\",\"rootReadonlyVerified\":true,\"editContractModeVerified\":false},\"deadlinePolicy\":{\"days\":\"calendar\",\"startField\":\"data_ocorreica\",\"approved\":true,\"source\":\"Confirmado pelo usuário em 23/11/2026\"},\"monitoring\":{\"intervalMs\":30000,\"reconcileMs\":300000,\"focusMs\":20000,\"overviewMs\":10000,\"transitionMs\":2500,\"alertMs\":5000,\"zoom\":16,\"animations\":true,\"sound\":false,\"photos\":false},\"risk\":{\"version\":\"IRA experimental 1.0\",\"weights\":[0.3,0.15,0.2,0.15,0.1,0.1],\"thresholds\":[25,50,75],\"severity\":{\"desvio\":1,\"incidente\":3,\"acidente\":8,\"fatalidade\":10},\"minInspections\":3,\"frequencySaturation\":5,\"horizonDays\":30},\"map\":{\"basemap\":\"gray-vector\",\"referenceExtent\":null,\"operationalExtent\":null},\"prediction\":{\"model\":\"MPBF\",\"version\":\"2.0\",\"horizonDays\":30},\"centralRefresh\":true}",
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     },
     "widget_oper_documents": {
       "id": "widget_oper_documents",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Análise Documental",
       "config": {
@@ -392,15 +404,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -465,12 +483,18 @@
           "basemap": "gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
-        }
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     },
     "widget_oper_events": {
       "id": "widget_oper_events",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Eventos Registrados",
       "config": {
@@ -485,15 +509,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -558,12 +588,18 @@
           "basemap": "gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
-        }
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     },
     "widget_oper_inspections": {
       "id": "widget_oper_inspections",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Inspeções e Ocorrências",
       "config": {
@@ -578,15 +614,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -651,12 +693,18 @@
           "basemap": "gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
-        }
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     },
     "widget_oper_indicators": {
       "id": "widget_oper_indicators",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Indicadores SST",
       "config": {
@@ -671,15 +719,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -744,12 +798,18 @@
           "basemap": "gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
-        }
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     },
     "widget_oper_monitoring": {
       "id": "widget_oper_monitoring",
-      "uri": "widgets/falcao-operacional/",
+      "uri": "widgets/falcao-pc406/",
       "version": "1.0.0",
       "label": "Monitoramento",
       "config": {
@@ -764,15 +824,21 @@
           "sourceMode": "authenticatedFiltered"
         },
         "scoreFields": {},
-        "trafficRules": null,
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
         "scoring": {
-          "aggregation": "monthlyMeans",
+          "aggregation": "monthly",
           "fieldIncludesSstAndPenalties": true,
           "requireAllBaseComponents": true,
           "excludeMissingMonths": true,
           "corporateWeight": "equalContracts",
           "recognitionBasis": "periodConsolidated",
-          "maximum": null
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
         },
         "contract": {
           "pc": "406",
@@ -834,10 +900,16 @@
           "horizonDays": 30
         },
         "map": {
-          "basemap": "dark-gray-vector",
+          "basemap": "gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
-        }
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
       }
     }
   },
@@ -957,14 +1029,7 @@
     "executiveSourceItemId": "70a2372886b7401ea9aac2ed34452615",
     "name": "Falcão SST | PC 406",
     "operationalContractPc": "406",
-    "operationalSourceId": "10406",
-    "isWebTier": false,
-    "clientId": "lNYt5AOFsvNkreve",
-    "express": false,
-    "title": "Falcão SST | PC 406",
-    "description": "Gestão operacional de inspeções, ocorrências e tratativas do PC 406.",
-    "type": "Web Experience",
-    "thumbnail": null
+    "operationalSourceId": "10406"
   },
   "timestamp": 1795791888355,
   "sharedThemeVariables": {
@@ -1197,6 +1262,5 @@
   "mainLocale": "pt-br",
   "permission": {
     "restrictions": []
-  },
-  "publishTimestamp": 1795801510860
+  }
 }

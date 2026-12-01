@@ -13020,6 +13020,36 @@
     "group": 7
   },
   {
+    "name": "falcao-lab403",
+    "manifest": {
+      "name": "falcao-lab403",
+      "label": "Falcão SST | Laboratório 403",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "EFFICO",
+      "description": "Gestão operacional por contrato, com acesso ArcGIS restrito e componentes compartilhados.",
+      "properties": {
+        "notShareDynamicModules": true,
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "pt-br",
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/falcao-lab403/",
+    "icon": "widgets/falcao-lab403/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
     "name": "falcao-operacional",
     "manifest": {
       "name": "falcao-operacional",
@@ -13046,6 +13076,36 @@
     "i18nDescription": {},
     "uri": "widgets/falcao-operacional/",
     "icon": "widgets/falcao-operacional/icon.svg",
+    "order": 700,
+    "group": 7
+  },
+  {
+    "name": "falcao-pc406",
+    "manifest": {
+      "name": "falcao-pc406",
+      "label": "Falcão SST | PC 406",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "EFFICO",
+      "description": "Gestão operacional por contrato, com acesso ArcGIS restrito e componentes compartilhados.",
+      "properties": {
+        "notShareDynamicModules": true,
+        "hasSettingPage": false
+      },
+      "translatedLocales": [
+        "pt-br",
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "i18nLabel": {},
+    "i18nDescription": {},
+    "uri": "widgets/falcao-pc406/",
+    "icon": "widgets/falcao-pc406/icon.svg",
     "order": 700,
     "group": 7
   }

@@ -41,17 +41,8 @@ foreach ($c in $cfgs) {
   $txt = [IO.File]::ReadAllText($c.FullName)
   $novo = [regex]::Replace($txt, '"clientId":\s*"[^"]*"', '"clientId": "' + $clientId + '"')
   if ($novo -ne $txt) { [IO.File]::WriteAllText($c.FullName, $novo, (New-Object Text.UTF8Encoding($false))); Write-Host "clientId ajustado em $($c.FullName.Substring($site.Length + 1))" }
-  # mapa base escuro só na central de Monitoramento (combina com a moldura da TV)
-  $txt = [IO.File]::ReadAllText($c.FullName)
-  $i = $txt.IndexOf('"widget_oper_monitoring": {')
-  $j = if ($i -ge 0) { $txt.IndexOf('"basemap": "gray-vector"', $i) } else { -1 }
-  if ($j -ge 0) {
-    $txt = $txt.Substring(0, $j) + '"basemap": "dark-gray-vector"' + $txt.Substring($j + '"basemap": "gray-vector"'.Length)
-    [IO.File]::WriteAllText($c.FullName, $txt, (New-Object Text.UTF8Encoding($false)))
-    Write-Host 'Mapa escuro aplicado no Monitoramento'
-  }
 }
-# ajustes visuais (ajustes/falcao.css e .js) ficam fora do pacote: reinsere no index.html novo
+# aviso sonoro do Monitoramento (ajustes/falcao.js + .css) fica fora do pacote: reinsere no index.html novo
 $idx = Join-Path $site 'index.html'
 $h = [IO.File]::ReadAllText($idx)
 if ($h -notmatch 'ajustes/falcao\.css') {
@@ -59,7 +50,7 @@ if ($h -notmatch 'ajustes/falcao\.css') {
   $h = $h.Replace('</head>', "<link rel=`"stylesheet`" href=`"../../ajustes/falcao.css?v=$v`"></head>")
   $h = $h.Replace('</body>', "<script src=`"../../ajustes/falcao.js?v=$v`" defer></script></body>")
   [IO.File]::WriteAllText($idx, $h, (New-Object Text.UTF8Encoding($false)))
-  Write-Host 'Ajustes visuais reinseridos no index.html'
+  Write-Host 'Aviso sonoro reinserido no index.html'
 }
 if (-not (Test-Path (Join-Path $site '.nojekyll'))) { New-Item (Join-Path $site '.nojekyll') -ItemType File | Out-Null }
 Remove-Item $tmp -Recurse -Force

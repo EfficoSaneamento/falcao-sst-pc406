@@ -1,99 +1,14 @@
-/* Ajustes de comportamento do Falcão SST, por cima do widget falcao-operacional (sem fonte aqui).
-   - Atalhos de período (Este mês / 3 meses / 12 meses / Ano) acima dos filtros
-   - "Sem avaliação" explica quais bases faltam
-   - Nota técnica dos componentes vira um "ⓘ" com o texto no passar do mouse
-   - Acabamento: datas num formato só, ícones desenhados, tabelas, "de 300", painéis técnicos recolhidos
-   Tudo é idempotente: roda de novo a cada mudança da tela (MutationObserver). */
+/* Aviso sonoro da central de Monitoramento do Falcão SST (por cima do widget, sem mexer no visual dele).
+   - Botão "Ativar aviso sonoro" na faixa de situação do Monitoramento
+   - Sino (ajustes/sons/alerta-sino.mp3) quando chega acidente, fatalidade ou paralisação; "plim" quando é resolvido
+   - Cartão de aviso com o tipo, a hora e a descrição do caso
+   Carregado pelo index.html; o atualizar-site.ps1 reinsere a cada novo download. */
 (function () {
   'use strict';
-  // pasta deste script (ajustes/), para achar os sons; a página usa <base href="./cdn/1/">
+  // pasta deste script (ajustes/), para achar o som; a página usa <base href="./cdn/N/">
   var PASTA = (document.currentScript && document.currentScript.src) || '';
   if (!PASTA) { try { PASTA = new URL('../../ajustes/falcao.js', document.baseURI).href; } catch (e) { PASTA = ''; } }
   function noAjuste(caminho) { try { return new URL(caminho, PASTA).href; } catch (e) { return '../../ajustes/' + caminho; } }
-  var pad = function (n) { return String(n).padStart(2, '0'); };
-  var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
-
-  // define o valor de um input controlado pelo React e avisa o React
-  function setValor(input, valor) {
-    var set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
-    set.call(input, valor);
-    input.dispatchEvent(new Event('input', { bubbles: true }));
-    input.dispatchEvent(new Event('change', { bubbles: true }));
-  }
-
-  var PERIODOS = [
-    ['Este mês', function (h) { return [new Date(h.getFullYear(), h.getMonth(), 1), new Date(h.getFullYear(), h.getMonth() + 1, 0)]; }],
-    ['3 meses', function (h) { return [new Date(h.getFullYear(), h.getMonth() - 2, 1), new Date(h.getFullYear(), h.getMonth() + 1, 0)]; }],
-    ['12 meses', function (h) { return [new Date(h.getFullYear(), h.getMonth() - 11, 1), new Date(h.getFullYear(), h.getMonth() + 1, 0)]; }],
-    ['Ano', function (h) { return [new Date(h.getFullYear(), 0, 1), new Date(h.getFullYear(), 11, 31)]; }]
-  ];
-
-  function atalhosPeriodo(filtros) {
-    var datas = filtros.querySelectorAll('input[type=date]');
-    var barra = filtros.previousElementSibling;
-    if (barra && !barra.classList.contains('fx-periodo')) barra = null;
-    // só onde os filtros estão na tela (o Monitoramento tem filtros ocultos)
-    var visivel = datas.length >= 2 && filtros.getClientRects().length > 0 && !filtros.closest('.fo-monitor');
-    if (!visivel) { if (barra) barra.remove(); return; }
-    if (!barra) {
-      if (filtros.parentNode.querySelector('.fo-quick')) return; // a página já tem atalhos próprios
-      barra = document.createElement('div');
-      barra.className = 'fx-periodo';
-      barra.setAttribute('role', 'group');
-      barra.setAttribute('aria-label', 'Atalhos de período');
-      PERIODOS.forEach(function (p) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.textContent = p[0];
-        b.addEventListener('click', function () {
-          var ds = filtros.querySelectorAll('input[type=date]');
-          var r = p[1](new Date());
-          setValor(ds[0], iso(r[0]));
-          setValor(ds[1], iso(r[1]));
-        });
-        barra.appendChild(b);
-      });
-      filtros.parentNode.insertBefore(barra, filtros);
-    }
-    // marca o atalho que corresponde às datas atuais
-    var de = datas[0].value, ate = datas[1].value, hoje = new Date();
-    Array.prototype.forEach.call(barra.children, function (b, i) {
-      var r = PERIODOS[i][1](hoje);
-      var ativo = iso(r[0]) === de && iso(r[1]) === ate;
-      if (b.getAttribute('aria-pressed') !== String(ativo)) b.setAttribute('aria-pressed', String(ativo));
-    });
-  }
-
-  function vazio(t) { return /^[\s—–-]*$/.test(t || ''); }
-
-  function explicarNota(app) {
-    var hero = app.querySelector('.fo-score-hero');
-    var comp = app.querySelector('.fo-components');
-    if (!hero || !comp) return;
-    var sem = /sem avalia/i.test(hero.textContent);
-    var falta = hero.querySelector('.fx-falta');
-    if (!sem) { if (falta) falta.remove(); return; }
-    var nomes = [];
-    comp.querySelectorAll('.fo-kpi').forEach(function (k) {
-      var s = k.querySelector('strong'), n = k.querySelector('small');
-      if (n && (!s || vazio(s.textContent))) nomes.push(n.textContent.trim());
-    });
-    var texto = nomes.length
-      ? 'Faltam dados no período para: <b>' + nomes.join(', ') + '</b>. A nota só é calculada com todas as bases.'
-      : 'Ainda não há registros suficientes no período para calcular a nota.';
-    if (!falta) { falta = document.createElement('p'); falta.className = 'fx-falta'; hero.appendChild(falta); }
-    if (falta.innerHTML !== texto) falta.innerHTML = texto;
-  }
-
-  function notaTecnica(app) {
-    app.querySelectorAll('.fo-components > p:not(.fx-info)').forEach(function (p) {
-      var t = p.textContent.trim();
-      if (!t) return;
-      p.classList.add('fx-info');
-      p.title = t;
-      p.textContent = 'Como os componentes são calculados';
-    });
-  }
 
   /* ---------- Alarme sonoro do Monitoramento ----------
      O widget marca a central com .fo-monitor-alert quando chega situação crítica nova ou reaberta
@@ -363,175 +278,14 @@
   // qualquer clique na página já libera o áudio se o alarme estiver ligado
   document.addEventListener('pointerdown', function () { if (somLigado) audio(); }, true);
 
-  /* ---------- Acabamento visual (ver falcao.css) ---------- */
-  function attr(el, nome, valor) {
-    if (valor == null) { if (el.hasAttribute(nome)) el.removeAttribute(nome); }
-    else if (el.getAttribute(nome) !== valor) el.setAttribute(nome, valor);
-  }
-
-  // rótulos que confundiam (os contadores do Monitoramento só contam o que está pendente)
-  var ROTULOS = {
-    'Acidentes / paralisações / fatalidades': 'Pendentes: acidentes / paralisações / fatalidades',
-    'Críticas / a verificar': 'Críticas pendentes / a verificar'
-  };
-  // códigos provisórios das listas do Survey123 (frente_a, tecnico_sst_b...) em forma legível
-  var CODIGOS = { frente: 'Frente', tecnico_sst: 'Técnico SST', tecnico: 'Técnico', encarregado: 'Encarregado', gestor: 'Gestor', diretor: 'Diretor' };
-  var RX_CODIGO = /^(frente|tecnico_sst|tecnico|encarregado|gestor|diretor)_([a-z0-9]{1,3})$/i;
-  var MESES = 'jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez';
-  var RX_MES = new RegExp('\\b(' + MESES + ')\\/(\\d{2})\\b', 'g');
-  var RX_GLIFO = /^([●◆†■✓])\s+/;
-
-  function marcaDe(resto, glifo) {
-    var t = resto.toLowerCase();
-    if (/^sem ocorr/.test(t)) return 'sem';
-    if (/^desvio/.test(t)) return 'desvio';
-    if (/^incidente/.test(t)) return 'incidente';
-    if (/^acidente/.test(t)) return 'acidente';
-    if (/^fatalidade/.test(t)) return 'fatal';
-    if (/^paralisa/.test(t)) return 'paral';
-    return { '✓': 'ok', '†': 'fatal', '■': 'paral', '◆': 'acidente' }[glifo] || 'sem';
-  }
-
-  // datas num formato só (01/12/2026 11:08 · nov/2026), ícones de texto viram marcadores, códigos legíveis
-  function textos(app) {
-    var w = document.createTreeWalker(app, NodeFilter.SHOW_TEXT), n, lista = [];
-    while ((n = w.nextNode())) lista.push(n);
-    lista.forEach(function (n) {
-      var p = n.parentNode;
-      if (!p || p.closest('.fx-aviso, script, style, textarea, .fo-map-symbol')) return;
-      var v = n.nodeValue, nv = v;
-      if (!nv || !/\S/.test(nv)) return;
-      nv = nv.replace(/\b(\d{2})\/(\d{2})\/(\d{2}) às (\d{2}):(\d{2})\b/g, '$1/$2/20$3 $4:$5')
-        .replace(/\b(\d{2})\/(\d{2})\/(\d{2})\b(?![\/\d])/g, '$1/$2/20$3')
-        .replace(RX_MES, '$1/20$2');
-      var limpo = nv.trim();
-      if (ROTULOS[limpo]) nv = ROTULOS[limpo];
-      var m = RX_CODIGO.exec(limpo);
-      if (m) nv = CODIGOS[m[1].toLowerCase()] + ' ' + m[2].toUpperCase();
-      var g = RX_GLIFO.exec(nv);
-      if (g && p.firstChild === n && !p.closest('.fo-tv-confirmation')) {
-        nv = nv.slice(g[0].length);
-        if (p.tagName !== 'OPTION') attr(p, 'data-fx-tag', marcaDe(nv, g[1]));
-      }
-      if (nv !== v) n.nodeValue = nv;
-    });
-  }
-
-  // símbolos do mapa (✓ ■ † ! •) → ícones desenhados pelo CSS
-  var ICONES = { '✓': 'ok', '■': 'paral', '†': 'fatal', '!': 'alerta', '•': 'ponto' };
-  function icones(app) {
-    app.querySelectorAll('.fo-map-symbol').forEach(function (b) {
-      attr(b, 'data-fx-ic', ICONES[b.textContent.trim()] || null);
-    });
-  }
-
-  // tabelas: colunas numéricas à direita; situação com ponto colorido
-  var RX_NUM = /^[−-]?\d[\d.]*(,\d+)?\s*%?$/;
-  function situacao(t) {
-    t = t.trim().toLowerCase();
-    if (/^(conclu[ií]d[oa]|atendid[oa]|no prazo|resolvid[oa]|100% atendida)$/.test(t)) return 'ok';
-    if (/^(pendente|em andamento|abert[oa]|a verificar|atendimento a verificar)$/.test(t)) return 'pend';
-    if (/^(vencid[oa]|atrasad[oa]|fora do prazo)$/.test(t)) return 'venc';
-    return null;
-  }
-  function tabelas(app) {
-    app.querySelectorAll('table').forEach(function (tb) {
-      var linhas = Array.prototype.slice.call(tb.querySelectorAll('tbody tr'));
-      var cab = tb.querySelector('thead tr') || tb.querySelector('tr');
-      var ths = cab ? cab.querySelectorAll('th') : [];
-      var nCol = Math.max(ths.length, linhas.reduce(function (a, r) { return Math.max(a, r.cells.length); }, 0));
-      for (var i = 0; i < nCol; i++) {
-        var cel = linhas.map(function (r) { return r.cells[i]; }).filter(Boolean);
-        var cheias = cel.filter(function (c) { return !vazio(c.textContent); });
-        var num = cheias.length > 0 && cheias.every(function (c) { return RX_NUM.test(c.textContent.trim()); });
-        cel.forEach(function (c) { attr(c, 'data-fx-num', num ? '' : null); });
-        if (ths[i]) attr(ths[i], 'data-fx-num', num ? '' : null);
-      }
-    });
-    app.querySelectorAll('td, .fo-fields dd').forEach(function (c) {
-      var so = c.children.length === 0;
-      attr(c, 'data-fx-st', so ? situacao(c.textContent) : null);
-    });
-  }
-
-  // nota consolidada "de N": usa scoring.maximum da configuração (metodologia nova = 2300);
-  // sem máximo configurado vale a regra antiga (soma de 3 bases de 0 a 100 = 300). Cartões sem dado explicam.
-  var notaMax = null;
-  function lerNotaMax() {
-    if (notaMax !== null) return;
-    notaMax = '';
-    configFalcao().then(function (c) {
-      var m = c.scoring && c.scoring.maximum;
-      notaMax = typeof m === 'number' && m > 0 ? m.toLocaleString('pt-BR') : '300';
-      agendar();
-    }).catch(function () { notaMax = null; });
-  }
-  function cartoes(app) {
-    lerNotaMax();
-    app.querySelectorAll('.fo-score-hero > strong').forEach(function (s) {
-      attr(s, 'data-fx-max', notaMax && RX_NUM.test(s.textContent.trim()) ? notaMax : null);
-    });
-    app.querySelectorAll('.fo-kpi > strong').forEach(function (s) {
-      var v = vazio(s.textContent);
-      attr(s, 'data-fx-vazio', v ? '' : null);
-      if (v) s.title = 'Sem dados no período'; else if (s.title === 'Sem dados no período') s.removeAttribute('title');
-    });
-  }
-
-  // Indicadores: fundamentação estatística e auditoria ficam recolhidas ("detalhes técnicos")
-  var RX_TECNICO = /fundamenta[çc][ãa]o estat|auditoria hist/i;
-  var abertos = {};
-  function tecnicos(app) {
-    app.querySelectorAll('.fo-panel > h2').forEach(function (h) {
-      var titulo = h.textContent.trim();
-      if (!RX_TECNICO.test(titulo)) return;
-      var painel = h.parentNode;
-      if (!painel.classList.contains('fx-recolhivel')) {
-        painel.classList.add('fx-recolhivel');
-        painel.classList.toggle('fx-fechado', !abertos[titulo]);
-      }
-      if (!h.dataset.fxRec) {
-        h.dataset.fxRec = '1';
-        h.setAttribute('role', 'button');
-        h.tabIndex = 0;
-        var alternar = function () {
-          var fechado = painel.classList.toggle('fx-fechado');
-          abertos[titulo] = !fechado;
-          h.setAttribute('aria-expanded', String(!fechado));
-          h.title = fechado ? 'Detalhes técnicos — clique para abrir' : 'Clique para recolher';
-        };
-        h.addEventListener('click', alternar);
-        h.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); alternar(); } });
-      }
-      var fechado = painel.classList.contains('fx-fechado');
-      h.setAttribute('aria-expanded', String(!fechado));
-      h.title = fechado ? 'Detalhes técnicos — clique para abrir' : 'Clique para recolher';
-    });
-  }
-
   var agendado = false;
   function rodar() {
     agendado = false;
-    document.querySelectorAll('.fo-app').forEach(function (app) {
-      try {
-        app.querySelectorAll('.fo-filters').forEach(atalhosPeriodo);
-        // barra que perdeu o filtro ao lado (a tela foi redesenhada)
-        app.querySelectorAll('.fx-periodo').forEach(function (b) {
-          var f = b.nextElementSibling;
-          if (!f || !f.classList.contains('fo-filters')) b.remove();
-        });
-        app.querySelectorAll('.fo-monitor').forEach(monitorSom);
-        explicarNota(app);
-        notaTecnica(app);
-        textos(app);
-        icones(app);
-        tabelas(app);
-        cartoes(app);
-        tecnicos(app);
-      } catch (e) { if (window.console) console.warn('falcao ajustes', e); }
+    document.querySelectorAll('.fo-monitor').forEach(function (mon) {
+      try { monitorSom(mon); } catch (e) { if (window.console) console.warn('falcao som', e); }
     });
   }
-  function agendar() { if (!agendado) { agendado = true; requestAnimationFrame(rodar); } }
-  new MutationObserver(agendar).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'style', 'class', 'hidden'] });
-  document.addEventListener('change', function () { requestAnimationFrame(rodar); }, true);
+  new MutationObserver(function () {
+    if (!agendado) { agendado = true; requestAnimationFrame(rodar); }
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
 })();

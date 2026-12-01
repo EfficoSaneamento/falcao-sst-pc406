@@ -957,7 +957,14 @@
     "executiveSourceItemId": "70a2372886b7401ea9aac2ed34452615",
     "name": "Falcão SST | PC 406",
     "operationalContractPc": "406",
-    "operationalSourceId": "10406"
+    "operationalSourceId": "10406",
+    "isWebTier": false,
+    "clientId": "lNYt5AOFsvNkreve",
+    "express": false,
+    "title": "Falcão SST | PC 406",
+    "description": "Gestão operacional de inspeções, ocorrências e tratativas do PC 406.",
+    "type": "Web Experience",
+    "thumbnail": null
   },
   "timestamp": 1795791888355,
   "sharedThemeVariables": {
@@ -1190,5 +1197,6 @@
   "mainLocale": "pt-br",
   "permission": {
     "restrictions": []
-  }
+  },
+  "publishTimestamp": 1795801510860
 }
