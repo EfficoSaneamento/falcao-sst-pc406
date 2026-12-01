@@ -79,3 +79,4 @@ html body .fo-app .fo-monitor .fx-aviso-ok { background: #2f6b2c; border: 2px so
   html body .fo-app .fo-header nav { overflow-x: auto; padding: 0 6px; }
   html body .fo-app .fo-header nav button { padding: 0 12px; white-space: nowrap; font-size: 13px; }
 }
+html body .fo-app .fo-monitor .fx-aviso em { font-style: italic; font-size: .85em; opacity: .92; max-width: 520px; margin: 0 auto 4px; }

@@ -202,11 +202,11 @@
     var s;
     sessao().then(function (x) { s = x; return prepararBase(s); }).then(function (b) {
       // janela de 7 dias pela data de criação: pega o que acabou de chegar sem varrer o histórico
-      return rest(b.insp + '/query', { where: "parentglobalid = '" + b.pai + "' AND CreationDate >= CURRENT_TIMESTAMP - 7", outFields: 'objectid,globalid,sst_houve_paralisacao,sst_inspecao_em,sst_inspecao_frente', returnGeometry: false }, s).then(function (qi) {
+      return rest(b.insp + '/query', { where: "parentglobalid = '" + b.pai + "' AND CreationDate >= CURRENT_TIMESTAMP - 7", outFields: 'objectid,globalid,sst_houve_paralisacao,sst_inspecao_em,sst_inspecao_frente,sst_atividade_executada', returnGeometry: false }, s).then(function (qi) {
         var insp = (qi.features || []).map(function (f) { return f.attributes; });
         if (!insp.length) return { insp: [], ocor: [] };
         var ids = insp.map(function (a) { return "'" + a.globalid + "'"; }).join(',');
-        return rest(b.ocor + '/query', { where: 'parentglobalid IN (' + ids + ')', outFields: 'objectid,parentglobalid,tipo_ocorrencia,sst_status,data_ocorreica', returnGeometry: false }, s)
+        return rest(b.ocor + '/query', { where: 'parentglobalid IN (' + ids + ')', outFields: 'objectid,parentglobalid,tipo_ocorrencia,sst_status,data_ocorreica,obs_sst,sst_exposicao_descricao,status_acidente', returnGeometry: false }, s)
           .then(function (qo) { return { insp: insp, ocor: (qo.features || []).map(function (f) { return f.attributes; }) }; });
       });
     }).then(function (d) {
@@ -217,12 +217,14 @@
       d.insp.forEach(function (i) {
         if (String(i.sst_houve_paralisacao).toLowerCase() !== 'sim') return;
         var os = porInsp[String(i.globalid).toLowerCase()] || [];
-        atual['I' + i.objectid] = { tipo: 'Paralisação', quando: i.sst_inspecao_em, ok: os.length > 0 && os.every(feito) };
+        atual['I' + i.objectid] = { tipo: 'Paralisação', quando: i.sst_inspecao_em, ok: os.length > 0 && os.every(feito),
+          desc: i.sst_atividade_executada || os.map(function (o) { return o.obs_sst || o.sst_exposicao_descricao; }).filter(Boolean)[0] };
       });
       d.ocor.forEach(function (o) {
         var t = String(o.tipo_ocorrencia || '').toLowerCase();
         if (t !== 'acidente' && t !== 'fatalidade') return;
-        atual['O' + o.objectid] = { tipo: t === 'fatalidade' ? 'Fatalidade' : 'Acidente', quando: o.data_ocorreica, ok: feito(o) };
+        atual['O' + o.objectid] = { tipo: t === 'fatalidade' ? 'Fatalidade' : o.status_acidente === 'afastamento' ? 'Acidente com afastamento' : 'Acidente', quando: o.data_ocorreica, ok: feito(o),
+          desc: o.sst_exposicao_descricao || o.obs_sst };
       });
       if (vigia.conhecidos) {
         Object.keys(atual).forEach(function (k) {
@@ -235,14 +237,19 @@
       if (novos.length) {
         som('sirene');
         avisar('alerta', '⚠ ' + (novos.length > 1 ? novos.length + ' novos registros críticos' : 'Novo registro crítico'),
-          novos.map(function (c) { return c.tipo + ' · ' + fmtData(c.quando); }));
+          novos.map(linhaAviso));
       } else if (resolvidos.length) {
         som('plim');
         avisar('ok', '✓ ' + (resolvidos.length > 1 ? resolvidos.length + ' casos resolvidos' : 'Caso resolvido'),
-          resolvidos.map(function (c) { return c.tipo + ' · ' + fmtData(c.quando); }));
+          resolvidos.map(linhaAviso));
       }
     }).catch(function (e) { if (window.console) console.warn('falcao alarme', e.message); })
       .then(function () { vigia.rodando = false; vigia.proxima = Date.now() + 30000; });
+  }
+  function linhaAviso(c) {
+    var d = String(c.desc || '').trim();
+    if (d.length > 140) d = d.slice(0, 137) + '…';
+    return { t: c.tipo + ' · ' + fmtData(c.quando), d: d };
   }
   function avisar(tipo, titulo, linhas) {
     document.querySelectorAll('.fo-monitor').forEach(function (mon) {
@@ -252,7 +259,10 @@
       v.className = 'fx-aviso fx-aviso-' + tipo;
       v.setAttribute('role', 'alert');
       var h = document.createElement('b'); h.textContent = titulo; v.appendChild(h);
-      linhas.slice(0, 4).forEach(function (l) { var p = document.createElement('span'); p.textContent = l; v.appendChild(p); });
+      linhas.slice(0, 4).forEach(function (l) {
+        var p = document.createElement('span'); p.textContent = l.t; v.appendChild(p);
+        if (l.d) { var q = document.createElement('em'); q.textContent = '“' + l.d + '”'; v.appendChild(q); }
+      });
       var x = document.createElement('small'); x.textContent = 'toque para fechar'; v.appendChild(x);
       v.addEventListener('click', function () { v.remove(); });
       mon.appendChild(v);
