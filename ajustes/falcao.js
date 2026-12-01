@@ -7,7 +7,9 @@
 (function () {
   'use strict';
   // pasta deste script (ajustes/), para achar os sons; a página usa <base href="./cdn/1/">
-  var PASTA = (document.currentScript && document.currentScript.src) || new URL('../../ajustes/falcao.js', document.baseURI).href;
+  var PASTA = (document.currentScript && document.currentScript.src) || '';
+  if (!PASTA) { try { PASTA = new URL('../../ajustes/falcao.js', document.baseURI).href; } catch (e) { PASTA = ''; } }
+  function noAjuste(caminho) { try { return new URL(caminho, PASTA).href; } catch (e) { return '../../ajustes/' + caminho; } }
   var pad = function (n) { return String(n).padStart(2, '0'); };
   var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
 
@@ -111,10 +113,11 @@
   }
   // aviso de novo crítico: sino curto (ajustes/sons/alerta-sino.mp3, "bell-44846" do Freesound/Pixabay, ~1,7 s)
   // tocado uma vez com volume moderado; se o arquivo não carregar, toca o carrilhão sintetizado abaixo
-  var SINO = { url: new URL('sons/alerta-sino.mp3', PASTA).href, volume: 0.6, buf: null, carga: null };
+  var SINO = { url: noAjuste('sons/alerta-sino.mp3'), volume: 0.6, buf: null, carga: null };
   function carregarSino(a) {
     if (SINO.buf) return Promise.resolve(SINO.buf);
     if (!SINO.carga) {
+      if (typeof fetch !== 'function' || !a.decodeAudioData) return Promise.resolve(null);
       SINO.carga = fetch(SINO.url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); })
         .then(function (ab) { return new Promise(function (ok, erro) { a.decodeAudioData(ab, ok, erro); }); })
         .then(function (b) { SINO.buf = b; return b; })
@@ -205,12 +208,24 @@
       return fetch(url, { method: 'POST', body: corpo }).then(function (r) { return r.json(); });
     }).then(function (j) { if (j.error) throw new Error(j.error.message); return j; });
   }
+  // configuração do widget do Falcão no app (falcao-operacional, falcao-pc406...), lida uma vez
+  var cfgWidget = null;
+  function configFalcao() {
+    if (!cfgWidget) {
+      if (typeof fetch !== 'function') return Promise.reject(new Error('sem fetch'));
+      cfgWidget = fetch('config.json').then(function (r) { return r.json(); }).then(function (cfg) {
+        var w = Object.values(cfg.widgets || {}).find(function (x) { return /widgets\/falcao-[^/]+\//.test(x.uri || '') && x.config && x.config.contract; });
+        if (!w) throw new Error('widget do Falcão não encontrado na configuração');
+        return w.config;
+      });
+      cfgWidget.catch(function () { cfgWidget = null; });
+    }
+    return cfgWidget;
+  }
   function prepararBase(s) {
     if (vigia.base) return Promise.resolve(vigia.base);
-    return fetch('config.json').then(function (r) { return r.json(); }).then(function (cfg) {
-      var w = Object.values(cfg.widgets || {}).find(function (x) { return /falcao-operacional/.test(x.uri || '') && x.config && x.config.contract; });
-      if (!w) throw new Error('widget do Falcão não encontrado na configuração');
-      var c = w.config, portal = (c.portalUrl || 'https://www.arcgis.com').replace(/\/$/, '');
+    return configFalcao().then(function (c) {
+      var portal = (c.portalUrl || 'https://www.arcgis.com').replace(/\/$/, '');
       return rest(portal + '/sharing/rest/content/items/' + c.sourceReferenceItemId, {}, s).then(function (it) {
         var url = it.url.replace(/\/$/, '');
         return rest(url, {}, s).then(function (svc) {
@@ -439,10 +454,22 @@
     });
   }
 
-  // nota consolidada = soma de 3 bases de 0 a 100 → mostra "de 300"; cartões sem dado explicam
+  // nota consolidada "de N": usa scoring.maximum da configuração (metodologia nova = 2300);
+  // sem máximo configurado vale a regra antiga (soma de 3 bases de 0 a 100 = 300). Cartões sem dado explicam.
+  var notaMax = null;
+  function lerNotaMax() {
+    if (notaMax !== null) return;
+    notaMax = '';
+    configFalcao().then(function (c) {
+      var m = c.scoring && c.scoring.maximum;
+      notaMax = typeof m === 'number' && m > 0 ? m.toLocaleString('pt-BR') : '300';
+      agendar();
+    }).catch(function () { notaMax = null; });
+  }
   function cartoes(app) {
+    lerNotaMax();
     app.querySelectorAll('.fo-score-hero > strong').forEach(function (s) {
-      attr(s, 'data-fx-max', RX_NUM.test(s.textContent.trim()) ? '300' : null);
+      attr(s, 'data-fx-max', notaMax && RX_NUM.test(s.textContent.trim()) ? notaMax : null);
     });
     app.querySelectorAll('.fo-kpi > strong').forEach(function (s) {
       var v = vazio(s.textContent);
@@ -504,8 +531,7 @@
       } catch (e) { if (window.console) console.warn('falcao ajustes', e); }
     });
   }
-  new MutationObserver(function () {
-    if (!agendado) { agendado = true; requestAnimationFrame(rodar); }
-  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'style', 'class', 'hidden'] });
+  function agendar() { if (!agendado) { agendado = true; requestAnimationFrame(rodar); } }
+  new MutationObserver(agendar).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['value', 'style', 'class', 'hidden'] });
   document.addEventListener('change', function () { requestAnimationFrame(rodar); }, true);
 })();
