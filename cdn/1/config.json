@@ -834,7 +834,7 @@
           "horizonDays": 30
         },
         "map": {
-          "basemap": "gray-vector",
+          "basemap": "dark-gray-vector",
           "referenceExtent": null,
           "operationalExtent": null
         }

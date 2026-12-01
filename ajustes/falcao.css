@@ -2,6 +2,19 @@
    Carregado pelo index.html; o atualizar-site.ps1 reinsere o <link> a cada novo download.
    Prefixo "html body .fo-app" para vencer o CSS do widget, que é injetado depois. */
 
+/* 0. Identidade: paleta única e fonte de painel
+   marca = azul-marinho · ação = verde-oliva · verde/âmbar/vermelho SÓ para situação */
+html body .fo-app {
+  --fx-marca: #1f3b4d; --fx-marca-2: #2b5165; --fx-acao: #687b58; --fx-acao-claro: #e9efe3;
+  --fx-ok: #2f7d4a; --fx-ok-fundo: #e3f1e6; --fx-atencao: #b7800c; --fx-atencao-fundo: #fbf1d9;
+  --fx-critico: #b52832; --fx-critico-fundo: #fbe7e8; --fx-fatal: #702654;
+  --fx-texto: #1e2d36; --fx-suave: #5d6e74; --fx-linha: #e2e8e5; --fx-fundo: #f3f5f5;
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 15px; background: var(--fx-fundo); color: var(--fx-texto);
+  -webkit-font-smoothing: antialiased;
+}
+html body .fo-app strong, html body .fo-app b, html body .fo-app td, html body .fo-app time { font-variant-numeric: tabular-nums; }
+
 /* 1. Cabeçalho compacto: marca numa faixa baixa + abas finas */
 html body .fo-app .fo-brand { min-height: 0; padding: 10px 24px; gap: 16px; }
 html body .fo-app .fo-brand > img:first-child { width: 150px; max-height: 46px; }
@@ -10,7 +23,7 @@ html body .fo-app .fo-brand > span { height: 32px; }
 html body .fo-app .fo-brand b { font-size: 20px; }
 html body .fo-app .fo-brand small { font-size: 12px; letter-spacing: 1px; }
 
-html body .fo-app .fo-header nav { padding: 0 16px; gap: 2px; background: #1f3b4d; }
+html body .fo-app .fo-header nav { padding: 0 16px; gap: 2px; background: var(--fx-marca); }
 html body .fo-app .fo-header nav button {
   flex: 0 1 auto; min-width: 0; min-height: 44px; padding: 0 18px;
   background: transparent; border: 0; border-bottom: 3px solid transparent; border-radius: 0;
@@ -23,19 +36,121 @@ html body .fo-app .fo-header nav span { display: none; }
 /* 2. Nota repetida no canto do cabeçalho: o cartão grande já mostra */
 html body .fo-app .fo-header-score { display: none; }
 
+/* Títulos de página e de bloco numa escala fixa */
+html body .fo-app .fo-content { padding: 22px 24px; }
+html body .fo-app .fo-title h1 { font-size: 24px; font-weight: 700; letter-spacing: -.2px; color: var(--fx-marca); }
+html body .fo-app .fo-title p { color: var(--fx-suave); font-size: 14px; }
+html body .fo-app .fo-block-title { font-size: 18px; font-weight: 650; color: var(--fx-marca); margin: 26px 0 12px; }
+
+/* Botões e campos */
+html body .fo-app button { border-radius: 8px; border-color: #d3dbd8; transition: background-color .15s, border-color .15s, color .15s; }
+html body .fo-app button:not(:disabled):hover { border-color: var(--fx-acao); }
+html body .fo-app .fo-primary { background: var(--fx-acao); border-color: var(--fx-acao); }
+html body .fo-app .fo-primary:not(:disabled):hover { background: #57684a; border-color: #57684a; }
+html body .fo-app input, html body .fo-app select, html body .fo-app textarea { border-color: #cdd6d3; border-radius: 8px; }
+html body .fo-app input:focus, html body .fo-app select:focus, html body .fo-app textarea:focus { border-color: var(--fx-acao); box-shadow: 0 0 0 3px rgba(104, 123, 88, .18); outline: none; }
+html body .fo-app label { font-weight: 600; color: #34464f; }
+html body .fo-app .fo-tabs button, html body .fo-app .fo-quick button { border-radius: 999px; padding: 6px 14px; font-size: 13px; }
+html body .fo-app .fo-tabs button[aria-pressed=true] { background: var(--fx-marca); border-color: var(--fx-marca); color: #fff; }
+
 /* 4. Filtros numa linha baixa */
-html body .fo-app .fo-filters { padding: 10px 14px; gap: 12px; margin-bottom: 14px; align-items: end; }
+html body .fo-app .fo-filters { padding: 10px 14px; gap: 12px; margin-bottom: 14px; align-items: end; border-radius: 12px; border-color: var(--fx-linha); }
 html body .fo-app .fo-filters label { font-size: 12px; gap: 3px; min-width: 130px; }
 html body .fo-app .fo-filters input, html body .fo-app .fo-filters select { padding: 6px 8px; }
 html body .fo-app .fx-periodo { display: flex; gap: 6px; flex-wrap: wrap; margin: -4px 0 14px; }
 html body .fo-app .fx-periodo button { font-size: 13px; padding: 5px 12px; border-radius: 999px; }
-html body .fo-app .fx-periodo button[aria-pressed=true] { background: #1f3b4d; color: #fff; border-color: #1f3b4d; }
+html body .fo-app .fx-periodo button[aria-pressed=true] { background: var(--fx-marca); color: #fff; border-color: var(--fx-marca); }
 
-/* 5. Cartões lisos: o número em destaque, sem faixas diagonais */
-html body .fo-app .fo-score-hero { background: #1f3b4d; border-left: 6px solid #687b58; }
-html body .fo-app .fo-kpi { background: #fff; border-top: 3px solid #687b58; box-shadow: none; }
-html body .fo-app .fo-kpi.accent { background: #1f3b4d; border-top-color: #bfd49c; }
-html body .fo-app .fo-panel > h2 { background: #1f3b4d; font-size: 16px; }
+/* 5. Nota consolidada e cartões: lisos, o número em destaque */
+html body .fo-app .fo-score-hero { background: var(--fx-marca); border-left: 6px solid var(--fx-acao); border-radius: 14px; }
+html body .fo-app .fo-score-hero small { font-size: 12px; letter-spacing: 1.2px; opacity: .85; }
+html body .fo-app .fo-score-hero strong { font-size: 56px; font-weight: 700; letter-spacing: -1px; }
+html body .fo-app .fo-score-hero strong[data-fx-max]::after { content: " / " attr(data-fx-max); font-size: 22px; font-weight: 500; letter-spacing: 0; opacity: .6; }
+html body .fo-app .fo-kpi { background: #fff; border: 1px solid var(--fx-linha); border-top: 3px solid var(--fx-acao); border-radius: 12px; box-shadow: 0 1px 2px rgba(20, 40, 50, .05); }
+html body .fo-app .fo-kpi small { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: var(--fx-suave); }
+html body .fo-app .fo-kpi strong { font-size: 28px; font-weight: 700; color: var(--fx-marca); }
+html body .fo-app .fo-kpi span { color: var(--fx-suave); }
+html body .fo-app .fo-kpi strong[data-fx-vazio] { font-size: 0; }
+html body .fo-app .fo-kpi strong[data-fx-vazio]::after { content: "Sem dados no período"; font-size: 14px; font-weight: 500; color: #8b9a9e; }
+html body .fo-app .fo-kpi.accent strong[data-fx-vazio]::after { color: rgba(255, 255, 255, .7); }
+html body .fo-app .fo-kpi.accent { background: var(--fx-marca); border-color: var(--fx-marca); border-top-color: #bfd49c; }
+html body .fo-app .fo-kpi.accent small, html body .fo-app .fo-kpi.accent span, html body .fo-app .fo-kpi.accent strong { color: #fff; }
+
+/* Painéis: título discreto (texto escuro + linha fina); cor só para situação */
+html body .fo-app .fo-panel { border: 1px solid var(--fx-linha); border-radius: 12px; box-shadow: 0 1px 2px rgba(20, 40, 50, .05); }
+html body .fo-app .fo-panel > h2, html body .fo-app .fp-card h2 {
+  display: flex; align-items: center; gap: 10px;
+  background: #fff; color: var(--fx-marca); font-size: 15px; font-weight: 650;
+  padding: 13px 18px; border-bottom: 1px solid var(--fx-linha);
+}
+html body .fo-app .fo-panel > h2::before, html body .fo-app .fp-card h2::before {
+  content: ""; width: 4px; height: 16px; border-radius: 2px; background: var(--fx-acao); flex: none;
+}
+html body .fo-app .fo-body { padding: 16px 18px; }
+html body .fo-app .fo-body details { border-color: var(--fx-linha); border-radius: 10px; }
+html body .fo-app .fo-body summary { font-size: 14px; color: var(--fx-marca); }
+
+/* Painel técnico recolhido (Indicadores): clique no título para abrir */
+html body .fo-app .fo-panel.fx-recolhivel > h2 { cursor: pointer; user-select: none; }
+html body .fo-app .fo-panel.fx-recolhivel > h2::after {
+  content: ""; margin-left: auto; width: 8px; height: 8px; border: solid var(--fx-suave); border-width: 0 2px 2px 0;
+  transform: rotate(45deg); transition: transform .15s;
+}
+html body .fo-app .fo-panel.fx-recolhivel.fx-fechado > h2::after { transform: rotate(-45deg); }
+html body .fo-app .fo-panel.fx-recolhivel.fx-fechado > h2 { border-bottom: 0; }
+html body .fo-app .fo-panel.fx-recolhivel.fx-fechado > :not(h2) { display: none; }
+
+/* Tabelas: cabeçalho fixo, linhas zebradas, números à direita */
+html body .fo-app .fo-scroll { max-height: 70vh; border: 1px solid var(--fx-linha); border-radius: 10px; }
+html body .fo-app table { font-size: 14px; }
+html body .fo-app th {
+  position: sticky; top: 0; z-index: 1; background: #f1f4f2; color: var(--fx-suave);
+  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .4px;
+  padding: 10px 12px; border-bottom: 1px solid #d6ddda;
+}
+html body .fo-app td { padding: 10px 12px; border-bottom: 1px solid #edf0ee; }
+html body .fo-app tbody tr:nth-child(even) td { background: #fafbfa; }
+html body .fo-app tbody tr:hover td { background: #f0f5ec; }
+html body .fo-app th[data-fx-num], html body .fo-app td[data-fx-num] { text-align: right; }
+html body .fo-app .fo-table-tools span, html body .fo-app .fo-pagination { color: var(--fx-suave); }
+
+/* Situação: ponto colorido antes do texto (tabelas e detalhes) e etiquetas */
+html body .fo-app [data-fx-st]::before {
+  content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 7px; vertical-align: 1px; background: #9aa7aa;
+}
+html body .fo-app [data-fx-st=ok]::before { background: var(--fx-ok); }
+html body .fo-app [data-fx-st=pend]::before { background: var(--fx-atencao); }
+html body .fo-app [data-fx-st=venc]::before { background: var(--fx-critico); }
+html body .fo-app .fo-badge { font-size: 12px; font-weight: 600; padding: 3px 10px; background: #edf0ef; color: #3c4c52; }
+html body .fo-app .fo-badge.done { background: var(--fx-ok-fundo); color: #22603a; }
+html body .fo-app .fo-badge.pending { background: var(--fx-atencao-fundo); color: #7a5506; }
+
+/* Vazios: mensagem com ícone em vez de área cinza solta */
+html body .fo-app .fo-empty {
+  flex-direction: column; gap: 8px; min-height: 120px; font-size: 14px; color: var(--fx-suave);
+  background: #fafbfa; border: 1px dashed #d3dbd8; border-radius: 10px;
+}
+html body .fo-app .fo-empty::before {
+  content: ""; width: 28px; height: 28px; background: #a9b5b8;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13h5l1.5 3h5L16 13h5'/%3E%3Cpath d='M5.5 5h13L21 13v6H3v-6z'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 13h5l1.5 3h5L16 13h5'/%3E%3Cpath d='M5.5 5h13L21 13v6H3v-6z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Lista de inspeções e detalhe */
+html body .fo-app .fo-ins-list > button { padding: 14px 12px; }
+html body .fo-app .fo-ins-list > button:hover { background: #f6f8f5; }
+html body .fo-app .fo-ins-list > button.selected { background: var(--fx-acao-claro); }
+html body .fo-app .fo-fields dt { font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--fx-suave); }
+html body .fo-app .fo-photos img { border-radius: 10px; transition: transform .2s, box-shadow .2s; }
+html body .fo-app .fo-photos a:hover img { transform: scale(1.02); box-shadow: 0 6px 18px rgba(20, 40, 50, .18); }
+
+/* Formulários (avaliação documental / evento) */
+html body .fo-app .fo-entry { border-color: var(--fx-linha); border-radius: 14px; box-shadow: 0 1px 2px rgba(20, 40, 50, .05); }
+html body .fo-app .fo-entry-head h2 { font-size: 18px; color: var(--fx-marca); }
+html body .fo-app .fo-entry input, html body .fo-app .fo-entry select { min-height: 40px; }
+html body .fo-app .fo-multiple { border-color: var(--fx-linha); border-radius: 10px; }
+html body .fo-app .fo-multiple legend { font-size: 15px; color: var(--fx-marca); }
+html body .fo-app .fo-calculation { background: var(--fx-acao-claro); border-radius: 10px; }
 
 /* 3. Explicação do que falta para a nota */
 html body .fo-app .fx-falta { margin-top: 6px; font-size: 13px; line-height: 1.4; color: #e8efe9; }
@@ -46,7 +161,36 @@ html body .fo-app .fx-info { display: inline-flex; align-items: center; gap: 6px
 html body .fo-app .fx-info::before { content: "ⓘ"; font-size: 15px; }
 
 /* Aviso de homologação mais discreto (continua visível) */
-html body .fo-app .fo-notice { font-size: 13px; padding: 6px 12px; margin-bottom: 14px; }
+html body .fo-app .fo-notice { font-size: 13px; padding: 6px 12px; margin-bottom: 14px; border-radius: 0 8px 8px 0; }
+
+/* Ícones: os caracteres de texto do widget (†, ■, ◆, ●, ✓) viram ícones desenhados */
+html body .fo-app .fo-map-symbol[data-fx-ic] { display: inline-flex !important; align-items: center; justify-content: center; font-size: 0 !important; }
+html body .fo-app .fo-map-symbol[data-fx-ic]::before { content: ""; width: 62%; height: 62%; background: #fff; -webkit-mask: var(--fx-ico) center / contain no-repeat; mask: var(--fx-ico) center / contain no-repeat; }
+html body .fo-app .fo-map-symbol[data-fx-ic=fatal] { background: var(--fx-fatal) !important; }
+html body .fo-app [data-fx-ic=ok] { --fx-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6.5' fill='none' stroke='black' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+html body .fo-app [data-fx-ic=paral] { --fx-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='5' y='4' width='5' height='16' rx='1.2'/%3E%3Crect x='14' y='4' width='5' height='16' rx='1.2'/%3E%3C/svg%3E"); }
+html body .fo-app [data-fx-ic=fatal] { --fx-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 1.5h8l6.5 6.5v8L16 22.5H8L1.5 16V8z'/%3E%3C/svg%3E"); }
+html body .fo-app [data-fx-ic=alerta] { --fx-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.5v11' stroke='black' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='20' r='2.3'/%3E%3C/svg%3E"); }
+html body .fo-app [data-fx-ic=ponto] { --fx-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='6'/%3E%3C/svg%3E"); }
+/* nas legendas e textos: marcador colorido pela gravidade */
+html body .fo-app [data-fx-tag]::before {
+  content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px; border-radius: 50%; background: #9aa7aa;
+}
+html body .fo-app [data-fx-tag=sem]::before { background: #326b5b; }
+html body .fo-app [data-fx-tag=desvio]::before { background: #687b58; }
+html body .fo-app [data-fx-tag=incidente]::before { background: #d9aa22; }
+html body .fo-app [data-fx-tag=acidente]::before { background: var(--fx-critico); border-radius: 2px; transform: rotate(45deg) scale(.85); }
+html body .fo-app [data-fx-tag=fatal]::before { background: var(--fx-fatal); border-radius: 3px; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+html body .fo-app [data-fx-tag=paral]::before { background: #1f3b4d; border-radius: 2px; }
+html body .fo-app [data-fx-tag=ok]::before { background: var(--fx-ok); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6.5' fill='none' stroke='black' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6.5' fill='none' stroke='black' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; border-radius: 0; }
+html body .fo-app .fo-map-legend button { display: inline-flex; align-items: center; border-radius: 999px; }
+html body .fo-app .fo-monitor .fo-tv-confirmation[data-fx-tag]::before { display: none; }
+
+/* Central de Monitoramento: números maiores e separados, rótulos em caixa alta */
+html body .fo-app .fo-monitor > header > div:not(:first-of-type) { padding-left: 16px; border-left: 1px solid rgba(255, 255, 255, .14); }
+html body .fo-app .fo-monitor > header small { text-transform: uppercase; letter-spacing: .5px; font-size: clamp(10px, .7vw, 22px); }
+html body .fo-app .fo-monitor > header b { font-size: clamp(17px, 1.45vw, 46px); }
+html body .fo-app .fo-monitor .fo-tv-popup { border-radius: 14px; backdrop-filter: blur(4px); }
 
 /* Botão do alarme sonoro na central de Monitoramento */
 html body .fo-app .fo-monitor .fx-som {
@@ -67,16 +211,22 @@ html body .fo-app .fo-monitor .fx-aviso {
 }
 html body .fo-app .fo-monitor .fx-aviso b { font-size: 1.35em; }
 html body .fo-app .fo-monitor .fx-aviso small { opacity: .75; font-size: .75em; margin-top: 4px; }
+html body .fo-app .fo-monitor .fx-aviso em { font-style: italic; font-size: .85em; opacity: .92; max-width: 520px; margin: 0 auto 4px; }
 html body .fo-app .fo-monitor .fx-aviso-alerta { background: #b52832; border: 2px solid #f2b8bc; animation: fx-aviso-pulsa 1.2s ease-in-out 3; }
 html body .fo-app .fo-monitor .fx-aviso-ok { background: #2f6b2c; border: 2px solid #b6e09f; }
 @keyframes fx-aviso-pulsa { 50% { transform: translateX(-50%) scale(1.04); } }
-@media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor .fx-aviso-alerta { animation: none; } }
-@media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor .fx-som.fx-som-pendente { animation: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html body .fo-app .fo-monitor .fx-aviso-alerta, html body .fo-app .fo-monitor .fx-som.fx-som-pendente { animation: none; }
+}
 
 @media (max-width: 760px) {
+  html body .fo-app .fo-content { padding: 12px; }
   html body .fo-app .fo-brand { padding: 8px 12px; }
   html body .fo-app .fo-brand > img:first-child { width: 110px; }
   html body .fo-app .fo-header nav { overflow-x: auto; padding: 0 6px; }
   html body .fo-app .fo-header nav button { padding: 0 12px; white-space: nowrap; font-size: 13px; }
+  html body .fo-app .fo-title h1 { font-size: 21px; }
+  html body .fo-app .fo-score-hero strong { font-size: 44px; }
+  html body .fo-app .fo-kpi strong { font-size: 24px; }
+  html body .fo-app .fo-scroll { max-height: none; }
 }
-html body .fo-app .fo-monitor .fx-aviso em { font-style: italic; font-size: .85em; opacity: .92; max-width: 520px; margin: 0 auto 4px; }

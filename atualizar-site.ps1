@@ -41,6 +41,15 @@ foreach ($c in $cfgs) {
   $txt = [IO.File]::ReadAllText($c.FullName)
   $novo = [regex]::Replace($txt, '"clientId":\s*"[^"]*"', '"clientId": "' + $clientId + '"')
   if ($novo -ne $txt) { [IO.File]::WriteAllText($c.FullName, $novo, (New-Object Text.UTF8Encoding($false))); Write-Host "clientId ajustado em $($c.FullName.Substring($site.Length + 1))" }
+  # mapa base escuro só na central de Monitoramento (combina com a moldura da TV)
+  $txt = [IO.File]::ReadAllText($c.FullName)
+  $i = $txt.IndexOf('"widget_oper_monitoring": {')
+  $j = if ($i -ge 0) { $txt.IndexOf('"basemap": "gray-vector"', $i) } else { -1 }
+  if ($j -ge 0) {
+    $txt = $txt.Substring(0, $j) + '"basemap": "dark-gray-vector"' + $txt.Substring($j + '"basemap": "gray-vector"'.Length)
+    [IO.File]::WriteAllText($c.FullName, $txt, (New-Object Text.UTF8Encoding($false)))
+    Write-Host 'Mapa escuro aplicado no Monitoramento'
+  }
 }
 # ajustes visuais (ajustes/falcao.css e .js) ficam fora do pacote: reinsere no index.html novo
 $idx = Join-Path $site 'index.html'
