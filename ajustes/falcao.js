@@ -6,6 +6,8 @@
    Tudo é idempotente: roda de novo a cada mudança da tela (MutationObserver). */
 (function () {
   'use strict';
+  // pasta deste script (ajustes/), para achar os sons; a página usa <base href="./cdn/1/">
+  var PASTA = (document.currentScript && document.currentScript.src) || new URL('../../ajustes/falcao.js', document.baseURI).href;
   var pad = function (n) { return String(n).padStart(2, '0'); };
   var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
 
@@ -100,15 +102,41 @@
   var somLigado = (function () { try { return localStorage.getItem(CHAVE_SOM) === '1'; } catch (e) { return false; } })();
   var ctx = null;
   function audio() {
-    if (!ctx) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ctx = new C(); }
+    if (!ctx) {
+      var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ctx = new C();
+      try { carregarSino(ctx); } catch (e) {} // já deixa o sino pronto para o primeiro alerta
+    }
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   }
-  // aviso discreto para ambiente executivo: carrilhão de 3 notas descendentes ("dim-dim-dom"), uma vez,
-  // ~1,5 s, volume baixo — no estilo do aviso de comunicado em avião/aeroporto
+  // aviso de novo crítico: sino curto (ajustes/sons/alerta-sino.mp3, "bell-44846" do Freesound/Pixabay, ~1,7 s)
+  // tocado uma vez com volume moderado; se o arquivo não carregar, toca o carrilhão sintetizado abaixo
+  var SINO = { url: new URL('sons/alerta-sino.mp3', PASTA).href, volume: 0.6, buf: null, carga: null };
+  function carregarSino(a) {
+    if (SINO.buf) return Promise.resolve(SINO.buf);
+    if (!SINO.carga) {
+      SINO.carga = fetch(SINO.url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.arrayBuffer(); })
+        .then(function (ab) { return new Promise(function (ok, erro) { a.decodeAudioData(ab, ok, erro); }); })
+        .then(function (b) { SINO.buf = b; return b; })
+        .catch(function (e) { if (window.console) console.warn('falcao sino', e && e.message); return null; });
+    }
+    return SINO.carga;
+  }
+  function tocarSino(a, buf) {
+    var src = a.createBufferSource(), g = a.createGain();
+    src.buffer = buf; g.gain.value = SINO.volume;
+    src.connect(g); g.connect(a.destination);
+    src.start(a.currentTime + 0.02);
+  }
   function tocarAlarme() {
     var a = audio();
     if (!a || a.state !== 'running') return false;
+    if (SINO.buf) { tocarSino(a, SINO.buf); return true; }
+    carregarSino(a).then(function (b) { try { if (b) tocarSino(a, b); else tocarCarrilhao(a); } catch (e) { tocarCarrilhao(a); } });
+    return true;
+  }
+  // reserva: carrilhão de 3 notas descendentes ("dim-dim-dom"), ~1,5 s, volume baixo
+  function tocarCarrilhao(a) {
     var t = a.currentTime + 0.05, master = a.createGain();
     master.gain.value = 0.16;
     master.connect(a.destination);
