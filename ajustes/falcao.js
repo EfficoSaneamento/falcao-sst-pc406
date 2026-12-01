@@ -104,23 +104,42 @@
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   }
-  // sirene: 3 toques (cada um sobe e desce o tom, ~0,9 s) e para (~3 s no total)
+  // sirene de polícia, grave e encorpada: 3 toques "uóóó-uuu" (sobe devagar, desce) e para (~4 s)
+  // dois osciladores levemente desafinados + um uma oitava abaixo, saturados e filtrados (som de corneta)
+  var curvaSat = null;
+  function saturacao(a) {
+    if (!curvaSat) {
+      curvaSat = new Float32Array(1024);
+      for (var k = 0; k < 1024; k++) { var x = k / 512 - 1; curvaSat[k] = Math.tanh(2.2 * x); }
+    }
+    var ws = a.createWaveShaper(); ws.curve = curvaSat; ws.oversample = '2x';
+    return ws;
+  }
   function tocarAlarme() {
     var a = audio();
     if (!a || a.state !== 'running') return false;
-    var t = a.currentTime + 0.05, DUR = 0.9, PAUSA = 0.15;
+    var t = a.currentTime + 0.05, DUR = 1.25, PAUSA = 0.12, BAIXO = 420, ALTO = 980;
+    var sat = saturacao(a), filtro = a.createBiquadFilter(), master = a.createGain();
+    filtro.type = 'lowpass'; filtro.frequency.value = 2600; filtro.Q.value = 0.7;
+    master.gain.value = 0.32;
+    sat.connect(filtro); filtro.connect(master); master.connect(a.destination);
     for (var i = 0; i < 3; i++) {
-      var o = a.createOscillator(), g = a.createGain();
-      o.type = 'sawtooth';
-      o.frequency.setValueAtTime(650, t);
-      o.frequency.linearRampToValueAtTime(1350, t + DUR / 2);
-      o.frequency.linearRampToValueAtTime(650, t + DUR);
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.25, t + 0.05);
-      g.gain.setValueAtTime(0.25, t + DUR - 0.08);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + DUR);
-      o.connect(g); g.connect(a.destination);
-      o.start(t); o.stop(t + DUR + 0.02);
+      var env = a.createGain();
+      env.gain.setValueAtTime(0.0001, t);
+      env.gain.exponentialRampToValueAtTime(0.9, t + 0.08);
+      env.gain.setValueAtTime(0.9, t + DUR - 0.12);
+      env.gain.exponentialRampToValueAtTime(0.0001, t + DUR);
+      env.connect(sat);
+      // [forma de onda, multiplicador de frequência, desafinação em cents, volume]
+      [['sawtooth', 1, -7, 0.45], ['square', 1, 7, 0.3], ['sawtooth', 0.5, 0, 0.35]].forEach(function (v) {
+        var o = a.createOscillator(), g = a.createGain();
+        o.type = v[0]; o.detune.value = v[2]; g.gain.value = v[3];
+        o.frequency.setValueAtTime(BAIXO * v[1], t);
+        o.frequency.linearRampToValueAtTime(ALTO * v[1], t + DUR * 0.6);   // subida mais longa
+        o.frequency.linearRampToValueAtTime(BAIXO * v[1], t + DUR);        // descida rápida
+        o.connect(g); g.connect(env);
+        o.start(t); o.stop(t + DUR + 0.02);
+      });
       t += DUR + PAUSA;
     }
     return true;
@@ -148,7 +167,9 @@
     var agora = Date.now();
     if (agora - ultimoSom[tipo] < 8000) return;
     ultimoSom[tipo] = agora;
-    var ok = tipo === 'sirene' ? tocarAlarme() : tocarPlim();
+    var ok = false;
+    // se o navegador não tiver algum recurso de áudio, o aviso na tela continua aparecendo
+    try { ok = tipo === 'sirene' ? tocarAlarme() : tocarPlim(); } catch (e) { if (window.console) console.warn('falcao som', e.message); }
     if (!ok) document.querySelectorAll('.fx-som').forEach(function (b) { b.classList.add('fx-som-pendente'); });
   }
 
