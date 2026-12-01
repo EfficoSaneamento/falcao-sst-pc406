@@ -104,44 +104,29 @@
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   }
-  // sirene de polícia, grave e encorpada: 3 toques "uóóó-uuu" (sobe devagar, desce) e para (~4 s)
-  // dois osciladores levemente desafinados + um uma oitava abaixo, saturados e filtrados (som de corneta)
-  var curvaSat = null;
-  function saturacao(a) {
-    if (!curvaSat) {
-      curvaSat = new Float32Array(1024);
-      for (var k = 0; k < 1024; k++) { var x = k / 512 - 1; curvaSat[k] = Math.tanh(2.2 * x); }
-    }
-    var ws = a.createWaveShaper(); ws.curve = curvaSat; ws.oversample = '2x';
-    return ws;
-  }
+  // aviso discreto para ambiente executivo: carrilhão de 3 notas descendentes ("dim-dim-dom"), uma vez,
+  // ~1,5 s, volume baixo — no estilo do aviso de comunicado em avião/aeroporto
   function tocarAlarme() {
     var a = audio();
     if (!a || a.state !== 'running') return false;
-    var t = a.currentTime + 0.05, DUR = 1.25, PAUSA = 0.12, BAIXO = 420, ALTO = 980;
-    var sat = saturacao(a), filtro = a.createBiquadFilter(), master = a.createGain();
-    filtro.type = 'lowpass'; filtro.frequency.value = 2600; filtro.Q.value = 0.7;
-    master.gain.value = 0.32;
-    sat.connect(filtro); filtro.connect(master); master.connect(a.destination);
-    for (var i = 0; i < 3; i++) {
-      var env = a.createGain();
-      env.gain.setValueAtTime(0.0001, t);
-      env.gain.exponentialRampToValueAtTime(0.9, t + 0.08);
-      env.gain.setValueAtTime(0.9, t + DUR - 0.12);
-      env.gain.exponentialRampToValueAtTime(0.0001, t + DUR);
-      env.connect(sat);
-      // [forma de onda, multiplicador de frequência, desafinação em cents, volume]
-      [['sawtooth', 1, -7, 0.45], ['square', 1, 7, 0.3], ['sawtooth', 0.5, 0, 0.35]].forEach(function (v) {
+    var t = a.currentTime + 0.05, master = a.createGain();
+    master.gain.value = 0.16;
+    master.connect(a.destination);
+    // Lá5, Fá#5, Ré5 (acorde de Ré maior descendo): soa como sino, sem tom de urgência
+    [880, 740, 587.3].forEach(function (f, i) {
+      var ini = t + i * 0.34, fim = ini + (i === 2 ? 1.4 : 0.9);
+      // fundamental + harmônico leve = timbre de sino
+      [[1, 1], [2, 0.18], [3, 0.06]].forEach(function (p) {
         var o = a.createOscillator(), g = a.createGain();
-        o.type = v[0]; o.detune.value = v[2]; g.gain.value = v[3];
-        o.frequency.setValueAtTime(BAIXO * v[1], t);
-        o.frequency.linearRampToValueAtTime(ALTO * v[1], t + DUR * 0.6);   // subida mais longa
-        o.frequency.linearRampToValueAtTime(BAIXO * v[1], t + DUR);        // descida rápida
-        o.connect(g); g.connect(env);
-        o.start(t); o.stop(t + DUR + 0.02);
+        o.type = 'sine';
+        o.frequency.setValueAtTime(f * p[0], ini);
+        g.gain.setValueAtTime(0.0001, ini);
+        g.gain.exponentialRampToValueAtTime(p[1], ini + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.0001, fim);
+        o.connect(g); g.connect(master);
+        o.start(ini); o.stop(fim + 0.02);
       });
-      t += DUR + PAUSA;
-    }
+    });
     return true;
   }
   // "plim" de mensagem: dois toques suaves subindo (resolução de um caso crítico)
@@ -317,10 +302,10 @@
     function rotulo() {
       if (!btn) return;
       var pronto = somLigado && ctx && ctx.state === 'running';
-      var txt = pronto ? '🔔 Alarme ligado' : somLigado ? '🔔 Toque para liberar o som' : '🔕 Ativar alarme sonoro';
+      var txt = pronto ? '🔔 Aviso sonoro ligado' : somLigado ? '🔔 Toque para liberar o som' : '🔕 Ativar aviso sonoro';
       if (btn.textContent !== txt) btn.textContent = txt;
       btn.setAttribute('aria-pressed', String(!!pronto));
-      btn.title = pronto ? 'Toca uma sirene quando chegar acidente, fatalidade ou paralisação. Clique para desligar.' : 'Clique para ligar o alarme (o navegador exige um clique para liberar o som).';
+      btn.title = pronto ? 'Toca um aviso discreto quando chegar acidente, fatalidade ou paralisação. Clique para desligar.' : 'Clique para ligar o aviso sonoro (o navegador exige um clique para liberar o som).';
       btn.classList.toggle('fx-som-pendente', !!somLigado && !pronto);
     }
     rotulo();
