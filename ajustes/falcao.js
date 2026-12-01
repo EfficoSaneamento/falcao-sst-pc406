@@ -90,6 +90,79 @@
     });
   }
 
+  /* ---------- Alarme sonoro do Monitoramento ----------
+     O widget marca a central com .fo-monitor-alert quando chega situação crítica nova ou reaberta
+     (acidente, fatalidade ou paralisação ainda não atendida). Na conclusão ele também usa essa classe,
+     mas junto com .fo-monitor-resolved — essa não toca. O navegador só libera áudio depois de um clique,
+     por isso o botão "Ativar som" (a escolha fica guardada neste navegador). */
+  var CHAVE_SOM = 'falcao-som-alerta';
+  var somLigado = (function () { try { return localStorage.getItem(CHAVE_SOM) === '1'; } catch (e) { return false; } })();
+  var ctx = null;
+  function audio() {
+    if (!ctx) { var C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ctx = new C(); }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  // sirene curta: 3 pares de tons agudo/grave, repetida 2 vezes (~4 s)
+  function tocarAlarme() {
+    var a = audio();
+    if (!a || a.state !== 'running') return false;
+    var t = a.currentTime + 0.05;
+    for (var r = 0; r < 2; r++) {
+      for (var i = 0; i < 3; i++) {
+        [[988, 0], [740, 0.22]].forEach(function (n) {
+          var o = a.createOscillator(), g = a.createGain(), ini = t + n[1];
+          o.type = 'square'; o.frequency.value = n[0];
+          g.gain.setValueAtTime(0.0001, ini);
+          g.gain.exponentialRampToValueAtTime(0.35, ini + 0.02);
+          g.gain.exponentialRampToValueAtTime(0.0001, ini + 0.2);
+          o.connect(g); g.connect(a.destination);
+          o.start(ini); o.stop(ini + 0.21);
+        });
+        t += 0.5;
+      }
+      t += 0.6;
+    }
+    return true;
+  }
+  function salvarSom(v) { somLigado = v; try { localStorage.setItem(CHAVE_SOM, v ? '1' : '0'); } catch (e) {} }
+
+  var estadoMonitor = typeof WeakMap === 'function' ? new WeakMap() : null;
+  function monitorSom(mon) {
+    var head = mon.querySelector(':scope > header');
+    var btn = mon.querySelector('.fx-som');
+    if (!btn && head) {
+      btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'fx-som';
+      btn.addEventListener('click', function () {
+        if (!somLigado || !ctx || ctx.state !== 'running') { salvarSom(true); audio(); setTimeout(tocarAlarme, 80); }
+        else salvarSom(false);
+        rotulo();
+      });
+      head.appendChild(btn);
+    }
+    function rotulo() {
+      if (!btn) return;
+      var pronto = somLigado && ctx && ctx.state === 'running';
+      var txt = pronto ? '🔔 Alarme ligado' : somLigado ? '🔔 Toque para liberar o som' : '🔕 Ativar alarme sonoro';
+      if (btn.textContent !== txt) btn.textContent = txt;
+      btn.setAttribute('aria-pressed', String(!!pronto));
+      btn.title = pronto ? 'Toca uma sirene quando chegar acidente, fatalidade ou paralisação. Clique para desligar.' : 'Clique para ligar o alarme (o navegador exige um clique para liberar o som).';
+      btn.classList.toggle('fx-som-pendente', !!somLigado && !pronto);
+    }
+    rotulo();
+    if (!estadoMonitor) return;
+    var alerta = mon.classList.contains('fo-monitor-alert') && !mon.classList.contains('fo-monitor-resolved');
+    var antes = estadoMonitor.get(mon);
+    estadoMonitor.set(mon, alerta);
+    if (alerta && !antes && somLigado) {
+      if (!tocarAlarme() && btn) btn.classList.add('fx-som-pendente');
+    }
+  }
+  // qualquer clique na página já libera o áudio se o alarme estiver ligado
+  document.addEventListener('pointerdown', function () { if (somLigado) audio(); }, true);
+
   var agendado = false;
   function rodar() {
     agendado = false;
@@ -101,6 +174,7 @@
           var f = b.nextElementSibling;
           if (!f || !f.classList.contains('fo-filters')) b.remove();
         });
+        app.querySelectorAll('.fo-monitor').forEach(monitorSom);
         explicarNota(app);
         notaTecnica(app);
       } catch (e) { if (window.console) console.warn('falcao ajustes', e); }
