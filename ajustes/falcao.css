@@ -49,14 +49,15 @@ html body .fo-app .fx-info::before { content: "ⓘ"; font-size: 15px; }
 html body .fo-app .fo-notice { font-size: 13px; padding: 6px 12px; margin-bottom: 14px; }
 
 /* Botão do alarme sonoro na central de Monitoramento */
-html body .fo-app .fo-monitor > header .fx-som {
-  flex: 0 0 auto; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 999px;
-  background: rgba(255, 255, 255, .1); color: #fff; border: 1px solid rgba(255, 255, 255, .35); white-space: nowrap;
+html body .fo-app .fo-monitor .fx-som {
+  flex: 0 0 auto; align-self: center; font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px;
+  background: rgba(255, 255, 255, .12); color: #fff; border: 1px solid rgba(255, 255, 255, .45); white-space: nowrap;
 }
-html body .fo-app .fo-monitor > header .fx-som[aria-pressed=true] { background: #397b36; border-color: #b6e09f; }
-html body .fo-app .fo-monitor > header .fx-som.fx-som-pendente { background: #b52832; border-color: #f2b8bc; animation: fx-som-pisca 1s ease-in-out infinite; }
+html body .fo-app .fo-monitor .fx-som[aria-pressed=true] { background: #397b36; border-color: #b6e09f; color: #fff; }
+html body .fo-app .fo-monitor .fx-som.fx-som-pendente { background: #b52832; border-color: #f2b8bc; color: #fff; animation: fx-som-pisca 1s ease-in-out infinite; }
+html body .fo-app .fo-monitor-status { align-items: center; }
 @keyframes fx-som-pisca { 50% { opacity: .55; } }
-@media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor > header .fx-som.fx-som-pendente { animation: none; } }
+@media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor .fx-som.fx-som-pendente { animation: none; } }
 
 @media (max-width: 760px) {
   html body .fo-app .fo-brand { padding: 8px 12px; }

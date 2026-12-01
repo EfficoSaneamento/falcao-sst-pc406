@@ -103,25 +103,24 @@
     if (ctx.state === 'suspended') ctx.resume();
     return ctx;
   }
-  // sirene curta: 3 pares de tons agudo/grave, repetida 2 vezes (~4 s)
+  // sirene: 3 toques (cada um sobe e desce o tom, ~0,9 s) e para (~3 s no total)
   function tocarAlarme() {
     var a = audio();
     if (!a || a.state !== 'running') return false;
-    var t = a.currentTime + 0.05;
-    for (var r = 0; r < 2; r++) {
-      for (var i = 0; i < 3; i++) {
-        [[988, 0], [740, 0.22]].forEach(function (n) {
-          var o = a.createOscillator(), g = a.createGain(), ini = t + n[1];
-          o.type = 'square'; o.frequency.value = n[0];
-          g.gain.setValueAtTime(0.0001, ini);
-          g.gain.exponentialRampToValueAtTime(0.35, ini + 0.02);
-          g.gain.exponentialRampToValueAtTime(0.0001, ini + 0.2);
-          o.connect(g); g.connect(a.destination);
-          o.start(ini); o.stop(ini + 0.21);
-        });
-        t += 0.5;
-      }
-      t += 0.6;
+    var t = a.currentTime + 0.05, DUR = 0.9, PAUSA = 0.15;
+    for (var i = 0; i < 3; i++) {
+      var o = a.createOscillator(), g = a.createGain();
+      o.type = 'sawtooth';
+      o.frequency.setValueAtTime(650, t);
+      o.frequency.linearRampToValueAtTime(1350, t + DUR / 2);
+      o.frequency.linearRampToValueAtTime(650, t + DUR);
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.25, t + 0.05);
+      g.gain.setValueAtTime(0.25, t + DUR - 0.08);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + DUR);
+      o.connect(g); g.connect(a.destination);
+      o.start(t); o.stop(t + DUR + 0.02);
+      t += DUR + PAUSA;
     }
     return true;
   }
@@ -129,8 +128,10 @@
 
   var estadoMonitor = typeof WeakMap === 'function' ? new WeakMap() : null;
   function monitorSom(mon) {
-    var head = mon.querySelector(':scope > header');
+    // fica na faixa de situação (abaixo do cabeçalho); o cabeçalho é cheio e corta o que passa da borda
+    var head = mon.querySelector('.fo-monitor-status') || mon.querySelector(':scope > footer') || mon.querySelector(':scope > header');
     var btn = mon.querySelector('.fx-som');
+    if (btn && head && btn.parentNode !== head) { head.appendChild(btn); }
     if (!btn && head) {
       btn = document.createElement('button');
       btn.type = 'button';
