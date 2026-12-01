@@ -124,6 +124,145 @@
     }
     return true;
   }
+  // "plim" de mensagem: dois toques suaves subindo (resolução de um caso crítico)
+  function tocarPlim() {
+    var a = audio();
+    if (!a || a.state !== 'running') return false;
+    var t = a.currentTime + 0.03;
+    [[1318.5, 0], [1760, 0.13]].forEach(function (n) {
+      var o = a.createOscillator(), g = a.createGain(), ini = t + n[1];
+      o.type = 'sine'; o.frequency.setValueAtTime(n[0], ini);
+      g.gain.setValueAtTime(0.0001, ini);
+      g.gain.exponentialRampToValueAtTime(0.3, ini + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, ini + 0.45);
+      o.connect(g); g.connect(a.destination);
+      o.start(ini); o.stop(ini + 0.47);
+    });
+    return true;
+  }
+  // evita tocar duas vezes o mesmo tipo de som em poucos segundos (widget + consulta própria)
+  var ultimoSom = { sirene: 0, plim: 0 };
+  function som(tipo) {
+    if (!somLigado) return;
+    var agora = Date.now();
+    if (agora - ultimoSom[tipo] < 8000) return;
+    ultimoSom[tipo] = agora;
+    var ok = tipo === 'sirene' ? tocarAlarme() : tocarPlim();
+    if (!ok) document.querySelectorAll('.fx-som').forEach(function (b) { b.classList.add('fx-som-pendente'); });
+  }
+
+  /* Consulta própria ao ArcGIS (a cada 30 s, só com a central de Monitoramento aberta).
+     O widget só alerta o que está PENDENTE; aqui vale qualquer acidente/fatalidade/paralisação nova,
+     mesmo lançada já como concluída, e a conclusão de cada uma toca o "plim". */
+  var vigia = { base: null, conhecidos: null, rodando: false, proxima: 0 };
+  function sessao() {
+    if (!window.System || !System.import) return Promise.reject(new Error('sem SystemJS'));
+    return System.import('jimu-core').then(function (jc) {
+      var s = jc.SessionManager.getInstance().getMainSession();
+      if (!s) throw new Error('sem login');
+      return s;
+    });
+  }
+  function rest(url, params, s) {
+    var tk = s.getToken ? s.getToken(url) : Promise.resolve(s.token);
+    return Promise.resolve(tk).then(function (token) {
+      var corpo = new URLSearchParams(Object.assign({ f: 'json', token: token }, params));
+      return fetch(url, { method: 'POST', body: corpo }).then(function (r) { return r.json(); });
+    }).then(function (j) { if (j.error) throw new Error(j.error.message); return j; });
+  }
+  function prepararBase(s) {
+    if (vigia.base) return Promise.resolve(vigia.base);
+    return fetch('config.json').then(function (r) { return r.json(); }).then(function (cfg) {
+      var w = Object.values(cfg.widgets || {}).find(function (x) { return /falcao-operacional/.test(x.uri || '') && x.config && x.config.contract; });
+      if (!w) throw new Error('widget do Falcão não encontrado na configuração');
+      var c = w.config, portal = (c.portalUrl || 'https://www.arcgis.com').replace(/\/$/, '');
+      return rest(portal + '/sharing/rest/content/items/' + c.sourceReferenceItemId, {}, s).then(function (it) {
+        var url = it.url.replace(/\/$/, '');
+        return rest(url, {}, s).then(function (svc) {
+          var camadas = (svc.layers || []).concat(svc.tables || []);
+          var nome = function (n) { var l = camadas.find(function (x) { return x.name.toLowerCase() === n; }); return l ? url + '/' + l.id : null; };
+          var pcId = String(c.contract.sourceId || c.contract.pc);
+          var insp = nome('sst_inspecoes'), ocor = nome('piramide_bird');
+          if (!insp || !ocor) throw new Error('camadas de inspeções/ocorrências não encontradas');
+          return rest(url + '/0/query', { where: 'id_pc=' + Number(pcId), outFields: 'globalid' }, s).then(function (q) {
+            if (!q.features || !q.features.length) throw new Error('contrato ' + pcId + ' não encontrado');
+            vigia.base = { insp: insp, ocor: ocor, pai: q.features[0].attributes.globalid, pc: c.contract.pc };
+            return vigia.base;
+          });
+        });
+      });
+    });
+  }
+  function fmtData(ms) {
+    try { return new Date(ms).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; }
+  }
+  function consultar() {
+    if (vigia.rodando) return;
+    vigia.rodando = true;
+    var s;
+    sessao().then(function (x) { s = x; return prepararBase(s); }).then(function (b) {
+      // janela de 7 dias pela data de criação: pega o que acabou de chegar sem varrer o histórico
+      return rest(b.insp + '/query', { where: "parentglobalid = '" + b.pai + "' AND CreationDate >= CURRENT_TIMESTAMP - 7", outFields: 'objectid,globalid,sst_houve_paralisacao,sst_inspecao_em,sst_inspecao_frente', returnGeometry: false }, s).then(function (qi) {
+        var insp = (qi.features || []).map(function (f) { return f.attributes; });
+        if (!insp.length) return { insp: [], ocor: [] };
+        var ids = insp.map(function (a) { return "'" + a.globalid + "'"; }).join(',');
+        return rest(b.ocor + '/query', { where: 'parentglobalid IN (' + ids + ')', outFields: 'objectid,parentglobalid,tipo_ocorrencia,sst_status,data_ocorreica', returnGeometry: false }, s)
+          .then(function (qo) { return { insp: insp, ocor: (qo.features || []).map(function (f) { return f.attributes; }) }; });
+      });
+    }).then(function (d) {
+      var atual = {}, novos = [], resolvidos = [];
+      var porInsp = {};
+      d.ocor.forEach(function (o) { var k = String(o.parentglobalid).toLowerCase(); (porInsp[k] = porInsp[k] || []).push(o); });
+      var feito = function (o) { return String(o.sst_status || '').toLowerCase() === 'concluido'; };
+      d.insp.forEach(function (i) {
+        if (String(i.sst_houve_paralisacao).toLowerCase() !== 'sim') return;
+        var os = porInsp[String(i.globalid).toLowerCase()] || [];
+        atual['I' + i.objectid] = { tipo: 'Paralisação', quando: i.sst_inspecao_em, ok: os.length > 0 && os.every(feito) };
+      });
+      d.ocor.forEach(function (o) {
+        var t = String(o.tipo_ocorrencia || '').toLowerCase();
+        if (t !== 'acidente' && t !== 'fatalidade') return;
+        atual['O' + o.objectid] = { tipo: t === 'fatalidade' ? 'Fatalidade' : 'Acidente', quando: o.data_ocorreica, ok: feito(o) };
+      });
+      if (vigia.conhecidos) {
+        Object.keys(atual).forEach(function (k) {
+          var antes = vigia.conhecidos[k], c = atual[k];
+          if (!antes) novos.push(c);
+          else if (!antes.ok && c.ok) resolvidos.push(c);
+        });
+      }
+      vigia.conhecidos = atual;
+      if (novos.length) {
+        som('sirene');
+        avisar('alerta', '⚠ ' + (novos.length > 1 ? novos.length + ' novos registros críticos' : 'Novo registro crítico'),
+          novos.map(function (c) { return c.tipo + ' · ' + fmtData(c.quando); }));
+      } else if (resolvidos.length) {
+        som('plim');
+        avisar('ok', '✓ ' + (resolvidos.length > 1 ? resolvidos.length + ' casos resolvidos' : 'Caso resolvido'),
+          resolvidos.map(function (c) { return c.tipo + ' · ' + fmtData(c.quando); }));
+      }
+    }).catch(function (e) { if (window.console) console.warn('falcao alarme', e.message); })
+      .then(function () { vigia.rodando = false; vigia.proxima = Date.now() + 30000; });
+  }
+  function avisar(tipo, titulo, linhas) {
+    document.querySelectorAll('.fo-monitor').forEach(function (mon) {
+      var v = mon.querySelector('.fx-aviso');
+      if (v) v.remove();
+      v = document.createElement('div');
+      v.className = 'fx-aviso fx-aviso-' + tipo;
+      v.setAttribute('role', 'alert');
+      var h = document.createElement('b'); h.textContent = titulo; v.appendChild(h);
+      linhas.slice(0, 4).forEach(function (l) { var p = document.createElement('span'); p.textContent = l; v.appendChild(p); });
+      var x = document.createElement('small'); x.textContent = 'toque para fechar'; v.appendChild(x);
+      v.addEventListener('click', function () { v.remove(); });
+      mon.appendChild(v);
+      setTimeout(function () { if (v.parentNode) v.remove(); }, tipo === 'alerta' ? 30000 : 12000);
+    });
+  }
+  setInterval(function () {
+    if (document.querySelector('.fo-monitor') && Date.now() >= vigia.proxima) consultar();
+  }, 2000);
+
   function salvarSom(v) { somLigado = v; try { localStorage.setItem(CHAVE_SOM, v ? '1' : '0'); } catch (e) {} }
 
   var estadoMonitor = typeof WeakMap === 'function' ? new WeakMap() : null;
@@ -154,12 +293,12 @@
     }
     rotulo();
     if (!estadoMonitor) return;
-    var alerta = mon.classList.contains('fo-monitor-alert') && !mon.classList.contains('fo-monitor-resolved');
-    var antes = estadoMonitor.get(mon);
-    estadoMonitor.set(mon, alerta);
-    if (alerta && !antes && somLigado) {
-      if (!tocarAlarme() && btn) btn.classList.add('fx-som-pendente');
-    }
+    // eventos do próprio widget: alerta novo/reaberto → sirene; inspeção 100% atendida → plim
+    var cl = mon.classList;
+    var estado = cl.contains('fo-monitor-resolved') ? 'ok' : cl.contains('fo-monitor-alert') ? 'alerta' : '';
+    var antes = estadoMonitor.get(mon) || '';
+    estadoMonitor.set(mon, estado);
+    if (estado && estado !== antes) som(estado === 'alerta' ? 'sirene' : 'plim');
   }
   // qualquer clique na página já libera o áudio se o alarme estiver ligado
   document.addEventListener('pointerdown', function () { if (somLigado) audio(); }, true);

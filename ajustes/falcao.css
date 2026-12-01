@@ -57,6 +57,20 @@ html body .fo-app .fo-monitor .fx-som[aria-pressed=true] { background: #397b36; 
 html body .fo-app .fo-monitor .fx-som.fx-som-pendente { background: #b52832; border-color: #f2b8bc; color: #fff; animation: fx-som-pisca 1s ease-in-out infinite; }
 html body .fo-app .fo-monitor-status { align-items: center; }
 @keyframes fx-som-pisca { 50% { opacity: .55; } }
+
+/* Aviso na tela quando chega (vermelho) ou é resolvido (verde) um caso crítico */
+html body .fo-app .fo-monitor .fx-aviso {
+  position: absolute; left: 50%; top: 110px; transform: translateX(-50%); z-index: 30;
+  display: flex; flex-direction: column; gap: 4px; min-width: 300px; max-width: 90%;
+  padding: 16px 22px; border-radius: 12px; color: #fff; cursor: pointer; text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .4); font-size: clamp(14px, 1.1vw, 30px);
+}
+html body .fo-app .fo-monitor .fx-aviso b { font-size: 1.35em; }
+html body .fo-app .fo-monitor .fx-aviso small { opacity: .75; font-size: .75em; margin-top: 4px; }
+html body .fo-app .fo-monitor .fx-aviso-alerta { background: #b52832; border: 2px solid #f2b8bc; animation: fx-aviso-pulsa 1.2s ease-in-out 3; }
+html body .fo-app .fo-monitor .fx-aviso-ok { background: #2f6b2c; border: 2px solid #b6e09f; }
+@keyframes fx-aviso-pulsa { 50% { transform: translateX(-50%) scale(1.04); } }
+@media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor .fx-aviso-alerta { animation: none; } }
 @media (prefers-reduced-motion: reduce) { html body .fo-app .fo-monitor .fx-som.fx-som-pendente { animation: none; } }
 
 @media (max-width: 760px) {
