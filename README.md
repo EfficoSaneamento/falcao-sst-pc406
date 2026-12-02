@@ -8,6 +8,8 @@ https://efficosaneamento.github.io/falcao-sst-pc406/
 - Os dados ficam em itens privados do ArcGIS Online (efficoutilities). Sem login, as páginas abrem vazias.
 - O login usa o aplicativo OAuth **"EWA 360 (GitHub Pages)"** (clientId `lNYt5AOFsvNkreve`, só aceita
   redirecionamento para `efficosaneamento.github.io`).
+- **Login obrigatório:** `ajustes/login.js` (no <head> do index.html) esconde o app até haver login ArcGIS;
+  usa o próprio login do Experience Builder. O `atualizar-site.ps1` reinsere a cada novo download.
 - Não coloque aqui planilhas, exportações, tokens ou senhas.
 
 ## Como atualizar

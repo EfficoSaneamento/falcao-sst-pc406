@@ -52,6 +52,14 @@ if ($h -notmatch 'ajustes/falcao\.css') {
   [IO.File]::WriteAllText($idx, $h, (New-Object Text.UTF8Encoding($false)))
   Write-Host 'Aviso sonoro reinserido no index.html'
 }
+# portão de login (ajustes/login.js): no <head>, sem defer, para esconder o app antes de ele desenhar
+$h = [IO.File]::ReadAllText($idx)
+if ($h -notmatch 'ajustes/login\.js') {
+  $v = [DateTime]::Now.ToString('yyyyMMddHHmm')
+  $h = $h.Replace('</head>', "<script src=`"../../ajustes/login.js?v=$v`"></script></head>")
+  [IO.File]::WriteAllText($idx, $h, (New-Object Text.UTF8Encoding($false)))
+  Write-Host 'Portão de login reinserido no index.html'
+}
 if (-not (Test-Path (Join-Path $site '.nojekyll'))) { New-Item (Join-Path $site '.nojekyll') -ItemType File | Out-Null }
 Remove-Item $tmp -Recurse -Force
 Write-Host 'Pronto. Confira e depois: git add -A; git commit -m "Atualização"; git push'
