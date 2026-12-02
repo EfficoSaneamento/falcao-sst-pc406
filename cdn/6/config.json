@@ -1,0 +1,1273 @@
+{
+  "pages": {
+    "page_oper_overview": {
+      "id": "page_oper_overview",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Visão Geral",
+      "isVisible": true,
+      "isDefault": true,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_overview",
+        "MEDIUM": "layout_oper_overview",
+        "SMALL": "layout_oper_overview"
+      }
+    },
+    "page_oper_documents": {
+      "id": "page_oper_documents",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Análise Documental",
+      "isVisible": true,
+      "isDefault": false,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_documents",
+        "MEDIUM": "layout_oper_documents",
+        "SMALL": "layout_oper_documents"
+      }
+    },
+    "page_oper_events": {
+      "id": "page_oper_events",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Eventos Registrados",
+      "isVisible": true,
+      "isDefault": false,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_events",
+        "MEDIUM": "layout_oper_events",
+        "SMALL": "layout_oper_events"
+      }
+    },
+    "page_oper_inspections": {
+      "id": "page_oper_inspections",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Inspeções e Ocorrências",
+      "isVisible": true,
+      "isDefault": false,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_inspections",
+        "MEDIUM": "layout_oper_inspections",
+        "SMALL": "layout_oper_inspections"
+      }
+    },
+    "page_oper_indicators": {
+      "id": "page_oper_indicators",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Indicadores SST",
+      "isVisible": true,
+      "isDefault": false,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_indicators",
+        "MEDIUM": "layout_oper_indicators",
+        "SMALL": "layout_oper_indicators"
+      }
+    },
+    "page_oper_monitoring": {
+      "id": "page_oper_monitoring",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "label": "Monitoramento",
+      "isVisible": true,
+      "isDefault": false,
+      "header": false,
+      "footer": false,
+      "bodyBackgroundColor": "#f2f4f4",
+      "bodyTextColor": "#1f3b4d",
+      "layout": {
+        "LARGE": "layout_oper_monitoring",
+        "MEDIUM": "layout_oper_monitoring",
+        "SMALL": "layout_oper_monitoring"
+      }
+    }
+  },
+  "layouts": {
+    "layout_oper_overview": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_overview",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_oper_documents": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_documents",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_oper_events": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_events",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_oper_inspections": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_inspections",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_oper_indicators": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_indicators",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    },
+    "layout_oper_monitoring": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_oper_monitoring",
+          "bbox": {
+            "left": "0%",
+            "right": "0%",
+            "top": "0%",
+            "bottom": "0%",
+            "width": "100%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0"
+      ]
+    }
+  },
+  "exbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/shared-theme/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "5b6a1d634c7e45e1b52f04dd838c7237",
+  "widgets": {
+    "widget_oper_overview": {
+      "id": "widget_oper_overview",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Visão Geral",
+      "config": {
+        "page": "overview",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406 - CPM GLOBAL AQUA",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "_defaultstr": "{\"page\":\"overview\",\"portalUrl\":\"https://efficoutilities.maps.arcgis.com\",\"security\":{\"scopedItemId\":null,\"readGroupIds\":[],\"editGroupIds\":[],\"serverIsolationVerified\":false,\"verificationEvidence\":null,\"sourceMode\":\"authenticatedFiltered\"},\"scoreFields\":{},\"trafficRules\":{\"yellow\":1000,\"green\":2000},\"scoring\":{\"aggregation\":\"monthly\",\"fieldIncludesSstAndPenalties\":true,\"requireAllBaseComponents\":true,\"excludeMissingMonths\":true,\"corporateWeight\":\"equalContracts\",\"recognitionBasis\":\"periodConsolidated\",\"maximum\":2300,\"methodology\":\"institutional-arcade\",\"competencePolicy\":\"explicit-most-recent\",\"minimum\":-10000},\"contract\":{\"pc\":\"406\",\"name\":\"PC 406 - CPM GLOBAL AQUA\",\"globalId\":null,\"director\":\"\",\"manager\":\"\",\"sourceId\":\"10406\"},\"sourceReferenceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"surveyIntegration\":{\"formItemId\":\"4510fd444b534dac81680fdf9fedc8c0\",\"serviceItemId\":\"70a2372886b7401ea9aac2ed34452615\",\"rootKeyField\":\"id_pc\",\"rootReadonlyVerified\":true,\"editContractModeVerified\":false},\"deadlinePolicy\":{\"days\":\"calendar\",\"startField\":\"data_ocorreica\",\"approved\":true,\"source\":\"Confirmado pelo usuário em 23/11/2026\"},\"monitoring\":{\"intervalMs\":30000,\"reconcileMs\":300000,\"focusMs\":20000,\"overviewMs\":10000,\"transitionMs\":2500,\"alertMs\":5000,\"zoom\":16,\"animations\":true,\"sound\":false,\"photos\":false},\"risk\":{\"version\":\"IRA experimental 1.0\",\"weights\":[0.3,0.15,0.2,0.15,0.1,0.1],\"thresholds\":[25,50,75],\"severity\":{\"desvio\":1,\"incidente\":3,\"acidente\":8,\"fatalidade\":10},\"minInspections\":3,\"frequencySaturation\":5,\"horizonDays\":30},\"map\":{\"basemap\":\"gray-vector\",\"referenceExtent\":null,\"operationalExtent\":null},\"prediction\":{\"model\":\"MPBF\",\"version\":\"2.0\",\"horizonDays\":30},\"centralRefresh\":true}",
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    },
+    "widget_oper_documents": {
+      "id": "widget_oper_documents",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Análise Documental",
+      "config": {
+        "page": "documents",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    },
+    "widget_oper_events": {
+      "id": "widget_oper_events",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Eventos Registrados",
+      "config": {
+        "page": "events",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    },
+    "widget_oper_inspections": {
+      "id": "widget_oper_inspections",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Inspeções e Ocorrências",
+      "config": {
+        "page": "inspections",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    },
+    "widget_oper_indicators": {
+      "id": "widget_oper_indicators",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Indicadores SST",
+      "config": {
+        "page": "indicators",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    },
+    "widget_oper_monitoring": {
+      "id": "widget_oper_monitoring",
+      "uri": "widgets/falcao-pc406-20261202-r1/",
+      "version": "1.2.2",
+      "label": "Monitoramento",
+      "config": {
+        "page": "monitoring",
+        "portalUrl": "https://efficoutilities.maps.arcgis.com",
+        "security": {
+          "scopedItemId": null,
+          "readGroupIds": [],
+          "editGroupIds": [],
+          "serverIsolationVerified": false,
+          "verificationEvidence": null,
+          "sourceMode": "authenticatedFiltered"
+        },
+        "scoreFields": {},
+        "trafficRules": {
+          "yellow": 1000,
+          "green": 2000
+        },
+        "scoring": {
+          "aggregation": "monthly",
+          "fieldIncludesSstAndPenalties": true,
+          "requireAllBaseComponents": true,
+          "excludeMissingMonths": true,
+          "corporateWeight": "equalContracts",
+          "recognitionBasis": "periodConsolidated",
+          "maximum": 2300,
+          "methodology": "institutional-arcade",
+          "competencePolicy": "explicit-most-recent",
+          "minimum": -10000
+        },
+        "contract": {
+          "pc": "406",
+          "name": "PC 406",
+          "globalId": null,
+          "director": "",
+          "manager": "",
+          "sourceId": "10406"
+        },
+        "sourceReferenceItemId": "70a2372886b7401ea9aac2ed34452615",
+        "surveyIntegration": {
+          "formItemId": "4510fd444b534dac81680fdf9fedc8c0",
+          "serviceItemId": "70a2372886b7401ea9aac2ed34452615",
+          "rootKeyField": "id_pc",
+          "rootReadonlyVerified": true,
+          "editContractModeVerified": false
+        },
+        "deadlinePolicy": {
+          "days": "calendar",
+          "startField": "data_ocorreica",
+          "approved": true,
+          "source": "Confirmado pelo usuário em 23/11/2026"
+        },
+        "monitoring": {
+          "intervalMs": 30000,
+          "reconcileMs": 300000,
+          "focusMs": 20000,
+          "overviewMs": 10000,
+          "transitionMs": 2500,
+          "alertMs": 5000,
+          "zoom": 16,
+          "animations": true,
+          "sound": false,
+          "photos": false
+        },
+        "risk": {
+          "version": "IRA experimental 1.0",
+          "weights": [
+            0.3,
+            0.15,
+            0.2,
+            0.15,
+            0.1,
+            0.1
+          ],
+          "thresholds": [
+            25,
+            50,
+            75
+          ],
+          "severity": {
+            "desvio": 1,
+            "incidente": 3,
+            "acidente": 8,
+            "fatalidade": 10
+          },
+          "minInspections": 3,
+          "frequencySaturation": 5,
+          "horizonDays": 30
+        },
+        "map": {
+          "basemap": "gray-vector",
+          "referenceExtent": null,
+          "operationalExtent": null
+        },
+        "prediction": {
+          "model": "MPBF",
+          "version": "2.0",
+          "horizonDays": 30
+        },
+        "centralRefresh": true
+      }
+    }
+  },
+  "widgetsManifest": {
+    "widgets/falcao-operacional/": {
+      "name": "falcao-operacional",
+      "label": "Falcão SST | Operacional",
+      "type": "widget",
+      "version": "1.0.0",
+      "exbVersion": "1.21.0",
+      "author": "EFFICO",
+      "description": "Gestão operacional por contrato, com acesso ArcGIS restrito e componentes compartilhados.",
+      "properties": {
+        "notShareDynamicModules": true
+      },
+      "translatedLocales": [
+        "pt-br",
+        "en"
+      ],
+      "defaultSize": {
+        "width": 1200,
+        "height": 800
+      }
+    }
+  },
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "messageConfigs": {
+    "messageConfig_1": {
+      "id": "messageConfig_1",
+      "widgetId": "widget_137",
+      "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+      "actions": [
+        {
+          "actionId": "widget_141-zoomToFeature-1769621777761",
+          "widgetId": "widget_141",
+          "sectionId": null,
+          "messageWidgetId": "widget_137",
+          "actionName": "zoomToFeature",
+          "description": null,
+          "config": {
+            "useDataSource": {
+              "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+              "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+              "rootDataSourceId": "dataSource_6",
+              "dataViewId": "dataView_2"
+            },
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+                "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+                "rootDataSourceId": "dataSource_6",
+                "dataViewId": "dataView_2"
+              }
+            ],
+            "goToInitialMapExtentWhenSelectionCleared": false,
+            "useAnyTriggerData": true
+          },
+          "version": "1.19.0",
+          "useDataSources": [
+            {
+              "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+              "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+              "rootDataSourceId": "dataSource_6",
+              "dataViewId": "dataView_2"
+            }
+          ]
+        }
+      ]
+    },
+    "messageConfig_2": {
+      "id": "messageConfig_2",
+      "widgetId": "widget_156",
+      "messageType": "DATA_RECORDS_SELECTION_CHANGE",
+      "actions": [
+        {
+          "actionId": "widget_159-zoomToFeature-1769621777761",
+          "widgetId": "widget_159",
+          "sectionId": null,
+          "messageWidgetId": "widget_156",
+          "actionName": "zoomToFeature",
+          "description": null,
+          "config": {
+            "useDataSource": {
+              "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+              "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+              "rootDataSourceId": "dataSource_6",
+              "dataViewId": "dataView_2"
+            },
+            "useDataSources": [
+              {
+                "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+                "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+                "rootDataSourceId": "dataSource_6",
+                "dataViewId": "dataView_2"
+              }
+            ],
+            "goToInitialMapExtentWhenSelectionCleared": false,
+            "useAnyTriggerData": true
+          },
+          "version": "1.19.0",
+          "useDataSources": [
+            {
+              "dataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3-dataView_2",
+              "mainDataSourceId": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+              "rootDataSourceId": "dataSource_6",
+              "dataViewId": "dataView_2"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "attributes": {
+    "portalUrl": "https://efficoutilities.maps.arcgis.com",
+    "executiveSourceItemId": "70a2372886b7401ea9aac2ed34452615",
+    "name": "Falcão SST | PC 406",
+    "operationalContractPc": "406",
+    "operationalSourceId": "10406",
+    "isWebTier": false,
+    "clientId": "lNYt5AOFsvNkreve",
+    "express": false,
+    "title": "Falcão SST | PC 406",
+    "description": "Gestão operacional de inspeções, ocorrências e tratativas do PC 406.",
+    "type": "Web Experience",
+    "thumbnail": "thumbnail/thumbnail1796212440669.png"
+  },
+  "timestamp": 1796212440564,
+  "sharedThemeVariables": {
+    "header": {},
+    "body": {},
+    "button": {}
+  },
+  "dataSources": {
+    "dataSource_6": {
+      "id": "dataSource_6",
+      "type": "WEB_MAP",
+      "sourceLabel": "FALCÃO SST - GESTÃO OPERACIONAL",
+      "itemId": "6c2cbe6854034cdd9541dcc0cd9f23ee",
+      "portalUrl": "https://efficoutilities.maps.arcgis.com",
+      "childDataSourceJsons": {
+        "19c0491f3be-layer-2": {
+          "id": "dataSource_6-19c0491f3be-layer-2",
+          "type": "GROUP_LAYER",
+          "sourceLabel": "FALCÃO SST ",
+          "childDataSourceJsons": {
+            "19c0491f732-layer-3": {
+              "id": "dataSource_6-19c0491f3be-layer-2-19c0491f732-layer-3",
+              "type": "FEATURE_LAYER",
+              "sourceLabel": "REGISTROS E OCORRÊNCIAS",
+              "portalUrl": "https://www.arcgis.com",
+              "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+              "layerId": "1",
+              "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/1",
+              "dataViews": {
+                "dataView_1": {
+                  "id": "dataView_1",
+                  "label": "Ocorrências",
+                  "where": {
+                    "logicalOperator": "AND",
+                    "parts": [
+                      {
+                        "type": "SINGLE",
+                        "jimuFieldName": "registrar_ocorrencia",
+                        "operator": "STRING_OPERATOR_IS",
+                        "valueOptions": {
+                          "isValid": true,
+                          "sourceType": "UNIQUE",
+                          "inputEditor": "SIMPLE_SELECT",
+                          "value": [
+                            {
+                              "value": "sim",
+                              "label": "Sim"
+                            }
+                          ]
+                        },
+                        "displayType": "NONE",
+                        "askForValueOptions": null,
+                        "displayLabel": null,
+                        "caseSensitive": false
+                      }
+                    ],
+                    "sql": "registrar_ocorrencia = 'sim'",
+                    "displaySQL": "(Regitrar ocorrência? = 'Sim')"
+                  }
+                },
+                "dataView_2": {
+                  "id": "dataView_2",
+                  "label": "Ocorrências não tratadas",
+                  "where": {
+                    "logicalOperator": "AND",
+                    "parts": [
+                      {
+                        "type": "SINGLE",
+                        "jimuFieldName": "registrar_ocorrencia",
+                        "operator": "STRING_OPERATOR_IS",
+                        "valueOptions": {
+                          "isValid": true,
+                          "sourceType": "UNIQUE",
+                          "inputEditor": "SIMPLE_SELECT",
+                          "value": [
+                            {
+                              "value": "sim",
+                              "label": "Sim"
+                            }
+                          ]
+                        },
+                        "displayType": "NONE",
+                        "askForValueOptions": null,
+                        "displayLabel": null,
+                        "caseSensitive": false
+                      },
+                      {
+                        "type": "SINGLE",
+                        "jimuFieldName": "houve_tratativa",
+                        "operator": "STRING_OPERATOR_IS",
+                        "valueOptions": {
+                          "isValid": true,
+                          "sourceType": "UNIQUE",
+                          "inputEditor": "SIMPLE_SELECT",
+                          "value": [
+                            {
+                              "value": "nao",
+                              "label": "Não"
+                            }
+                          ]
+                        },
+                        "displayType": "NONE",
+                        "askForValueOptions": null,
+                        "displayLabel": null,
+                        "caseSensitive": false
+                      }
+                    ],
+                    "sql": "(registrar_ocorrencia = 'sim') AND (houve_tratativa = 'nao')",
+                    "displaySQL": "(Regitrar ocorrência? = 'Sim') e (Houve tratativas? = 'Não')"
+                  }
+                },
+                "dataView_3": {
+                  "id": "dataView_3",
+                  "label": "Acima de maio",
+                  "where": {
+                    "logicalOperator": "AND",
+                    "parts": [
+                      {
+                        "type": "SINGLE",
+                        "jimuFieldName": "data_registro",
+                        "operator": "DATE_OPERATOR_IS_ON_OR_AFTER",
+                        "valueOptions": {
+                          "isValid": true,
+                          "sourceType": "USER_INPUT",
+                          "inputEditor": "DATE_TIME_PICKER",
+                          "value": [
+                            {
+                              "value": 1777604400000,
+                              "label": "01/05/2026, 12:00 AM",
+                              "isUTC": true
+                            }
+                          ]
+                        },
+                        "displayType": "NONE",
+                        "askForValueOptions": null,
+                        "displayLabel": null,
+                        "caseSensitive": false
+                      }
+                    ],
+                    "sql": "data_registro >= timestamp '2026-05-01 03:00:00'",
+                    "displaySQL": "(Data do Registro é posterior ou igual a 01/05/2026, 12:00 AM)"
+                  }
+                }
+              }
+            },
+            "19c0491f733-layer-4": {
+              "id": "dataSource_6-19c0491f3be-layer-2-19c0491f733-layer-4",
+              "type": "FEATURE_LAYER",
+              "sourceLabel": "PROJECT CHARTER",
+              "portalUrl": "https://www.arcgis.com",
+              "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+              "layerId": "0",
+              "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/0"
+            }
+          },
+          "isHidden": false
+        },
+        "19c04922acc-layer-11": {
+          "id": "dataSource_6-19c04922acc-layer-11",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "FALCÃO SST  - Analise documental",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+          "layerId": "2",
+          "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/2"
+        },
+        "19c04922acc-layer-10": {
+          "id": "dataSource_6-19c04922acc-layer-10",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "FALCÃO SST  - Eventos",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+          "layerId": "3",
+          "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/3"
+        },
+        "19c0491f734-layer-6": {
+          "id": "dataSource_6-19c0491f734-layer-6",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "FALCÃO SST  - Analise documental",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+          "layerId": "2",
+          "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/2"
+        },
+        "19c0491f733-layer-5": {
+          "id": "dataSource_6-19c0491f733-layer-5",
+          "type": "FEATURE_LAYER",
+          "sourceLabel": "FALCÃO SST  - Eventos",
+          "portalUrl": "https://www.arcgis.com",
+          "itemId": "c4f78ee1b90d4c478aa3922ad77fd10e",
+          "layerId": "3",
+          "url": "https://services6.arcgis.com/QJAp6nG4ishOkuMg/arcgis/rest/services/service_12f856f7ae644e849836e251ded81009/FeatureServer/3"
+        }
+      },
+      "isHidden": false
+    }
+  },
+  "pageStructure": [
+    {
+      "page_oper_overview": []
+    },
+    {
+      "page_oper_documents": []
+    },
+    {
+      "page_oper_events": []
+    },
+    {
+      "page_oper_inspections": []
+    },
+    {
+      "page_oper_indicators": []
+    },
+    {
+      "page_oper_monitoring": []
+    }
+  ],
+  "customTheme": {},
+  "utilities": {
+    "utility_1": {
+      "id": "utility_1",
+      "type": "PRINTING",
+      "name": "printTask",
+      "label": "Impressão",
+      "url": "https://utility.arcgisonline.com/arcgis/rest/services/Utilities/PrintingTools/GPServer/Export%20Web%20Map%20Task",
+      "source": "org",
+      "orgSetting": {}
+    }
+  },
+  "mainLocale": "pt-br",
+  "permission": {
+    "restrictions": []
+  }
+}
