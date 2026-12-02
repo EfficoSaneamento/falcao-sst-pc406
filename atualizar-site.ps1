@@ -1,10 +1,13 @@
 ﻿# Atualiza o site com um novo download do Experience Builder (.zip).
 # Uso: powershell -ExecutionPolicy Bypass -File .\atualizar-site.ps1 -Zip "C:\Users\...\Downloads\Falcao.zip"
-# Faz: extrai o pacote, troca index.html e cdn/, coloca o clientId do login ArcGIS, apaga web.config
+# O app fica em falcao/ (a raiz do site é o hub: index.html + hub/, que este script não toca).
+# Faz: extrai o pacote, troca falcao/index.html e falcao/cdn/, coloca o clientId do login ArcGIS, apaga web.config
 # e mantém a versão anterior (cdn/<N>) para quem está com a página aberta. Não faz commit nem push.
 param([Parameter(Mandatory = $true)][string]$Zip)
 $ErrorActionPreference = 'Stop'
 $site = $PSScriptRoot
+$app = Join-Path $site 'falcao'   # pasta do Falcão SST (o hub fica na raiz)
+if (-not (Test-Path $app)) { New-Item $app -ItemType Directory | Out-Null }
 $clientId = 'lNYt5AOFsvNkreve'   # aplicativo OAuth "EWA 360 (GitHub Pages)" (libera efficosaneamento.github.io)
 if (-not (Test-Path -LiteralPath $Zip)) { throw "Arquivo não encontrado: $Zip" }
 
@@ -20,16 +23,16 @@ if (-not (Test-Path (Join-Path $raiz 'index.html'))) {
 }
 
 # versão anterior
-$cdnSite = Join-Path $site 'cdn'
+$cdnSite = Join-Path $app 'cdn'
 $ant = $null
 if (Test-Path $cdnSite) {
   $ant = Get-ChildItem $cdnSite -Directory | Where-Object { $_.Name -match '^\d+$' } | Sort-Object { [int]$_.Name } | Select-Object -Last 1
   if ($ant) { $guarda = Join-Path $env:TEMP "falcao-cdn-anterior"; if (Test-Path $guarda) { Remove-Item $guarda -Recurse -Force }; Copy-Item $ant.FullName $guarda -Recurse }
 }
 
-# troca os arquivos do app (README, .gitignore, .nojekyll e este script ficam)
-foreach ($n in 'index.html', 'service-worker.js', 'cdn') { $p = Join-Path $site $n; if (Test-Path $p) { Remove-Item $p -Recurse -Force } }
-Get-ChildItem $raiz -Force | Where-Object { $_.Name -ne 'web.config' } | Copy-Item -Destination $site -Recurse -Force
+# troca os arquivos do app dentro de falcao/ (ajustes/ fica; hub, README e este script não são tocados)
+foreach ($n in 'index.html', 'service-worker.js', 'cdn') { $p = Join-Path $app $n; if (Test-Path $p) { Remove-Item $p -Recurse -Force } }
+Get-ChildItem $raiz -Force | Where-Object { $_.Name -ne 'web.config' } | Copy-Item -Destination $app -Recurse -Force
 if ($ant -and -not (Test-Path (Join-Path $cdnSite $ant.Name))) {
   Copy-Item (Join-Path $env:TEMP 'falcao-cdn-anterior') (Join-Path $cdnSite $ant.Name) -Recurse
   Write-Host "Versão anterior mantida em cdn/$($ant.Name)"
@@ -43,7 +46,7 @@ foreach ($c in $cfgs) {
   if ($novo -ne $txt) { [IO.File]::WriteAllText($c.FullName, $novo, (New-Object Text.UTF8Encoding($false))); Write-Host "clientId ajustado em $($c.FullName.Substring($site.Length + 1))" }
 }
 # aviso sonoro do Monitoramento (ajustes/falcao.js + .css) fica fora do pacote: reinsere no index.html novo
-$idx = Join-Path $site 'index.html'
+$idx = Join-Path $app 'index.html'
 $h = [IO.File]::ReadAllText($idx)
 if ($h -notmatch 'ajustes/falcao\.css') {
   $v = [DateTime]::Now.ToString('yyyyMMddHHmm')
