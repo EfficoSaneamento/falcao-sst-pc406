@@ -6,3 +6,7 @@
 token*.json
 Thumbs.db
 desktop.ini
+
+# anotações internas de manutenção (ficam só neste computador)
+NOTAS-INTERNAS.md
+atualizar-site.ps1
