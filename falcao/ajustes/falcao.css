@@ -28,3 +28,11 @@
 .fo-monitor .fx-aviso-ok b { color: #b9e0a8; }
 @keyframes fx-aviso-entra { from { opacity: 0; transform: translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .fo-monitor .fx-aviso { animation: none; } }
+
+/* Aba "Olhos do Falcão" (7º botão da barra de páginas; o botão herda o estilo dos outros) */
+html[data-fx-olhos] .fo-app .fo-content { display: none !important; }
+.fx-olhos-painel { display: none; }
+html[data-fx-olhos] .fx-olhos-painel { display: block; margin: 0; background: #f5f6f3; }
+.fx-olhos-painel iframe { display: block; width: 100%; height: 100%; border: 0; }
+html[data-fx-olhos] .fo-header nav button[aria-current=page]:not(.fx-olhos) { background: #ffffff22; border-color: #ffffff55; }
+html[data-fx-olhos] .fo-header nav button.fx-olhos { background: #687b58; border-color: #c8d7bb; }

@@ -278,11 +278,86 @@
   // qualquer clique na página já libera o áudio se o alarme estiver ligado
   document.addEventListener('pointerdown', function () { if (somLigado) audio(); }, true);
 
+  /* ---------- Aba "Olhos do Falcão" ----------
+     7º botão na barra de páginas do widget. Ao clicar, a área do painel dá lugar à página falcao/olhos/
+     (revisão das fotos das inspeções), aberta dentro do app; qualquer outro botão volta ao painel.
+     O DOM do widget não é alterado: só um botão e um painel são acrescentados, e a troca é feita por CSS
+     (atributo data-fx-olhos no <html>). A página recebe o login do app para não pedir de novo. */
+  var OLHOS_URL = noAjuste('../olhos/?embutido=1');
+  var PORTAL_REST = 'https://efficoutilities.maps.arcgis.com/sharing/rest';
+  function navFalcao(app) { return app.querySelector('.fo-header nav'); }
+  function passarSessao() {
+    return sessao().then(function (s) {
+      return Promise.resolve(s.getToken ? s.getToken(PORTAL_REST) : s.token).then(function (token) {
+        if (!token) return;
+        var fim = s.tokenExpires || s.expires;
+        var expira = fim ? new Date(fim).getTime() : Date.now() + 30 * 60000;
+        sessionStorage.setItem('olhos-falcao-sessao', JSON.stringify({ token: token, usuario: s.username || '', expira: expira }));
+      });
+    }).catch(function () { /* sem sessão do app: a página pede o login dela */ });
+  }
+  function abrirOlhos(app) {
+    var conteudo = app.querySelector('.fo-content');
+    var painel = app.querySelector('.fx-olhos-painel');
+    if (!painel) {
+      painel = document.createElement('div');
+      painel.className = 'fx-olhos-painel';
+      if (conteudo && conteudo.parentNode) conteudo.parentNode.insertBefore(painel, conteudo.nextSibling);
+      else app.appendChild(painel);
+    }
+    document.documentElement.setAttribute('data-fx-olhos', '');
+    var b = app.querySelector('.fx-olhos'); if (b) b.setAttribute('aria-pressed', 'true');
+    passarSessao().then(function () {
+      if (!painel.querySelector('iframe')) {
+        var f = document.createElement('iframe');
+        f.src = OLHOS_URL;
+        f.title = 'Olhos do Falcão: revisão das fotos das inspeções';
+        painel.appendChild(f);
+      }
+      ajustarAltura(painel);
+    });
+  }
+  function ajustarAltura(painel) {
+    var topo = painel.getBoundingClientRect().top;
+    painel.style.height = Math.max(560, window.innerHeight - Math.max(0, topo) - 12) + 'px';
+  }
+  function fecharOlhos() {
+    document.documentElement.removeAttribute('data-fx-olhos');
+    document.querySelectorAll('.fx-olhos').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+  }
+  function botaoOlhos(app) {
+    var nav = navFalcao(app);
+    if (!nav || nav.querySelector('.fx-olhos')) return;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'fx-olhos';
+    b.setAttribute('aria-pressed', document.documentElement.hasAttribute('data-fx-olhos') ? 'true' : 'false');
+    var ic = document.createElement('span'); ic.setAttribute('aria-hidden', 'true'); ic.textContent = '◉';
+    b.appendChild(ic); b.appendChild(document.createTextNode('Olhos do Falcão'));
+    b.addEventListener('click', function () { abrirOlhos(app); });
+    nav.appendChild(b);
+    if (!nav.dataset.fxOlhos) {
+      nav.dataset.fxOlhos = '1';
+      // botões do próprio widget: voltam ao painel (o widget troca a página normalmente)
+      nav.addEventListener('click', function (ev) {
+        var bt = ev.target.closest && ev.target.closest('button');
+        if (bt && !bt.classList.contains('fx-olhos')) fecharOlhos();
+      }, true);
+    }
+  }
+  window.addEventListener('resize', function () {
+    if (!document.documentElement.hasAttribute('data-fx-olhos')) return;
+    document.querySelectorAll('.fx-olhos-painel').forEach(ajustarAltura);
+  });
+
   var agendado = false;
   function rodar() {
     agendado = false;
     document.querySelectorAll('.fo-monitor').forEach(function (mon) {
       try { monitorSom(mon); } catch (e) { if (window.console) console.warn('falcao som', e); }
+    });
+    document.querySelectorAll('.fo-app').forEach(function (app) {
+      try { botaoOlhos(app); } catch (e) { if (window.console) console.warn('falcao olhos', e); }
     });
   }
   new MutationObserver(function () {

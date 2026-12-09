@@ -5,6 +5,8 @@
   var D = window.OlhosDados;
   if (/[?&](code|error)=/.test(location.search) && window.opener) return; // janela de retorno do login
 
+  // aberta como aba dentro do painel do Falcão (iframe): o painel e o login são do app
+  if (window.self !== window.top || /[?&]embutido=1/.test(location.search)) document.documentElement.classList.add('ol-embutido');
   var $ = function (id) { return document.getElementById(id); };
   var estado = { form: null, contrato: null, inspecoes: [], ocorrencias: [], sugestoes: null, insp: null, fotoIdx: 0, busca: '', filtro: 'todas' };
   var miniaturas = {}; // cache de object URLs: "camada/oid/anexo" -> url
