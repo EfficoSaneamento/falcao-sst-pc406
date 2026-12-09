@@ -61,6 +61,8 @@ h1, h2, h3 { margin: 0; color: var(--azul); }
 .cod { font-size: 13px; font-weight: 700; color: var(--texto); letter-spacing: .5px; }
 .card h3 { font-size: 20px; margin-bottom: 12px; }
 .card p { margin: 0 0 22px; color: var(--texto); font-size: 15px; }
+.sub-link { display: inline-block; margin: -8px 0 20px; font-size: 14px; font-weight: 600; color: var(--verde); text-decoration: none; }
+.sub-link:hover { text-decoration: underline; }
 .card-pe { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .st { font-size: 13px; background: var(--suave); border: 1px solid var(--borda); border-radius: 3px; padding: 4px 9px; color: var(--texto); }
 .st.ok { background: #eef1ec; color: #3e4c33; }

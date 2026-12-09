@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Olhos do Falcão | PC 406</title>
+<link rel="icon" href="../../hub/efficogis.png">
+<link rel="stylesheet" href="olhos.css?v=1">
+<script src="olhos-dados.js?v=1"></script>
+<script>if (OlhosDados.tratarRetorno()) document.write('<p style="font:14px Segoe UI,sans-serif;padding:24px">Login concluído. Pode fechar esta janela.</p>');</script>
+</head>
+<body>
+<div id="ol-entrada" class="ol-entrada">
+  <div class="ol-cx">
+    <p class="ol-sobre">FALCÃO SST · PC 406</p>
+    <h1>Olhos do Falcão</h1>
+    <p class="ol-msg">Revisão das fotos das inspeções de campo.</p>
+    <button type="button" class="ol-bt ol-bt-pri" id="ol-entrar">Entrar com a conta ArcGIS</button>
+    <small>Acesso restrito a usuários autorizados da organização.</small>
+  </div>
+</div>
+
+<div id="ol-app" class="ol-app" hidden>
+  <header class="ol-topo">
+    <div class="ol-marca">
+      <span class="ol-olho" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3.2"/></svg></span>
+      <div><strong>Olhos do Falcão</strong><span id="ol-sub">Revisão das fotos das inspeções</span></div>
+    </div>
+    <nav class="ol-acoes">
+      <a class="ol-bt ol-bt-sec" href="../">Painel Falcão</a>
+      <button type="button" class="ol-bt ol-bt-sec" id="ol-atualizar">Atualizar</button>
+      <span class="ol-usuario" id="ol-usuario"></span>
+      <button type="button" class="ol-link" id="ol-sair">Sair</button>
+    </nav>
+  </header>
+
+  <section class="ol-kpis" id="ol-kpis" aria-label="Resumo"></section>
+  <div class="ol-faixa-ia" id="ol-faixa-ia" hidden></div>
+
+  <main class="ol-corpo">
+    <aside class="ol-lista" aria-label="Inspeções">
+      <div class="ol-lista-topo">
+        <input type="search" id="ol-busca" placeholder="Buscar obra, atividade ou técnico" aria-label="Buscar inspeção">
+        <select id="ol-filtro" aria-label="Filtrar inspeções">
+          <option value="todas">Todas as inspeções</option>
+          <option value="abertas">Com fotos a revisar</option>
+          <option value="ocorrencia">Com ocorrência</option>
+        </select>
+      </div>
+      <div id="ol-inspecoes" class="ol-inspecoes" role="list"></div>
+    </aside>
+    <section class="ol-detalhe" id="ol-detalhe" aria-live="polite"></section>
+  </main>
+</div>
+
+<div id="ol-visor" class="ol-visor" hidden role="dialog" aria-modal="true" aria-label="Foto da inspeção">
+  <div class="ol-visor-foto">
+    <button type="button" class="ol-nav ol-ant" id="ol-ant" aria-label="Foto anterior">‹</button>
+    <img id="ol-img" alt="">
+    <button type="button" class="ol-nav ol-prox" id="ol-prox" aria-label="Próxima foto">›</button>
+    <span class="ol-contador" id="ol-contador"></span>
+  </div>
+  <aside class="ol-visor-painel" id="ol-painel"></aside>
+  <button type="button" class="ol-fechar" id="ol-fechar" aria-label="Fechar">×</button>
+</div>
+
+<dialog id="ol-form" class="ol-form" aria-labelledby="ol-form-t"></dialog>
+<div id="ol-aviso" class="ol-aviso" role="status" hidden></div>
+
+<script src="olhos.js?v=1"></script>
+</body>
+</html>
