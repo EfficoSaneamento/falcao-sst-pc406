@@ -199,6 +199,7 @@
         });
       }
       vigia.conhecidos = atual;
+      vigia.ultimaOk = Date.now();
       if (novos.length) {
         som('sirene');
         avisar('alerta', '⚠ ' + (novos.length > 1 ? novos.length + ' novos registros críticos' : 'Novo registro crítico'),
@@ -350,17 +351,124 @@
     document.querySelectorAll('.fx-olhos-painel').forEach(ajustarAltura);
   });
 
+  /* ---------- Refinamentos visuais ----------
+     Só marcam classes/atributos e inserem avisos próprios (.fx-*); o widget continua dono dos dados e dos cliques.
+     Cuidado: o observador abaixo reage a mudança de classe, então só altera o DOM quando o estado muda de fato. */
+  function marcar(el, cls, ligado) {
+    if (el.classList.contains(cls) !== !!ligado) el.classList.toggle(cls, !!ligado);
+  }
+  function texto(el, t) { if (el.textContent !== t) el.textContent = t; }
+  function atributo(el, nome, v) { if (el.getAttribute(nome) !== v) el.setAttribute(nome, v); }
+  function isoLocal(d) { return d.toLocaleDateString('en-CA'); }
+  function rotuloDe(campo) {
+    var lb = campo.closest('label'); if (!lb) return '';
+    var t = lb.firstChild && lb.firstChild.nodeType === 3 ? lb.firstChild.nodeValue : lb.textContent;
+    return String(t || '').trim();
+  }
+
+  // 1) Aviso de filtro ativo: os filtros ficam guardados por aba e é fácil esquecer um ligado
+  function filtrosAtivos(app) {
+    var hoje = isoLocal(new Date()), n = new Date(), inicioMes = isoLocal(new Date(n.getFullYear(), n.getMonth(), 1, 12));
+    var ativos = [];
+    app.querySelectorAll('.fo-content .fo-filters select, .fo-content .fo-filters input').forEach(function (c) {
+      var nome = rotuloDe(c), ativo = false;
+      if (c.tagName === 'SELECT') ativo = !/compet/i.test(nome) && c.value !== '' && c.value !== 'all';
+      else if (c.type === 'date') ativo = !!c.value && ((/^de$/i.test(nome) && c.value !== inicioMes) || (/^até$/i.test(nome) && c.value !== hoje));
+      else if (c.type === 'number') ativo = c.value !== '';
+      var lb = c.closest('label'); if (lb) marcar(lb, 'fx-filtro-ativo', ativo);
+      if (ativo) {
+        var nomeCurto = /^(de|até)$/i.test(nome) ? 'Período' : nome;
+        if (ativos.indexOf(nomeCurto) < 0) ativos.push(nomeCurto);
+      }
+    });
+    return ativos;
+  }
+  function botaoLimparDoWidget(app) {
+    return [].filter.call(app.querySelectorAll('.fo-content button'), function (b) { return !b.closest('.fx-filtros') && /^Limpar filtros/i.test(b.textContent.trim()); })[0];
+  }
+  function avisoFiltros(app) {
+    var cont = app.querySelector('.fo-content'); if (!cont) return;
+    var lista = filtrosAtivos(app);
+    var bar = cont.querySelector(':scope > .fx-filtros');
+    if (!lista.length) { if (bar) bar.remove(); return; }
+    if (!bar) {
+      bar = document.createElement('div'); bar.className = 'fx-filtros'; bar.setAttribute('role', 'status');
+      var ic = document.createElement('span'); ic.className = 'fx-filtros-ic'; ic.setAttribute('aria-hidden', 'true'); ic.textContent = '⚲';
+      var t = document.createElement('span'); t.className = 'fx-filtros-txt';
+      var ver = document.createElement('button'); ver.type = 'button'; ver.className = 'fx-filtros-ver'; ver.textContent = 'Ver filtros';
+      ver.addEventListener('click', function () {
+        var f = app.querySelector('.fo-content .fo-filters .fx-filtro-ativo') || app.querySelector('.fo-content .fo-filters');
+        if (f) f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      var limpar = document.createElement('button'); limpar.type = 'button'; limpar.className = 'fx-filtros-limpar'; limpar.textContent = 'Limpar filtros';
+      limpar.addEventListener('click', function () { var b = botaoLimparDoWidget(app); if (b) b.click(); });
+      bar.appendChild(ic); bar.appendChild(t); bar.appendChild(ver); bar.appendChild(limpar);
+      cont.insertBefore(bar, cont.firstChild);
+    }
+    var txt = (lista.length === 1 ? 'Filtro aplicado: ' : lista.length + ' filtros aplicados: ') + lista.join(' · ') + '. Os números abaixo mostram só o que passa nesses filtros.';
+    texto(bar.querySelector('.fx-filtros-txt'), txt);
+    var lim = bar.querySelector('.fx-filtros-limpar'), temLimpar = !!botaoLimparDoWidget(app);
+    if (lim.hidden === temLimpar) lim.hidden = !temLimpar;
+  }
+
+  // 2) Indicadores: cor só no que pede ação e está acima de zero; "sem avaliação"/"sem dados" no lugar do traço
+  var KPI_ACAO = /pendente|vencid|cr[ií]tic|atrasad|paralisa|acidente|fatalidade|afastamento/i;
+  function indicadores(app) {
+    app.querySelectorAll('.fo-kpi').forEach(function (k) {
+      var rot = k.querySelector('small'), num = k.querySelector('strong'); if (!rot || !num) return;
+      var r = rot.textContent, t = num.textContent.trim();
+      var vazio = t === '' || t === '—';
+      var v = parseFloat(t.replace(/\./g, '').replace(',', '.'));
+      marcar(k, 'fx-kpi-alerta', !vazio && !k.classList.contains('accent') && KPI_ACAO.test(r) && !/^\s*conclu|sem\s/i.test(r) && v > 0);
+      marcar(k, 'fx-kpi-vazio', vazio);
+      if (vazio) atributo(num, 'data-fx-vazio', /nota|[ií]ndice|pontua|avalia/i.test(r) ? 'sem avaliação' : 'sem dados');
+    });
+  }
+
+  // 3) Barra do mapa: botões de navegação viram ícones agrupados (o nome continua na dica e no leitor de tela)
+  var ICONES_MAPA = { 'Ampliar': '+', 'Reduzir': '−', 'Extensão de referência': '⌂', 'Enquadrar registros': '⊡', 'Mapa / satélite': '◐', 'Tela cheia': '⤢', 'Limpar seleção': '✕' };
+  function barraMapa(app) {
+    app.querySelectorAll('.fo-map-tools > button').forEach(function (b) {
+      var t = b.textContent.trim(), ic = ICONES_MAPA[t];
+      if (ic) { atributo(b, 'data-fx-icone', ic); atributo(b, 'title', t); atributo(b, 'aria-label', t); }
+      else if (/pulsos/i.test(t)) marcar(b, 'fx-pulsos', true);
+    });
+  }
+
+  // 4) Monitoramento/TV: há quanto tempo os dados foram conferidos no ArcGIS (consulta do aviso sonoro, a cada 30 s)
+  function frescor(mon) {
+    var head = mon.querySelector('.fo-monitor-status') || mon.querySelector(':scope > footer') || mon.querySelector(':scope > header');
+    if (!head) return;
+    var chip = mon.querySelector('.fx-frescor');
+    if (!chip) { chip = document.createElement('span'); chip.className = 'fx-frescor'; chip.setAttribute('aria-live', 'off'); }
+    if (chip.parentNode !== head) head.appendChild(chip);
+    var t, velho = false;
+    if (!vigia.ultimaOk) t = 'Conferindo dados…';
+    else {
+      var s = Math.max(0, Math.round((Date.now() - vigia.ultimaOk) / 1000));
+      t = s < 60 ? 'Dados conferidos há ' + (s < 10 ? 'instantes' : s + ' s') : 'Dados conferidos há ' + Math.floor(s / 60) + ' min';
+      velho = s > 120;
+    }
+    texto(chip, '● ' + t);
+    marcar(chip, 'fx-frescor-velho', velho);
+  }
+  setInterval(function () { document.querySelectorAll('.fo-monitor').forEach(function (m) { try { frescor(m); } catch (e) {} }); }, 5000);
+
   var agendado = false;
+  function agendar() { if (!agendado) { agendado = true; requestAnimationFrame(rodar); } }
   function rodar() {
     agendado = false;
     document.querySelectorAll('.fo-monitor').forEach(function (mon) {
-      try { monitorSom(mon); } catch (e) { if (window.console) console.warn('falcao som', e); }
+      try { monitorSom(mon); frescor(mon); } catch (e) { if (window.console) console.warn('falcao som', e); }
     });
     document.querySelectorAll('.fo-app').forEach(function (app) {
       try { botaoOlhos(app); } catch (e) { if (window.console) console.warn('falcao olhos', e); }
+      try { avisoFiltros(app); indicadores(app); barraMapa(app); } catch (e) { if (window.console) console.warn('falcao visual', e); }
     });
   }
-  new MutationObserver(function () {
-    if (!agendado) { agendado = true; requestAnimationFrame(rodar); }
-  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  new MutationObserver(agendar)
+    .observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+  // trocar um filtro muda só o valor do campo (sem mudança no DOM até o widget redesenhar)
+  document.addEventListener('change', agendar, true);
+  document.addEventListener('input', agendar, true);
 })();

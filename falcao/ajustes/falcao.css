@@ -1,5 +1,5 @@
-/* Estilo só do aviso sonoro da central de Monitoramento (botão de som e cartão de aviso).
-   O visual do widget fica como veio do Experience Builder. */
+/* Ajustes por cima do widget do Falcão (o código do widget não é alterado):
+   aviso sonoro do Monitoramento, aba Olhos do Falcão e refinamentos visuais (filtros, indicadores, mapa, TV). */
 
 /* Botão "Ativar aviso sonoro" na faixa de situação */
 .fo-monitor .fx-som {
@@ -36,3 +36,45 @@ html[data-fx-olhos] .fx-olhos-painel { display: block; margin: 0; background: #f
 .fx-olhos-painel iframe { display: block; width: 100%; height: 100%; border: 0; }
 html[data-fx-olhos] .fo-header nav button[aria-current=page]:not(.fx-olhos) { background: #ffffff22; border-color: #ffffff55; }
 html[data-fx-olhos] .fo-header nav button.fx-olhos { background: #687b58; border-color: #c8d7bb; }
+
+/* ---------- Refinamentos visuais (classes marcadas pelo falcao.js) ---------- */
+
+/* Aviso de filtro ativo, no topo do conteúdo de cada página */
+.fo-app .fx-filtros {
+  position: sticky; top: 0; z-index: 6; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  margin: 0 0 14px; padding: 9px 12px 9px 14px; border-radius: 10px;
+  background: #fff7e3; border: 1px solid #e3c472; color: #4f3d10; font-size: 14px; line-height: 1.35;
+  box-shadow: 0 2px 6px rgba(31, 59, 77, .08);
+}
+.fo-app .fx-filtros-ic { font-size: 17px; color: #a87b12; transform: rotate(-45deg); }
+.fo-app .fx-filtros-txt { flex: 1 1 260px; }
+.fo-app .fx-filtros button { font-size: 13px; padding: 5px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.fo-app .fx-filtros-ver { background: transparent; border: 1px solid #c9a54a; color: #4f3d10; }
+.fo-app .fx-filtros-limpar { background: #1f3b4d; border: 1px solid #1f3b4d; color: #fff; }
+.fo-app .fo-filters label.fx-filtro-ativo { color: #7a5a0c; }
+.fo-app .fo-filters label.fx-filtro-ativo select,
+.fo-app .fo-filters label.fx-filtro-ativo input { border-color: #c99a2e; background-color: #fffaf0; box-shadow: 0 0 0 2px #f3dfa6; }
+
+/* Indicadores: cartão limpo (sem o triângulo decorativo), cor só no que pede ação */
+.fo-app .fo-kpi:not(.accent) { background: #fff; border-left: 4px solid #d3dccd; }
+.fo-app .fo-kpi.fx-kpi-alerta { background: #fdf3f3; border-color: #f0cfd1; border-left-color: #bc2635; }
+.fo-app .fo-kpi.fx-kpi-alerta strong { color: #a51f2c; }
+.fo-app .fo-kpi.fx-kpi-vazio strong { font-size: 0 !important; }
+.fo-app .fo-kpi.fx-kpi-vazio strong::after { content: attr(data-fx-vazio); font-size: 15px; font-weight: 600; font-style: italic; color: #7a857f; }
+.fo-app .fo-kpi.accent.fx-kpi-vazio strong::after { color: #dfe7da; }
+
+/* Barra do mapa: filtros à esquerda; pulsos e ícones de navegação agrupados à direita */
+.fo-app .fo-map-tools > button.fx-pulsos { order: 1; margin-left: auto; height: 36px; padding: 0 12px !important; font-size: 12px; }
+.fo-app .fo-map-tools > button[data-fx-icone] {
+  order: 2; font-size: 0 !important; width: 36px; height: 36px; padding: 0 !important; margin-left: -9px;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 0;
+}
+.fo-app .fo-map-tools > button[data-fx-icone]::before { content: attr(data-fx-icone); font-size: 17px; line-height: 1; }
+.fo-app .fo-map-tools > button[data-fx-icone="+"] { border-radius: 8px 0 0 8px; margin-left: 0; }
+.fo-app .fo-map-tools > button[data-fx-icone="✕"] { border-radius: 0 8px 8px 0; }
+.fo-app .fo-map-tools > button[data-fx-icone]:hover { position: relative; z-index: 1; }
+
+/* Monitoramento / TV: frescor dos dados e números maiores */
+.fo-monitor .fx-frescor { flex: 0 0 auto; align-self: center; font-size: 13px; color: #cfe6c4; white-space: nowrap; }
+.fo-monitor .fx-frescor.fx-frescor-velho { color: #f2c46b; }
+.fo-monitor-full .fo-tv-metric b { font-size: clamp(26px, 2.3vw, 54px); }
