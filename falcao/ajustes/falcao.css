@@ -215,3 +215,25 @@ html body .fo-app .fo-photos a:hover img { transform: scale(1.02); }
   html body .fo-app .fo-map-tools > button[data-fx-icone] { width: 42px; height: 42px; }
   html body .fo-app .fo-map-wrap, html body .fo-app .fo-map { min-height: 340px; }
 }
+
+/* Falcão Predict (cartão .fp-card) */
+html body .fo-app .fp-card .fo-body { padding: 16px 20px; }
+html body .fo-app .fp-controls { margin-bottom: 12px; }
+html body .fo-app .fp-controls label { flex-direction: row; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--fx-cinza); text-transform: uppercase; letter-spacing: .4px; }
+html body .fo-app .fp-controls select, html body .fo-app .fp-controls input { padding: 6px 10px; border-radius: 8px; text-transform: none; }
+html body .fo-app .fp-label { font-size: 12px; font-weight: 700; color: var(--fx-cinza); text-transform: uppercase; letter-spacing: .4px; margin-bottom: 6px; }
+html body .fo-app .fp-value { color: var(--fx-azul); font-weight: 700; }
+html body .fo-app .fp-horizon { max-width: 760px; color: var(--fx-tinta); }
+html body .fo-app .fp-compact-main small { color: var(--fx-cinza); font-size: 12.5px; }
+/* sem cálculo: em vez do "—" gigante, um texto claro e a explicação em destaque */
+html body .fo-app .fp-card.fx-fp-vazio .fp-compact-main { grid-template-columns: minmax(0, 1fr); }
+html body .fo-app .fp-card.fx-fp-vazio .fp-value { font-size: 0 !important; line-height: 1; }
+html body .fo-app .fp-card.fx-fp-vazio .fp-value::after { content: "Sem cálculo no momento"; font-size: 20px; font-weight: 700; color: var(--fx-cinza); }
+html body .fo-app .fp-card.fx-fp-vazio .fp-horizon { margin: 10px 0; padding: 10px 14px; background: #fff7e3; border: 1px solid #ecd697; border-left: 4px solid #c99a2e; border-radius: 8px; color: #4f3d10; }
+html body .fo-app .fp-caption { justify-content: flex-start; flex-wrap: wrap; gap: 8px 14px; }
+html body .fo-app .fp-caption > small { font-size: 12px; color: var(--fx-cinza); }
+html body .fo-app .fp-caption > button { margin-left: auto; padding: 6px 12px; border: 1px solid #d5ddd6; border-radius: 8px; font-size: 12.5px; }
+html body .fo-app .fp-caption > button:hover { background: var(--fx-verde-claro); }
+html body .fo-app .fp-badge { font-size: 12px; font-weight: 600; background: var(--fx-verde-claro); color: #2f6a2c; padding: 4px 12px; }
+html body .fo-app .fp-card.fx-fp-vazio .fp-badge { background: #fdf0c7; color: #7a5a0c; }
+@media (max-width: 900px) { html body .fo-app .fp-caption > button { margin-left: 0; } }

@@ -473,6 +473,11 @@
   // indicadores: o rótulo fica em até 2 linhas; o nome completo vai para a dica do mouse
   function dicasIndicadores(app) {
     app.querySelectorAll('.fo-kpi > small').forEach(function (s) { atributo(s, 'title', s.textContent.trim()); });
+    // Falcão Predict sem probabilidade calculada ("—"): o CSS troca o traço gigante por um texto claro
+    app.querySelectorAll('.fp-card').forEach(function (c) {
+      var v = c.querySelector('.fp-value'), t = v ? v.textContent.trim() : '';
+      marcar(c, 'fx-fp-vazio', !!v && (t === '' || t === '—' || t === '-'));
+    });
   }
 
   // aviso legal longo no rodapé de painel vira "ⓘ Sobre estes números" (clique abre/fecha)
