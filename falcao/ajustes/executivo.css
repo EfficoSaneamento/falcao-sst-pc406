@@ -89,13 +89,6 @@ html[data-fx-exec] body { overflow: hidden; }
 /* Pirâmide de Bird */
 .fx-exec-bird { padding: 14px; }
 .fx-exec-piramide { display: flex; flex-direction: column; gap: 7px; margin-top: 10px; }
-.fx-b-linha { display: grid; grid-template-columns: 92px minmax(0, 1fr) 36px; align-items: center; gap: 10px; font-size: 13px; }
-.fx-b-linha span { color: #b9c9cd; }
-.fx-b-linha b { text-align: right; font-variant-numeric: tabular-nums; }
-.fx-b-barra { height: 12px; background: #0d1d24; border-radius: 6px; overflow: hidden; }
-.fx-b-barra i { display: block; height: 100%; border-radius: 6px; background: var(--e-amar); }
-.fx-g-fatalidade .fx-b-barra i { background: #b3262f; } .fx-g-acidente .fx-b-barra i { background: var(--e-verm); }
-.fx-g-incidente .fx-b-barra i { background: var(--e-amar); } .fx-g-desvio .fx-b-barra i { background: var(--e-azul); }
 .fx-b-nota { margin: 6px 0 0; color: var(--e-mudo); font-size: 12px; }
 
 /* Rodapé com resumo */
@@ -119,6 +112,76 @@ html[data-fx-exec] body { overflow: hidden; }
   .fx-exec-itens { max-height: 460px; }
 }
 @media (max-width: 640px) { .fx-exec-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fx-exec h1 { white-space: normal; } }
+
+/* Textos sempre claros: o tema do Experience Builder pinta h1/h2/h3 e botões de escuro */
+html body .fx-exec h1 { color: #f2f7f8 !important; }
+html body .fx-exec h1 em { color: var(--e-verde) !important; }
+html body .fx-exec .fx-exec-painel h2 { color: #f2f7f8 !important; }
+html body .fx-exec .fx-k h3 { color: #c9d7db !important; }
+html body .fx-exec .fx-exec-item, html body .fx-exec .fx-exec-item b, html body .fx-exec .fx-i-desc { color: #f2f7f8 !important; }
+html body .fx-exec .fx-g-acidente .fx-i-topo b, html body .fx-exec .fx-g-fatalidade .fx-i-topo b { color: #ff9aa1 !important; }
+html body .fx-exec .fx-i-topo small, html body .fx-exec .fx-i-quem { color: #a9bcc1 !important; }
+html body .fx-exec .fx-i-venc { color: #ff7a84 !important; }
+
+/* Pirâmide de Bird em formato de pirâmide (topo: fatalidades; base: desvios) */
+.fx-exec-piramide { align-items: center; gap: 4px; }
+.fx-pir-nivel {
+  width: var(--fx-larg); height: 34px; display: flex; align-items: center; justify-content: center; gap: 8px;
+  clip-path: polygon(9% 0, 91% 0, 100% 100%, 0 100%); color: #fff; font-size: 13px; font-weight: 600;
+}
+.fx-pir-nivel b { font-size: 17px; font-variant-numeric: tabular-nums; }
+html body .fx-exec .fx-pir-nivel b, html body .fx-exec .fx-pir-nivel span { color: #fff !important; }
+.fx-pir-nivel.fx-g-fatalidade { background: #9b1c28; clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%); }
+.fx-pir-nivel.fx-g-acidente { background: #d8434f; }
+.fx-pir-nivel.fx-g-incidente { background: #d68a1f; }
+.fx-pir-nivel.fx-g-desvio { background: #3f86bf; }
+.fx-pir-nivel.fx-pir-zero { opacity: .38; }
+.fx-exec-bird .fx-b-nota { text-align: center; margin-top: 8px; }
+
+/* Balão do mapa: escuro, com detalhes e fotos */
+.fx-exec .esri-popup__main-container { background: #10222a; color: #e7eff1; border: 1px solid #2a4a56; max-height: 70vh !important; width: 380px !important; }
+.fx-exec .esri-popup__header-title { color: #f2f7f8; font-weight: 700; }
+.fx-exec .esri-popup__header, .fx-exec .esri-popup__footer, .fx-exec .esri-features__footer { background: #10222a; }
+.fx-exec .esri-popup__button, .fx-exec .esri-popup .esri-widget__heading, .fx-exec .esri-feature__content-element { color: #e7eff1; }
+.fx-exec .esri-popup__pointer-direction { background: #10222a; }
+.fx-exec .esri-popup .esri-widget, .fx-exec .esri-popup .esri-feature, .fx-exec .esri-features { background: #10222a; color: #e7eff1; --calcite-color-foreground-1: #10222a; --calcite-color-text-1: #e7eff1; --calcite-color-text-2: #b9c9cd; --calcite-color-border-3: #2a4a56; }
+.fx-pop { font-size: 13px; color: #e7eff1; }
+.fx-pop dl { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin: 0 0 8px; }
+.fx-pop dl div { min-width: 0; }
+.fx-pop dt { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #8ea4aa; }
+.fx-pop dd { margin: 1px 0 0; color: #f2f7f8; font-weight: 600; overflow-wrap: anywhere; }
+.fx-pop-desc { margin: 6px 0; line-height: 1.45; color: #dfe8ea; }
+.fx-pop-corr { margin: 6px 0; color: #b9e0a8; }
+.fx-pop-fotos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+.fx-pop-fotos small { grid-column: 1 / -1; color: #8ea4aa; }
+.fx-pop-foto { position: relative; padding: 0; border: 1px solid #2a4a56; border-radius: 6px; overflow: hidden; background: #0b161b; cursor: zoom-in; aspect-ratio: 4 / 3; }
+.fx-pop-foto img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .15s; }
+.fx-pop-foto:hover img { transform: scale(1.05); }
+.fx-pop-foto span { position: absolute; left: 4px; bottom: 4px; background: rgba(57, 123, 54, .9); color: #fff; font-size: 10.5px; padding: 1px 6px; border-radius: 999px; }
+
+/* Visor de fotos em tela cheia */
+.fx-exec-visor { position: fixed; inset: 0; z-index: 9500; background: rgba(5, 12, 15, .94); display: flex; align-items: center; justify-content: center; }
+.fx-exec-visor[hidden] { display: none; }
+.fx-exec-visor img { max-width: 92vw; max-height: 84vh; object-fit: contain; border-radius: 6px; box-shadow: 0 10px 40px rgba(0, 0, 0, .6); }
+.fx-exec-visor button { position: absolute; width: 48px; height: 48px; border-radius: 999px; background: rgba(255, 255, 255, .12); color: #fff !important; border: 1px solid rgba(255, 255, 255, .3); font-size: 22px; }
+.fx-exec-visor .fx-v-fechar { top: 18px; right: 18px; }
+.fx-exec-visor .fx-v-ant { left: 18px; top: 50%; transform: translateY(-50%); }
+.fx-exec-visor .fx-v-prox { right: 18px; top: 50%; transform: translateY(-50%); }
+.fx-exec-visor-info { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; color: #dfe7e3; font-size: 13.5px; }
+
+/* Aviso de ocorrência nova / resolvida */
+.fx-exec-aviso {
+  position: fixed; right: 24px; top: 110px; z-index: 9400; width: min(400px, 40vw); cursor: pointer;
+  display: flex; flex-direction: column; gap: 3px; padding: 14px 18px 12px; border-radius: 10px;
+  background: rgba(16, 38, 50, .97); border: 1px solid #2a4a56; border-left: 5px solid var(--e-verm); box-shadow: 0 8px 28px rgba(0, 0, 0, .45);
+  animation: fx-aviso-entra .35s ease-out;
+}
+.fx-exec-aviso b { font-size: 16px; color: #ffb0b5 !important; }
+.fx-exec-aviso-ok { border-left-color: var(--e-verde); }
+.fx-exec-aviso-ok b { color: #c4e6b0 !important; }
+.fx-exec-aviso span { color: #e7eff1; font-size: 13.5px; }
+.fx-exec-aviso small { color: #8ea4aa; font-size: 11.5px; margin-top: 3px; }
+@keyframes fx-aviso-entra { from { opacity: 0; transform: translateY(-8px); } }
 
 /* Botão "Visão Executiva" na barra de páginas: herda o estilo das abas; ícone em verde para se destacar */
 .fo-app .fo-header nav button.fx-exec-btn span { color: #8cc36a; }

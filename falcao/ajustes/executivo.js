@@ -7,7 +7,7 @@
 (function () {
   'use strict';
   var DIA = 86400000;
-  var ATUALIZAR_MS = 120000, RODIZIO_MS = 9000;
+  var ATUALIZAR_MS = 60000, RODIZIO_MS = 9000;
   var GRAV = { fatalidade: 4, acidente: 3, incidente: 2, desvio: 1 };
   var est = { aberta: false, dados: null, form: null, carregando: false, ordem: 'antigas', rodizio: false, iRod: -1, mapa: null, timer: null, foco: null };
   var raiz = null;
@@ -59,8 +59,8 @@
   }
   function carregar() {
     var s, base;
-    return FA().sessao().then(function (x) { s = x; return FA().prepararBase(s); }).then(function (b) {
-      base = b;
+    return FA().sessao().then(function (x) { s = x; est.s = x; return FA().prepararBase(s); }).then(function (b) {
+      base = b; est.base = b;
       var svc = b.insp.replace(/\/\d+$/, '');
       var geo = { returnGeometry: true, outSR: 4326 };
       return Promise.all([
@@ -162,6 +162,7 @@
     var bRod = botao('⟳ Rodízio', 'fx-exec-rod', alternarRodizio); bRod.setAttribute('aria-pressed', 'false'); bRod.title = 'Passa pelas ocorrências em aberto no mapa, uma a uma';
     acoes.appendChild(botao('↻ Atualizar', '', function () { atualizar(true); }));
     acoes.appendChild(bRod);
+    var bSom = botao('', 'fx-exec-som', function () { FA().ligarSom(!FA().somLigado()); rotuloSom(); }); acoes.appendChild(bSom);
     acoes.appendChild(botao('⛶ Tela cheia', 'fx-exec-tela', telaCheia));
     acoes.appendChild(botao('✕ Voltar ao painel', 'fx-exec-sair', fechar));
     var rel = el('div', 'fx-exec-relogio'); var hh = el('b'); hh.appendChild(document.createTextNode('')); var dd = el('small'); dd.appendChild(document.createTextNode(''));
@@ -194,6 +195,108 @@
     document.body.appendChild(raiz);
     relogio(); setInterval(relogio, 1000);
     document.addEventListener('keydown', function (e) { if (est.aberta && e.key === 'Escape' && !document.fullscreenElement) fechar(); });
+  }
+  function rotuloSom() {
+    var b = raiz && raiz.querySelector('.fx-exec-som'); if (!b) return; if (!FA().somLigado) { b.hidden = true; return; }
+    var on = FA().somLigado(); b.textContent = on ? '🔔 Som ligado' : '🔕 Ativar som'; b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.title = 'Toca um aviso quando chega uma ocorrência nova e quando uma é resolvida';
+  }
+  // aviso na tela + som quando chega ocorrência nova ou uma aberta é concluída (compara com a consulta anterior)
+  function avisarMudancas(C) {
+    var atual = {};
+    C.ocs.forEach(function (o) { atual[o.objectid] = { aberta: String(o.sst_status || '').toLowerCase() !== 'concluido', o: o }; });
+    var antes = est.conhecidas; est.conhecidas = atual;
+    if (!antes) return;
+    var novas = [], resolvidas = [];
+    Object.keys(atual).forEach(function (k) {
+      if (!antes[k]) novas.push(atual[k].o);
+      else if (antes[k].aberta && !atual[k].aberta) resolvidas.push(atual[k].o);
+    });
+    if (novas.length) { if (FA().som) FA().som('sirene'); aviso('alerta', novas.length > 1 ? novas.length + ' novas ocorrências' : 'Nova ocorrência', novas); }
+    else if (resolvidas.length) { if (FA().som) FA().som('plim'); aviso('ok', resolvidas.length > 1 ? resolvidas.length + ' ocorrências resolvidas' : 'Ocorrência resolvida', resolvidas); }
+  }
+  function aviso(tipo, titulo, lista) {
+    var v = el('div', 'fx-exec-aviso fx-exec-aviso-' + tipo); v.setAttribute('role', 'alert');
+    v.appendChild(el('b', null, (tipo === 'ok' ? '✓ ' : '⚠ ') + titulo));
+    lista.slice(0, 3).forEach(function (o) { v.appendChild(el('span', null, 'OC-' + o.objectid + ' · ' + rot('tipo_ocorrencia', o.tipo_ocorrencia) + (o.sst_grupo ? ' · ' + rot('sst_grupo', o.sst_grupo) : ''))); });
+    v.appendChild(el('small', null, 'toque para fechar'));
+    v.addEventListener('click', function () { v.remove(); });
+    raiz.appendChild(v); setTimeout(function () { if (v.parentNode) v.remove(); }, 30000);
+  }
+
+  /* ---------- fotos (anexos) no balão do mapa ---------- */
+  function fotos(camada, oid) {
+    var s = est.s;
+    return FA().rest(camada + '/queryAttachments', { objectIds: String(oid), returnUrl: true }, s).then(function (r) {
+      var g = (r.attachmentGroups || [])[0], lista = g ? g.attachmentInfos : [];
+      return Promise.resolve(s.getToken ? s.getToken(camada) : s.token).then(function (tk) {
+        return lista.filter(function (a) { return /^image\//.test(a.contentType); }).map(function (a) {
+          var u = a.url || (camada + '/' + oid + '/attachments/' + a.id);
+          return { nome: a.name, url: u + (u.indexOf('?') < 0 ? '?' : '&') + 'token=' + encodeURIComponent(tk), correcao: /correcao/i.test(a.keywords || '') };
+        });
+      });
+    });
+  }
+  function linhaInfo(dl, rotulo, valor) { if (!valor) return; var d = el('div'); d.appendChild(el('dt', null, rotulo)); d.appendChild(el('dd', null, valor)); dl.appendChild(d); }
+  function balao(tipo, x) {
+    var box = el('div', 'fx-pop'), dl = el('dl');
+    if (tipo === 'oc') {
+      var lim = prazo(x), aberta = String(x.sst_status || '').toLowerCase() !== 'concluido';
+      linhaInfo(dl, 'Data', dataBR(x.data_ocorreica || x.data_registro, true));
+      linhaInfo(dl, 'Status', rot('sst_status', x.sst_status) || 'Sem status');
+      linhaInfo(dl, 'Prazo', lim === null ? 'Sem prazo definido' : dataBR(lim, true) + (aberta && Date.now() > lim ? ' · vencida' : ''));
+      linhaInfo(dl, 'Grupo', rot('sst_grupo', x.sst_grupo));
+      linhaInfo(dl, 'Tipo', rot('sst_tipo', x.sst_tipo));
+      linhaInfo(dl, 'Frente', x._insp ? rot('sst_inspecao_frente', x._insp.sst_inspecao_frente) : '');
+      linhaInfo(dl, 'Responsável', rot('sst_correcao_responsavel', x.sst_correcao_responsavel));
+      if (x.dias_afastado) linhaInfo(dl, 'Afastamento', n(x.dias_afastado) + ' dias');
+      box.appendChild(dl);
+      if (x.obs_sst || x.sst_exposicao_descricao) box.appendChild(el('p', 'fx-pop-desc', x.obs_sst || x.sst_exposicao_descricao));
+      if (x.sst_correcao_descricao) box.appendChild(el('p', 'fx-pop-corr', 'Correção: ' + x.sst_correcao_descricao));
+    } else {
+      linhaInfo(dl, 'Data', dataBR(x.sst_inspecao_em, true));
+      linhaInfo(dl, 'Frente', rot('sst_inspecao_frente', x.sst_inspecao_frente));
+      linhaInfo(dl, 'Técnico', rot('sst_inspecao_tecnico', x.sst_inspecao_tecnico));
+      linhaInfo(dl, 'Ocorrência', String(x.sst_houve_ocorrencia).toLowerCase() === 'sim' ? 'Sim' : 'Não');
+      linhaInfo(dl, 'Paralisação', String(x.sst_houve_paralisacao).toLowerCase() === 'sim' ? 'Sim' : '');
+      box.appendChild(dl);
+      if (x.sst_atividade_executada) box.appendChild(el('p', 'fx-pop-desc', x.sst_atividade_executada));
+    }
+    var gal = el('div', 'fx-pop-fotos'); gal.appendChild(el('small', null, 'Carregando fotos…')); box.appendChild(gal);
+    fotos(tipo === 'oc' ? est.base.ocor : est.base.insp, x.objectid).then(function (lista) {
+      gal.textContent = '';
+      if (!lista.length) { gal.appendChild(el('small', null, 'Sem fotos anexadas.')); return; }
+      lista.forEach(function (f, i) {
+        var b = el('button', 'fx-pop-foto'); b.type = 'button'; b.title = f.nome + (f.correcao ? ' (correção)' : '');
+        var im = el('img'); im.src = f.url; im.alt = f.nome; im.loading = 'lazy'; b.appendChild(im);
+        if (f.correcao) b.appendChild(el('span', null, 'Correção'));
+        b.addEventListener('click', function () { visorFotos(lista, i); });
+        gal.appendChild(b);
+      });
+    }).catch(function () { gal.textContent = ''; gal.appendChild(el('small', null, 'Não foi possível carregar as fotos.')); });
+    return box;
+  }
+  function visorFotos(lista, i) {
+    var v = raiz.querySelector('.fx-exec-visor');
+    function mostrar(k) {
+      var t = v.fxL.length; k = (k + t) % t; v.fxI = k; v.querySelector('img').src = v.fxL[k].url;
+      v.querySelector('.fx-exec-visor-info').textContent = (k + 1) + ' de ' + t + ' · ' + v.fxL[k].nome + (v.fxL[k].correcao ? ' · foto da correção' : '');
+      v.querySelector('.fx-v-ant').hidden = v.querySelector('.fx-v-prox').hidden = t < 2;
+    }
+    if (!v) {
+      v = el('div', 'fx-exec-visor'); v.appendChild(el('img')); 
+      v.appendChild(botao('✕', 'fx-v-fechar', function () { v.hidden = true; }));
+      v.appendChild(botao('‹', 'fx-v-ant', function () { v.fxMostrar(v.fxI - 1); }));
+      v.appendChild(botao('›', 'fx-v-prox', function () { v.fxMostrar(v.fxI + 1); }));
+      v.appendChild(el('div', 'fx-exec-visor-info'));
+      v.addEventListener('click', function (e) { if (e.target === v) v.hidden = true; });
+      document.addEventListener('keydown', function (e) {
+        if (v.hidden) return;
+        if (e.key === 'Escape') { e.stopPropagation(); v.hidden = true; } else if (e.key === 'ArrowLeft') v.fxMostrar(v.fxI - 1); else if (e.key === 'ArrowRight') v.fxMostrar(v.fxI + 1);
+      }, true);
+      raiz.appendChild(v);
+    }
+    v.fxMostrar = mostrar; v.fxL = lista; v.hidden = false; mostrar(i);
   }
   function botao(txt, cls, fn) { var b = el('button', cls, txt); b.type = 'button'; b.addEventListener('click', fn); return b; }
   function relogio() {
@@ -270,16 +373,16 @@
   }
   function desenharBird(C) {
     var box = raiz.querySelector('.fx-exec-piramide'); box.textContent = '';
-    var max = Math.max(1, C.bird.desvio, C.bird.incidente, C.bird.acidente, C.bird.fatalidade);
-    [['fatalidade', 'Fatalidades'], ['acidente', 'Acidentes'], ['incidente', 'Incidentes'], ['desvio', 'Desvios']].forEach(function (x, i) {
-      var l = el('div', 'fx-b-linha fx-g-' + x[0]);
-      l.appendChild(el('span', null, x[1]));
-      var barra = el('div', 'fx-b-barra'); var f = el('i'); f.style.width = Math.max(C.bird[x[0]] ? 6 : 0, C.bird[x[0]] / max * 100) + '%'; barra.appendChild(f);
-      l.appendChild(barra); l.appendChild(el('b', null, n(C.bird[x[0]])));
-      box.appendChild(l);
+    var niveis = [['fatalidade', 'Fatalidades'], ['acidente', 'Acidentes'], ['incidente', 'Incidentes'], ['desvio', 'Desvios']];
+    niveis.forEach(function (x, i) {
+      var d = el('div', 'fx-pir-nivel fx-g-' + x[0] + (C.bird[x[0]] ? '' : ' fx-pir-zero'));
+      d.style.setProperty('--fx-larg', (34 + i * 22) + '%');
+      d.appendChild(el('b', null, n(C.bird[x[0]])));
+      d.appendChild(el('span', null, x[1]));
+      d.title = x[1] + ': ' + n(C.bird[x[0]]);
+      box.appendChild(d);
     });
-    var r = el('p', 'fx-b-nota', C.paralis ? n(C.paralis) + ' paralisaç' + (C.paralis > 1 ? 'ões' : 'ão') + ' de atividade registrada' + (C.paralis > 1 ? 's' : '') : 'Nenhuma paralisação de atividade registrada');
-    box.appendChild(r);
+    box.appendChild(el('p', 'fx-b-nota', C.paralis ? n(C.paralis) + ' paralisaç' + (C.paralis > 1 ? 'ões' : 'ão') + ' de atividade registrada' + (C.paralis > 1 ? 's' : '') : 'Nenhuma paralisação de atividade registrada'));
   }
   function desenharResumo(C) {
     var nota = notaWidget(), partes = [];
@@ -313,7 +416,7 @@
       C.ins.forEach(function (i) {
         var p = ponto(i._g); if (!p) return; pts.push(p);
         M.camada.add(new M.Graphic({ geometry: p, symbol: { type: 'simple-marker', size: 7, color: [92, 170, 230, .85], outline: { color: [10, 25, 32], width: .8 } },
-          attributes: { t: 'Inspeção ' + dataBR(i.sst_inspecao_em, true) }, popupTemplate: { title: 'Inspeção · ' + dataBR(i.sst_inspecao_em, true), content: esc([rot('sst_inspecao_frente', i.sst_inspecao_frente), i.sst_atividade_executada].filter(Boolean).join(' · ') || ' ') } }));
+          popupTemplate: { title: 'Inspeção · ' + dataBR(i.sst_inspecao_em, true), content: function () { return balao('ins', i); } } }));
       });
       C.ocs.forEach(function (o) {
         var p = ponto(o._g) || (o._insp && ponto(o._insp._g)); if (!p) return; pts.push(p);
@@ -321,7 +424,7 @@
         var t = String(o.tipo_ocorrencia).toLowerCase(), grande = GRAV[t] >= 3;
         var cor = !aberta ? [111, 190, 110] : venc ? [232, 72, 85] : [240, 170, 60];
         var g = new M.Graphic({ geometry: p, symbol: { type: 'simple-marker', style: grande ? 'diamond' : 'circle', size: grande ? 17 : aberta ? 13 : 10, color: cor, outline: { color: [255, 255, 255], width: aberta ? 1.6 : 1 } },
-          popupTemplate: { title: 'OC-' + o.objectid + ' · ' + rot('tipo_ocorrencia', o.tipo_ocorrencia), content: esc([[rot('sst_grupo', o.sst_grupo), rot('sst_tipo', o.sst_tipo)].filter(Boolean).join(' — '), rot('sst_status', o.sst_status), o.obs_sst].filter(Boolean).join(' · ') || ' ') } });
+          popupTemplate: { title: 'OC-' + o.objectid + ' · ' + rot('tipo_ocorrencia', o.tipo_ocorrencia), content: function () { return balao('oc', o); } } });
         M.camada.add(g); M.porOid[o.objectid] = g;
       });
       if (pts.length && !est.mapaEnquadrado) {
@@ -363,7 +466,7 @@
     Promise.all([carregar(), FA().configFalcao().catch(function () { return {}; })]).then(function (r) {
       est.dados = r[0]; est.cfg = r[1];
       var C = calcular(r[0]); est.calc = C;
-      desenharKpis(C); desenharLista(); desenharBird(C); desenharResumo(C); desenharMapa(C);
+      desenharKpis(C); desenharLista(); desenharBird(C); desenharResumo(C); desenharMapa(C); avisarMudancas(C); rotuloSom();
       at.textContent = 'Atualizado às ' + hora(r[0].em); at.classList.remove('fx-erro');
     }).catch(function (e) {
       at.textContent = 'Não foi possível atualizar: ' + (e && e.message || 'erro'); at.classList.add('fx-erro');
@@ -373,7 +476,7 @@
     if (!FA()) return;
     if (!raiz) montar();
     est.aberta = true; document.documentElement.setAttribute('data-fx-exec', '');
-    raiz.hidden = false; relogio();
+    raiz.hidden = false; relogio(); rotuloSom();
     if (location.hash !== '#executiva') history.replaceState(null, '', location.pathname + location.search + '#executiva');
     atualizar(true);
     clearInterval(est.timer); est.timer = setInterval(function () { atualizar(false); }, ATUALIZAR_MS);
@@ -404,5 +507,5 @@
   window.addEventListener('hashchange', function () { if (location.hash === '#executiva') abrir(); });
   // a nota do cabeçalho muda quando o widget termina de calcular: reflete sem nova consulta
   setInterval(function () { if (est.aberta && est.calc) { desenharKpis(est.calc); } }, 15000);
-  window.FalcaoExecutivo = { abrir: abrir, fechar: fechar, _calcular: calcular };
+  window.FalcaoExecutivo = { abrir: abrir, fechar: fechar, _calcular: calcular, _balao: function (t, x) { return balao(t, x); } };
 })();

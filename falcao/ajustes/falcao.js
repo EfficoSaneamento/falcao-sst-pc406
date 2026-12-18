@@ -3,6 +3,7 @@
    - Sino (ajustes/sons/alerta-sino.mp3) quando chega acidente, fatalidade ou paralisação; "plim" quando é resolvido
    - Cartão de aviso com o tipo, a hora e a descrição do caso
    Carregado pelo index.html; o atualizar-site.ps1 reinsere a cada novo download. */
+
 (function () {
   'use strict';
   // pasta deste script (ajustes/), para achar o som; a página usa <base href="./cdn/N/">
@@ -15,6 +16,7 @@
      (acidente, fatalidade ou paralisação ainda não atendida). Na conclusão ele também usa essa classe,
      mas junto com .fo-monitor-resolved — essa não toca. O navegador só libera áudio depois de um clique,
      por isso o botão "Ativar som" (a escolha fica guardada neste navegador). */
+
   var CHAVE_SOM = 'falcao-som-alerta';
   var somLigado = (function () { try { return localStorage.getItem(CHAVE_SOM) === '1'; } catch (e) { return false; } })();
   var ctx = null;
@@ -28,6 +30,7 @@
   }
   // aviso de novo crítico: sino curto (ajustes/sons/alerta-sino.mp3, "bell-44846" do Freesound/Pixabay, ~1,7 s)
   // tocado uma vez com volume moderado; se o arquivo não carregar, toca o carrilhão sintetizado abaixo
+
   var SINO = { url: noAjuste('sons/alerta-sino.mp3'), volume: 0.6, buf: null, carga: null };
   function carregarSino(a) {
     if (SINO.buf) return Promise.resolve(SINO.buf);
@@ -76,6 +79,7 @@
     return true;
   }
   // "plim" de mensagem: dois toques suaves subindo (resolução de um caso crítico)
+
   function tocarPlim() {
     var a = audio();
     if (!a || a.state !== 'running') return false;
@@ -91,7 +95,9 @@
     });
     return true;
   }
+
   // evita tocar duas vezes o mesmo tipo de som em poucos segundos (widget + consulta própria)
+
   var ultimoSom = { sirene: 0, plim: 0 };
   function som(tipo) {
     if (!somLigado) return;
@@ -99,7 +105,9 @@
     if (agora - ultimoSom[tipo] < 8000) return;
     ultimoSom[tipo] = agora;
     var ok = false;
+
     // se o navegador não tiver algum recurso de áudio, o aviso na tela continua aparecendo
+
     try { ok = tipo === 'sirene' ? tocarAlarme() : tocarPlim(); } catch (e) { if (window.console) console.warn('falcao som', e.message); }
     if (!ok) document.querySelectorAll('.fx-som').forEach(function (b) { b.classList.add('fx-som-pendente'); });
   }
@@ -107,6 +115,7 @@
   /* Consulta própria ao ArcGIS (a cada 30 s, só com a central de Monitoramento aberta).
      O widget só alerta o que está PENDENTE; aqui vale qualquer acidente/fatalidade/paralisação nova,
      mesmo lançada já como concluída, e a conclusão de cada uma toca o "plim". */
+
   var vigia = { base: null, conhecidos: null, rodando: false, proxima: 0 };
   function sessao() {
     if (!window.System || !System.import) return Promise.reject(new Error('sem SystemJS'));
@@ -123,7 +132,9 @@
       return fetch(url, { method: 'POST', body: corpo }).then(function (r) { return r.json(); });
     }).then(function (j) { if (j.error) throw new Error(j.error.message); return j; });
   }
+
   // configuração do widget do Falcão no app (falcao-operacional, falcao-pc406...), lida uma vez
+
   var cfgWidget = null;
   function configFalcao() {
     if (!cfgWidget) {
@@ -158,6 +169,7 @@
       });
     });
   }
+
   function fmtData(ms) {
     try { return new Date(ms).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (e) { return ''; }
   }
@@ -166,7 +178,9 @@
     vigia.rodando = true;
     var s;
     sessao().then(function (x) { s = x; return prepararBase(s); }).then(function (b) {
+
       // janela de 7 dias pela data de criação: pega o que acabou de chegar sem varrer o histórico
+
       return rest(b.insp + '/query', { where: "parentglobalid = '" + b.pai + "' AND CreationDate >= CURRENT_TIMESTAMP - 7", outFields: 'objectid,globalid,sst_houve_paralisacao,sst_inspecao_em,sst_inspecao_frente,sst_atividade_executada', returnGeometry: false }, s).then(function (qi) {
         var insp = (qi.features || []).map(function (f) { return f.attributes; });
         if (!insp.length) return { insp: [], ocor: [] };
@@ -243,7 +257,9 @@
 
   var estadoMonitor = typeof WeakMap === 'function' ? new WeakMap() : null;
   function monitorSom(mon) {
+
     // fica na faixa de situação (abaixo do cabeçalho); o cabeçalho é cheio e corta o que passa da borda
+
     var head = mon.querySelector('.fo-monitor-status') || mon.querySelector(':scope > footer') || mon.querySelector(':scope > header');
     var btn = mon.querySelector('.fx-som');
     if (btn && head && btn.parentNode !== head) { head.appendChild(btn); }
@@ -284,7 +300,7 @@
      (revisão das fotos das inspeções), aberta dentro do app; qualquer outro botão volta ao painel.
      O DOM do widget não é alterado: só um botão e um painel são acrescentados, e a troca é feita por CSS
      (atributo data-fx-olhos no <html>). A página recebe o login do app para não pedir de novo. */
-     
+
   var OLHOS_URL = noAjuste('../olhos/?embutido=1');
   var PORTAL_REST = 'https://efficoutilities.maps.arcgis.com/sharing/rest';
   function navFalcao(app) { return app.querySelector('.fo-header nav'); }
@@ -298,6 +314,7 @@
       });
     }).catch(function () { /* sem sessão do app: a página pede o login dela */ });
   }
+
   function abrirOlhos(app) {
     var conteudo = app.querySelector('.fo-content');
     var painel = app.querySelector('.fx-olhos-painel');
@@ -355,6 +372,7 @@
   /* ---------- Refinamentos visuais ----------
      Só marcam classes/atributos e inserem avisos próprios (.fx-*); o widget continua dono dos dados e dos cliques.
      Cuidado: o observador abaixo reage a mudança de classe, então só altera o DOM quando o estado muda de fato. */
+
   function marcar(el, cls, ligado) {
     if (el.classList.contains(cls) !== !!ligado) el.classList.toggle(cls, !!ligado);
   }
@@ -581,5 +599,9 @@
   document.addEventListener('input', agendar, true);
 
   // usado pela Visão Executiva (ajustes/executivo.js): mesma sessão, mesmas consultas
-  window.FalcaoAjustes = { sessao: sessao, rest: rest, prepararBase: prepararBase, configFalcao: configFalcao, passarSessao: passarSessao, noAjuste: noAjuste };
+  
+  window.FalcaoAjustes = { sessao: sessao, rest: rest, prepararBase: prepararBase, configFalcao: configFalcao, passarSessao: passarSessao, noAjuste: noAjuste,
+    // aviso sonoro compartilhado (mesma escolha do botão do Monitoramento, guardada no navegador)
+    som: som, somLigado: function () { return somLigado; },
+    ligarSom: function (v) { salvarSom(!!v); if (v) { audio(); setTimeout(tocarAlarme, 80); } } };
 })();
