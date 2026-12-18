@@ -454,6 +454,107 @@
   }
   setInterval(function () { document.querySelectorAll('.fo-monitor').forEach(function (m) { try { frescor(m); } catch (e) {} }); }, 5000);
 
+  /* ---------- Tema geral: marcações para o CSS (o texto do widget nunca é trocado) ---------- */
+  function semAcento(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); }
+
+  // datas "2026-12-04" nos gráficos de barras viram "04/12 qui" (só na tela, via atributo + CSS)
+  function datasLegiveis(app) {
+    app.querySelectorAll('.fo-bars > div > span').forEach(function (s) {
+      var t = s.textContent.trim(), m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(t);
+      marcar(s, 'fx-data', !!m);
+      if (!m) return;
+      var d = new Date(+m[1], +m[2] - 1, +m[3], 12);
+      var dia = d.toLocaleDateString('pt-BR', { weekday: 'short' }).replace('.', '');
+      atributo(s, 'data-fx-data', m[3] + '/' + m[2] + ' ' + dia);
+      atributo(s, 'title', d.toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long', year: 'numeric' }));
+    });
+  }
+
+  // indicadores: o rótulo fica em até 2 linhas; o nome completo vai para a dica do mouse
+  function dicasIndicadores(app) {
+    app.querySelectorAll('.fo-kpi > small').forEach(function (s) { atributo(s, 'title', s.textContent.trim()); });
+  }
+
+  // aviso legal longo no rodapé de painel vira "ⓘ Sobre estes números" (clique abre/fecha)
+  function notasLegais(app) {
+    app.querySelectorAll('.fo-panel .fo-body > small').forEach(function (s) {
+      var t = s.textContent.trim();
+      if (t.length < 50) return;
+      marcar(s, 'fx-nota', true);
+      atributo(s, 'title', t);
+      if (!s.dataset.fxNota) {
+        s.dataset.fxNota = '1'; s.tabIndex = 0;
+        s.addEventListener('click', function () { s.classList.toggle('fx-aberto'); });
+        s.addEventListener('keydown', function (e) { if (e.key === 'Enter') s.classList.toggle('fx-aberto'); });
+      }
+    });
+  }
+
+  // tabelas: cor no status e no prazo; linha inteira abre a ficha
+  function estadoStatus(t) { t = semAcento(t); return /conclu/.test(t) ? 'concluido' : /trat/.test(t) ? 'tratamento' : /pend/.test(t) ? 'pendente' : ''; }
+  function estadoPrazo(t) {
+    t = semAcento(t);
+    return /^em atraso/.test(t) ? 'atraso' : /^restam/.test(t) ? 'restam' : /^concluida no prazo/.test(t) ? 'no-prazo'
+      : /^concluida apos/.test(t) ? 'concluida-atraso' : t && t !== '—' ? 'sem' : '';
+  }
+  function tabelas(app) {
+    app.querySelectorAll('td.fo-col-status').forEach(function (td) {
+      var e = estadoStatus(td.textContent); if (e) atributo(td, 'data-fx-estado', e); else if (td.hasAttribute('data-fx-estado')) td.removeAttribute('data-fx-estado');
+    });
+    app.querySelectorAll('td.fo-col-due').forEach(function (td) {
+      var e = estadoPrazo(td.textContent); if (e) atributo(td, 'data-fx-prazo', e); else if (td.hasAttribute('data-fx-prazo')) td.removeAttribute('data-fx-prazo');
+    });
+    app.querySelectorAll('tbody tr').forEach(function (tr) { marcar(tr, 'fx-linha', !!tr.querySelector('td:last-child button')); });
+  }
+  document.addEventListener('click', function (ev) {
+    var tr = ev.target.closest && ev.target.closest('.fo-app tbody tr.fx-linha');
+    if (!tr || ev.target.closest('button, a, input, select, textarea, label')) return;
+    var b = tr.querySelector('td:last-child button'); if (b) b.click();
+  });
+
+  // fotos: clique abre um visor na própria página (setas/teclado para navegar; link para abrir o original)
+  var visor = null;
+  function abrirVisor(lista, i) {
+    if (!visor) {
+      visor = document.createElement('div'); visor.className = 'fx-visor'; visor.setAttribute('role', 'dialog'); visor.setAttribute('aria-label', 'Foto ampliada');
+      var img = document.createElement('img'); img.alt = '';
+      var fechar = document.createElement('button'); fechar.type = 'button'; fechar.className = 'fx-visor-fechar'; fechar.setAttribute('aria-label', 'Fechar'); fechar.textContent = '✕';
+      var ant = document.createElement('button'); ant.type = 'button'; ant.className = 'fx-visor-ant'; ant.setAttribute('aria-label', 'Foto anterior'); ant.textContent = '‹';
+      var prox = document.createElement('button'); prox.type = 'button'; prox.className = 'fx-visor-prox'; prox.setAttribute('aria-label', 'Próxima foto'); prox.textContent = '›';
+      var info = document.createElement('div'); info.className = 'fx-visor-info';
+      visor.appendChild(img); visor.appendChild(fechar); visor.appendChild(ant); visor.appendChild(prox); visor.appendChild(info);
+      fechar.addEventListener('click', fecharVisor);
+      ant.addEventListener('click', function () { mostrar(visor.fxI - 1); });
+      prox.addEventListener('click', function () { mostrar(visor.fxI + 1); });
+      visor.addEventListener('click', function (e) { if (e.target === visor) fecharVisor(); });
+      document.addEventListener('keydown', function (e) {
+        if (!visor || !visor.parentNode) return;
+        if (e.key === 'Escape') fecharVisor(); else if (e.key === 'ArrowLeft') mostrar(visor.fxI - 1); else if (e.key === 'ArrowRight') mostrar(visor.fxI + 1);
+      });
+    }
+    function mostrar(n) {
+      var tot = visor.fxLista.length; n = (n + tot) % tot; visor.fxI = n;
+      var a = visor.fxLista[n], im = a.querySelector('img');
+      visor.querySelector('img').src = im.src; visor.querySelector('img').alt = im.alt || '';
+      var info = visor.querySelector('.fx-visor-info'); info.textContent = (n + 1) + ' de ' + tot + (im.alt ? ' · ' + im.alt : '');
+      var abrir = document.createElement('a'); abrir.href = a.href; abrir.target = '_blank'; abrir.rel = 'noopener noreferrer'; abrir.textContent = 'abrir original';
+      info.appendChild(abrir);
+      var varias = tot > 1; visor.querySelector('.fx-visor-ant').hidden = !varias; visor.querySelector('.fx-visor-prox').hidden = !varias;
+    }
+    visor.fxLista = lista;
+    document.body.appendChild(visor);
+    mostrar(i);
+    visor.querySelector('.fx-visor-fechar').focus();
+  }
+  function fecharVisor() { if (visor && visor.parentNode) visor.parentNode.removeChild(visor); }
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest && ev.target.closest('.fo-app .fo-photos a');
+    if (!a || !a.querySelector('img') || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault();
+    var lista = [].filter.call(a.parentNode.querySelectorAll('a'), function (x) { return x.querySelector('img'); });
+    abrirVisor(lista, lista.indexOf(a));
+  }, true);
+
   var agendado = false;
   function agendar() { if (!agendado) { agendado = true; requestAnimationFrame(rodar); } }
   function rodar() {
@@ -464,6 +565,7 @@
     document.querySelectorAll('.fo-app').forEach(function (app) {
       try { botaoOlhos(app); } catch (e) { if (window.console) console.warn('falcao olhos', e); }
       try { avisoFiltros(app); indicadores(app); barraMapa(app); } catch (e) { if (window.console) console.warn('falcao visual', e); }
+      try { datasLegiveis(app); dicasIndicadores(app); notasLegais(app); tabelas(app); } catch (e) { if (window.console) console.warn('falcao tema', e); }
     });
   }
   new MutationObserver(agendar)

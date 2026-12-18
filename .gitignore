@@ -10,3 +10,6 @@ desktop.ini
 # anotações internas de manutenção (ficam só neste computador)
 NOTAS-INTERNAS.md
 atualizar-site.ps1
+
+# lista de pedidos para o widget (interna)
+PEDIDOS-WIDGET.md

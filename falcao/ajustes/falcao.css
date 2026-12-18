@@ -78,3 +78,140 @@ html[data-fx-olhos] .fo-header nav button.fx-olhos { background: #687b58; border
 .fo-monitor .fx-frescor { flex: 0 0 auto; align-self: center; font-size: 13px; color: #cfe6c4; white-space: nowrap; }
 .fo-monitor .fx-frescor.fx-frescor-velho { color: #f2c46b; }
 .fo-monitor-full .fo-tv-metric b { font-size: clamp(26px, 2.3vw, 54px); }
+
+/* =====================================================================
+   Tema geral do Falcão (camada por cima do widget; prefixo html body para
+   vencer o CSS do widget, que é injetado depois deste arquivo)
+   ===================================================================== */
+html body .fo-app {
+  --fx-verde: #687b58; --fx-verde-claro: #eef3ea; --fx-azul: #1f3b4d; --fx-tinta: #24343d;
+  --fx-cinza: #6b7a76; --fx-linha: #e3e8e3; --fx-fundo: #f3f5f2;
+  background: var(--fx-fundo); color: var(--fx-tinta);
+}
+
+/* Cabeçalho compacto: barra branca + abas */
+html body .fo-app .fo-header { background: #fff; color: var(--fx-azul); padding: 0; border-bottom: 1px solid var(--fx-linha); box-shadow: 0 1px 4px rgba(31, 59, 77, .06); }
+html body .fo-app .fo-brand { background: transparent; min-height: 0; margin: 0; padding: 10px 24px; gap: 14px; color: var(--fx-azul); flex-wrap: nowrap; }
+html body .fo-app .fo-brand > img:first-child { width: 120px; max-height: 40px; }
+html body .fo-app .fo-brand > span { height: 30px; width: 1px; background: var(--fx-linha); }
+html body .fo-app .fo-brand > img:nth-of-type(2) { width: 36px; height: 36px; }
+html body .fo-app .fo-brand b { font-size: 18px; letter-spacing: .2px; }
+html body .fo-app .fo-brand i { color: var(--fx-verde); font-style: normal; }
+html body .fo-app .fo-brand small { color: var(--fx-cinza); font-size: 11.5px; letter-spacing: .6px; }
+html body .fo-app .fo-header-score { min-width: 0; padding: 6px 14px; gap: 0 12px; border-radius: 999px; border-left-width: 0; background: var(--fx-verde-claro); box-shadow: inset 0 0 0 1px #d6e0cf; color: var(--fx-tinta); }
+html body .fo-app .fo-header-score small { color: var(--fx-cinza); }
+html body .fo-app .fo-header-score strong { font-size: 22px; color: var(--fx-azul); }
+html body .fo-app .fo-header-score span { font-size: 12px; text-transform: capitalize; }
+html body .fo-app .fo-header-score.traffic-verde strong { color: #397b36; }
+html body .fo-app .fo-header-score.traffic-amarelo { background: #fdf6e1; box-shadow: inset 0 0 0 1px #ecd697; }
+html body .fo-app .fo-header-score.traffic-amarelo strong { color: #9a7410; }
+html body .fo-app .fo-header-score.traffic-vermelho { background: #fbeceb; box-shadow: inset 0 0 0 1px #eec3c5; }
+html body .fo-app .fo-header-score.traffic-vermelho strong { color: #a51f2c; }
+html body .fo-app .fo-header nav { margin: 0; padding: 0 18px; gap: 2px; border-top: 1px solid var(--fx-linha); overflow-x: auto; scrollbar-width: thin; }
+html body .fo-app .fo-header nav button {
+  flex: 0 0 auto; min-width: 0; min-height: 46px; padding: 0 14px; gap: 8px; background: transparent; color: var(--fx-cinza);
+  border: 0; border-bottom: 3px solid transparent; border-radius: 0; font-weight: 600; font-size: 14px;
+}
+html body .fo-app .fo-header nav button span { font-size: 16px; opacity: .8; }
+html body .fo-app .fo-header nav button:hover { color: var(--fx-azul); background: #f6f8f5; }
+html body .fo-app .fo-header nav button[aria-current=page] { color: var(--fx-azul); background: transparent; border-bottom-color: var(--fx-verde); }
+html[data-fx-olhos] body .fo-app .fo-header nav button[aria-current=page]:not(.fx-olhos) { color: var(--fx-cinza); background: transparent; border-bottom-color: transparent; }
+html[data-fx-olhos] body .fo-app .fo-header nav button.fx-olhos { color: var(--fx-azul); background: transparent; border-bottom-color: var(--fx-verde); }
+
+/* Conteúdo e painéis */
+html body .fo-app .fo-content { padding: 20px 24px; }
+html body .fo-app .fo-grid { align-items: stretch; }
+html body .fo-app .fo-panel { background: #fff; border: 1px solid var(--fx-linha); border-radius: 12px; box-shadow: 0 1px 3px rgba(31, 59, 77, .05); overflow: hidden; display: flex; flex-direction: column; }
+html body .fo-app .fo-panel > .fo-body { flex: 1 1 auto; }
+html body .fo-app .fo-panel > h2,
+html body .fo-app .fo-grid.three .fo-panel > h2,
+html body .fo-app .fo-central > .fo-panel:nth-child(2) > h2 {
+  background: none; color: var(--fx-azul); font-size: 15px; font-weight: 700; padding: 14px 18px 12px;
+  border-bottom: 1px solid #eef1ec; display: flex; align-items: center; gap: 10px;
+}
+html body .fo-app .fo-panel > h2::before { content: ""; flex: 0 0 4px; height: 16px; border-radius: 2px; background: var(--fx-verde); }
+html body .fo-app .fo-empty { min-height: 0; padding: 14px; background: transparent; border: 1px dashed #dde3dc; font-size: 13.5px; color: var(--fx-cinza); }
+html body .fo-app .fo-notice { border-radius: 8px; font-size: 13.5px; }
+
+/* Filtros */
+html body .fo-app .fo-filters { padding: 12px 16px; gap: 12px; border-color: var(--fx-linha); box-shadow: 0 1px 3px rgba(31, 59, 77, .04); }
+html body .fo-app .fo-filters label { font-size: 11.5px; font-weight: 700; color: var(--fx-cinza); text-transform: uppercase; letter-spacing: .4px; }
+html body .fo-app .fo-filters label.fx-filtro-ativo { color: #7a5a0c; }
+html body .fo-app input, html body .fo-app select { border: 1px solid #d5ddd6; border-radius: 8px; color: var(--fx-tinta); text-transform: none; letter-spacing: 0; font-weight: 500; }
+html body .fo-app button { border-radius: 8px; }
+
+/* Indicadores */
+html body .fo-app .fo-kpi { min-height: 96px; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--fx-linha); box-shadow: 0 1px 3px rgba(31, 59, 77, .05); gap: 4px; }
+html body .fo-app .fo-kpi:not(.accent) { background: #fff; border-left: 1px solid var(--fx-linha); }
+html body .fo-app .fo-kpi small {
+  font-size: 11.5px; font-weight: 700; color: var(--fx-cinza); text-transform: uppercase; letter-spacing: .4px; line-height: 1.3;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+html body .fo-app .fo-kpi strong { color: var(--fx-azul); font-weight: 700; }
+html body .fo-app .fo-kpi > span { font-size: 12px; color: var(--fx-cinza); }
+html body .fo-app .fo-kpi.accent small, html body .fo-app .fo-kpi.accent strong, html body .fo-app .fo-kpi.accent > span { color: #fff; }
+html body .fo-app .fo-kpi[role=button]:hover { border-color: #c6d3bf; box-shadow: 0 3px 10px rgba(31, 59, 77, .1); }
+html body .fo-app .fo-kpi.fx-kpi-alerta { background: #fdf3f3; border-color: #f0cfd1; border-left: 4px solid #bc2635; }
+html body .fo-app .fo-kpi.fx-kpi-alerta strong { color: #a51f2c; }
+
+/* Barras: finas, verde liso; datas legíveis no lugar de 2026-12-04 */
+html body .fo-app .fo-bars > div > div { background: #eef1ed; height: 12px; border-radius: 6px; }
+html body .fo-app .fo-bars i { background: var(--fx-verde); border-radius: 6px; }
+html body .fo-app .fo-bars b { color: var(--fx-azul); }
+html body .fo-app .fo-bars span.fx-data { font-size: 0; }
+html body .fo-app .fo-bars span.fx-data::after { content: attr(data-fx-data); font-size: 14px; }
+
+/* Aviso legal longo vira "ⓘ Sobre estes números" (texto completo ao passar o mouse ou clicar) */
+html body .fo-app small.fx-nota { display: inline-block; margin-top: 10px; font-size: 0; cursor: help; color: var(--fx-cinza); }
+html body .fo-app small.fx-nota::before { content: "ⓘ Sobre estes números"; font-size: 12.5px; text-decoration: underline dotted; }
+html body .fo-app small.fx-nota.fx-aberto { font-size: 12.5px; }
+html body .fo-app small.fx-nota.fx-aberto::before { content: "ⓘ "; text-decoration: none; }
+
+/* Tabelas */
+html body .fo-app .fo-scroll { border: 1px solid var(--fx-linha); border-radius: 10px; max-height: 70vh; }
+html body .fo-app table { font-size: 13.5px; }
+html body .fo-app thead th { position: sticky; top: 0; z-index: 1; background: #eef2ec; color: var(--fx-azul); font-size: 12px; text-transform: uppercase; letter-spacing: .3px; border-bottom: 1px solid #dde4da; }
+html body .fo-app tbody tr:nth-child(even) td { background: #fafbf9; }
+html body .fo-app tbody tr.fx-linha { cursor: pointer; }
+html body .fo-app tbody tr.fx-linha:hover td { background: #eef4e9; }
+html body .fo-app td[data-fx-estado], html body .fo-app td[data-fx-prazo] { white-space: nowrap; font-weight: 600; }
+html body .fo-app td[data-fx-estado]::before, html body .fo-app td[data-fx-prazo]::before { content: "●"; margin-right: 6px; font-size: 11px; vertical-align: 1px; }
+html body .fo-app td[data-fx-estado=pendente], html body .fo-app td[data-fx-prazo=restam] { color: #8a6510; }
+html body .fo-app td[data-fx-estado=tratamento] { color: #2d5f86; }
+html body .fo-app td[data-fx-estado=concluido], html body .fo-app td[data-fx-prazo=no-prazo] { color: #397b36; }
+html body .fo-app td[data-fx-prazo=atraso], html body .fo-app td[data-fx-prazo=concluida-atraso] { color: #a51f2c; }
+html body .fo-app td[data-fx-prazo=sem] { color: var(--fx-cinza); font-weight: 500; }
+html body .fo-app .fo-badge { font-weight: 600; font-size: 12.5px; }
+html body .fo-app .fo-badge.done { background: #dcebd0; color: #2f6a2c; }
+html body .fo-app .fo-badge.pending { background: #fdf0c7; color: #7a5a0c; }
+html body .fo-app .fo-table-tools input { max-width: 420px; }
+
+/* Fotos em grade, com ampliação (visor .fx-visor do falcao.js) */
+html body .fo-app .fo-photos { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+html body .fo-app .fo-photos a { display: flex; flex-direction: column; gap: 4px; text-decoration: none; font-size: 12px; }
+html body .fo-app .fo-photos img { height: 130px; border: 1px solid var(--fx-linha); transition: transform .15s; cursor: zoom-in; }
+html body .fo-app .fo-photos a:hover img { transform: scale(1.02); }
+.fx-visor { position: fixed; inset: 0; z-index: 99999; background: rgba(10, 22, 30, .92); display: flex; align-items: center; justify-content: center; }
+.fx-visor img { max-width: 92vw; max-height: 84vh; object-fit: contain; border-radius: 6px; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
+.fx-visor button { position: absolute; background: rgba(255, 255, 255, .12); color: #fff; border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; width: 46px; height: 46px; font-size: 22px; cursor: pointer; }
+.fx-visor button:hover { background: rgba(255, 255, 255, .25); }
+.fx-visor .fx-visor-fechar { top: 18px; right: 18px; }
+.fx-visor .fx-visor-ant { left: 18px; top: 50%; transform: translateY(-50%); }
+.fx-visor .fx-visor-prox { right: 18px; top: 50%; transform: translateY(-50%); }
+.fx-visor .fx-visor-info { position: absolute; bottom: 16px; left: 0; right: 0; text-align: center; color: #dfe7e3; font-size: 13px; }
+.fx-visor .fx-visor-info a { color: #bfd49c; margin-left: 10px; }
+
+/* Celular e tablet */
+@media (max-width: 900px) {
+  html body .fo-app .fo-brand { padding: 8px 14px; gap: 10px; flex-wrap: wrap; }
+  html body .fo-app .fo-brand > img:first-child { width: 92px; }
+  html body .fo-app .fo-brand b { font-size: 16px; }
+  html body .fo-app .fo-header-score { margin-left: 0; }
+  html body .fo-app .fo-header nav { padding: 0 8px; }
+  html body .fo-app .fo-header nav button { padding: 0 10px; font-size: 13px; min-height: 44px; }
+  html body .fo-app .fo-content { padding: 12px; }
+  html body .fo-app .fo-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html body .fo-app .fo-kpi { min-height: 84px; padding: 12px; }
+  html body .fo-app .fo-map-tools > button[data-fx-icone] { width: 42px; height: 42px; }
+  html body .fo-app .fo-map-wrap, html body .fo-app .fo-map { min-height: 340px; }
+}
