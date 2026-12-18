@@ -284,6 +284,7 @@
      (revisão das fotos das inspeções), aberta dentro do app; qualquer outro botão volta ao painel.
      O DOM do widget não é alterado: só um botão e um painel são acrescentados, e a troca é feita por CSS
      (atributo data-fx-olhos no <html>). A página recebe o login do app para não pedir de novo. */
+     
   var OLHOS_URL = noAjuste('../olhos/?embutido=1');
   var PORTAL_REST = 'https://efficoutilities.maps.arcgis.com/sharing/rest';
   function navFalcao(app) { return app.querySelector('.fo-header nav'); }
@@ -578,4 +579,7 @@
   // trocar um filtro muda só o valor do campo (sem mudança no DOM até o widget redesenhar)
   document.addEventListener('change', agendar, true);
   document.addEventListener('input', agendar, true);
+
+  // usado pela Visão Executiva (ajustes/executivo.js): mesma sessão, mesmas consultas
+  window.FalcaoAjustes = { sessao: sessao, rest: rest, prepararBase: prepararBase, configFalcao: configFalcao, passarSessao: passarSessao, noAjuste: noAjuste };
 })();
