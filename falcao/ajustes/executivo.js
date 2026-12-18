@@ -482,12 +482,17 @@
     clearInterval(est.timer); est.timer = setInterval(function () { atualizar(false); }, ATUALIZAR_MS);
   }
   function fechar() {
-    est.aberta = false; document.documentElement.removeAttribute('data-fx-exec');
+    est.aberta = false; est.fechadaEm = Date.now(); document.documentElement.removeAttribute('data-fx-exec');
     if (raiz) raiz.hidden = true;
     if (est.rodizio) alternarRodizio();
     clearInterval(est.timer);
     if (document.fullscreenElement) document.exitFullscreen();
     if (location.hash === '#executiva') history.replaceState(null, '', location.pathname + location.search);
+    // se o widget estava no Monitoramento, volta para a Visão Geral (senão a tela reabriria)
+    if (document.querySelector('.fo-app .fo-monitor')) {
+      var geral = document.querySelector('.fo-app .fo-header nav > button:not(.fx-oculto):not(.fx-olhos):not(.fx-exec-btn)');
+      if (geral) geral.click();
+    }
   }
   // botão na barra de páginas (ao lado do Olhos do Falcão) e abertura pelo link #executiva
   function botaoBarra() {
@@ -499,7 +504,14 @@
       b.addEventListener('click', abrir);
       nav.appendChild(b);
     });
+    // a página Monitoramento do widget sai da barra: a Visão Executiva ocupa o lugar dela
+    document.querySelectorAll('.fo-app .fo-header nav > button:not(.fx-olhos):not(.fx-exec-btn)').forEach(function (b) {
+      var mon = /monitoramento\s*$/i.test(b.textContent.trim());
+      if (mon !== b.classList.contains('fx-oculto')) b.classList.toggle('fx-oculto', mon);
+    });
     if (!est.aberta && !est.auto && location.hash === '#executiva' && document.querySelector('.fo-app .fo-header') && FA()) { est.auto = true; abrir(); }
+    // quem cair no Monitoramento (link da TV, página do app) vai direto para a Visão Executiva
+    if (!est.aberta && FA() && document.querySelector('.fo-app .fo-monitor') && Date.now() - (est.fechadaEm || 0) > 3000) abrir();
   }
   var pend = false;
   new MutationObserver(function () { if (!pend) { pend = true; requestAnimationFrame(function () { pend = false; botaoBarra(); }); } })

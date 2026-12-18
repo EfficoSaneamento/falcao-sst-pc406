@@ -138,14 +138,22 @@ html body .fx-exec .fx-pir-nivel b, html body .fx-exec .fx-pir-nivel span { colo
 .fx-pir-nivel.fx-pir-zero { opacity: .38; }
 .fx-exec-bird .fx-b-nota { text-align: center; margin-top: 8px; }
 
-/* Balão do mapa: escuro, com detalhes e fotos */
-.fx-exec .esri-popup__main-container { background: #10222a; color: #e7eff1; border: 1px solid #2a4a56; max-height: 70vh !important; width: 380px !important; }
-.fx-exec .esri-popup__header-title { color: #f2f7f8; font-weight: 700; }
-.fx-exec .esri-popup__header, .fx-exec .esri-popup__footer, .fx-exec .esri-features__footer { background: #10222a; }
-.fx-exec .esri-popup__button, .fx-exec .esri-popup .esri-widget__heading, .fx-exec .esri-feature__content-element { color: #e7eff1; }
-.fx-exec .esri-popup__pointer-direction { background: #10222a; }
-.fx-exec .esri-popup .esri-widget, .fx-exec .esri-popup .esri-feature, .fx-exec .esri-features { background: #10222a; color: #e7eff1; --calcite-color-foreground-1: #10222a; --calcite-color-text-1: #e7eff1; --calcite-color-text-2: #b9c9cd; --calcite-color-border-3: #2a4a56; }
-.fx-pop { font-size: 13px; color: #e7eff1; }
+/* Balão do mapa: todo escuro, sem moldura branca (popup do ArcGIS usa componentes Calcite com variáveis de cor) */
+.fx-exec .esri-popup, .fx-exec .esri-popup calcite-flow, .fx-exec .esri-popup calcite-flow-item, .fx-exec .esri-popup calcite-panel, .fx-exec .esri-popup calcite-action, .fx-exec .esri-popup calcite-action-bar {
+  --calcite-color-foreground-1: #10222a; --calcite-color-foreground-2: #16303a; --calcite-color-foreground-3: #1b3843;
+  --calcite-color-background: #10222a; --calcite-color-text-1: #f2f7f8; --calcite-color-text-2: #b9c9cd; --calcite-color-text-3: #8ea4aa;
+  --calcite-color-border-1: #2a4a56; --calcite-color-border-2: #2a4a56; --calcite-color-border-3: #2a4a56;
+  --calcite-color-brand: #8cc36a; --calcite-color-brand-hover: #a3d283;
+}
+.fx-exec .esri-popup__main-container { background: #10222a !important; color: #e7eff1; border: 1px solid #2a4a56; border-radius: 10px; overflow: hidden; max-height: 70vh !important; width: 400px !important; box-shadow: 0 10px 32px rgba(0, 0, 0, .55); }
+.fx-exec .esri-popup__main-container *:not(img):not(.fx-pop-foto span) { background-color: transparent; }
+.fx-exec .esri-popup__main-container, .fx-exec .esri-features, .fx-exec .esri-feature, .fx-exec .esri-features__container, .fx-exec .esri-feature__content-node, .fx-exec .esri-feature-content, .fx-exec .esri-popup__header, .fx-exec .esri-popup__footer { background-color: #10222a !important; }
+.fx-exec .esri-popup__header-title, .fx-exec .esri-features__heading, .fx-exec .esri-widget__heading { color: #f2f7f8 !important; font-weight: 700; }
+.fx-exec .esri-popup__button, .fx-exec .esri-feature__content-element, .fx-exec .esri-features__footer { color: #e7eff1; }
+.fx-exec .esri-feature__content-element, .fx-exec .esri-feature-content { padding: 0 !important; margin: 0 !important; border: 0 !important; }
+.fx-exec .esri-popup__pointer-direction { background: #10222a !important; }
+.fx-exec .esri-popup .fx-pop-foto { background: #0b161b !important; }
+.fx-pop { font-size: 13px; color: #e7eff1; padding: 4px 4px 8px; }
 .fx-pop dl { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; margin: 0 0 8px; }
 .fx-pop dl div { min-width: 0; }
 .fx-pop dt { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #8ea4aa; }
@@ -182,6 +190,9 @@ html body .fx-exec .fx-pir-nivel b, html body .fx-exec .fx-pir-nivel span { colo
 .fx-exec-aviso span { color: #e7eff1; font-size: 13.5px; }
 .fx-exec-aviso small { color: #8ea4aa; font-size: 11.5px; margin-top: 3px; }
 @keyframes fx-aviso-entra { from { opacity: 0; transform: translateY(-8px); } }
+
+/* Página Monitoramento do widget: substituída pela Visão Executiva */
+.fo-app .fo-header nav > button.fx-oculto { display: none !important; }
 
 /* Botão "Visão Executiva" na barra de páginas: herda o estilo das abas; ícone em verde para se destacar */
 .fo-app .fo-header nav button.fx-exec-btn span { color: #8cc36a; }
