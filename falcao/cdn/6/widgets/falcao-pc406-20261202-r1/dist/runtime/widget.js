@@ -6888,7 +6888,12 @@ function treatmentCapability(bundle, row) {
     const l = bundle.layers.find(l => l.id === row.layerId);
     if (!l || l.kind !== 'occurrences')
         return 'Ocorrência não identificada.';
-    if (!bundle.canEdit)
+    const assignedToElvys = bundle.config?.contract?.pc === '406' &&
+        bundle.config.contract.sourceId === '10406' &&
+        bundle.config.sourceReferenceItemId === '70a2372886b7401ea9aac2ed34452615' &&
+        bundle.user?.username?.toLowerCase() === 'elvys_souza' &&
+        av(row.a, 'sst_correcao_responsavel') === 'elvys_souza';
+    if (!bundle.canEdit && !assignedToElvys)
         return 'O usuário não possui permissão de edição para este contrato.';
     if (((_c = (_b = (_a = l.sdk) === null || _a === void 0 ? void 0 : _a.capabilities) === null || _b === void 0 ? void 0 : _b.operations) === null || _c === void 0 ? void 0 : _c.supportsUpdate) === false || !/(update|editing)/i.test(l.metadata.capabilities || 'Update'))
         return 'O serviço não permite atualizar esta ocorrência.';
