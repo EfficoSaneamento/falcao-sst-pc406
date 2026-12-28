@@ -4087,9 +4087,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   saveEntry: () => (/* binding */ saveEntry),
 /* harmony export */   validateFiles: () => (/* binding */ validateFiles)
 /* harmony export */ });
-/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
-/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _operational_policy__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./operational-policy */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts");
+/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -4102,19 +4103,24 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
+
 const attachmentSupport = (m) => m.hasAttachments && m.supportsApplyEditsWithGlobalIds === true && (m.supportsRollbackOnFailureParameter === true || m.supportsRollbackonFailureParameter === true);
-function createCapability(bundle, kind, files = false) { var _a, _b, _c; const l = bundle.layers.find(l => l.kind === kind);
-    const operationalEvent = kind === 'events' &&
-        bundle.config?.contract?.pc === '406' &&
-        bundle.config.contract.sourceId === '10406' &&
-        bundle.config.sourceReferenceItemId === '70a2372886b7401ea9aac2ed34452615' &&
-        bundle.user?.username?.toLowerCase() === 'cpmoperacional';
+function createCapability(bundle, kind, files = false) {
+    var _a, _b, _c, _d;
+    const l = bundle.layers.find(l => l.kind === kind);
+    const operationalEvent = kind === 'events' && ((_a = (0,_operational_policy__WEBPACK_IMPORTED_MODULE_0__.operationalProfile)(bundle)) === null || _a === void 0 ? void 0 : _a.events) === true;
     if (!bundle.canEdit && !operationalEvent)
-    return 'Sua conta está em modo de consulta.'; if (!l)
-    return 'Tabela relacionada não identificada.'; if (((_c = (_b = (_a = l.sdk) === null || _a === void 0 ? void 0 : _a.capabilities) === null || _b === void 0 ? void 0 : _b.operations) === null || _c === void 0 ? void 0 : _c.supportsAdd) !== true)
-    return 'O serviço não autoriza incluir registros nesta tabela.'; if (!l.globalIdField || l.metadata.supportsApplyEditsWithGlobalIds !== true)
-    return 'Inclusão sem duplicação exige suporte a GlobalID no serviço.'; if (files && !attachmentSupport(l.metadata))
-    return 'O serviço não confirmou gravação conjunta de registro e anexos com rollback.'; return null; }
+        return kind === 'documents' ? 'Seu perfil permite consultar documentos. Solicite ao gestor a inclusão da análise documental.' : 'Seu perfil não permite cadastrar eventos neste contrato. Solicite a revisão do acesso.';
+    if (!l)
+        return 'Tabela relacionada não identificada.';
+    if (((_d = (_c = (_b = l.sdk) === null || _b === void 0 ? void 0 : _b.capabilities) === null || _c === void 0 ? void 0 : _c.operations) === null || _d === void 0 ? void 0 : _d.supportsAdd) !== true)
+        return 'O serviço não autoriza incluir registros nesta tabela.';
+    if (!l.globalIdField || l.metadata.supportsApplyEditsWithGlobalIds !== true)
+        return 'Inclusão sem duplicação exige suporte a GlobalID no serviço.';
+    if (files && !attachmentSupport(l.metadata))
+        return 'O serviço não confirmou gravação conjunta de registro e anexos com rollback.';
+    return null;
+}
 function validateFiles(files, kind) { if (files.length > 15)
     throw Error('Anexe até 15 evidências por lançamento.'); let total = 0; for (const f of files) {
     const allowed = kind === 'documents' ? /\.(pdf|jpg|jpeg|png)$/i : /\.(jpg|jpeg|png)$/i;
@@ -4133,7 +4139,7 @@ function saveEntry(bundle, kind, values, files, globalId) {
         const contract = (_a = bundle.layers.find(l => l.kind === 'contracts')) === null || _a === void 0 ? void 0 : _a.rows[0];
         if (!contract)
             throw Error('Contrato não localizado.');
-        (0,_access__WEBPACK_IMPORTED_MODULE_1__.assertScoped)(bundle, contract);
+        (0,_access__WEBPACK_IMPORTED_MODULE_2__.assertScoped)(bundle, contract);
         const reason = createCapability(bundle, kind, files.length > 0);
         if (reason)
             throw Error(reason);
@@ -4146,14 +4152,14 @@ function saveEntry(bundle, kind, values, files, globalId) {
         try {
             const l = bundle.layers.find(l => l.kind === kind);
             const parent = bundle.layers.find(p => p.kind === 'contracts');
-            const rel = l.relationships.find(r => r.relatedTableId === parent.id && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(r.role).includes('destination'));
+            const rel = l.relationships.find(r => r.relatedTableId === parent.id && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(r.role).includes('destination'));
             const origin = parent.relationships.find(r => r.id === (rel === null || rel === void 0 ? void 0 : rel.id) && r.relatedTableId === l.id);
             if (!rel || !origin || !/^[a-z_]\w*$/i.test(rel.keyField))
                 throw Error('Relacionamento com o contrato não confirmado.');
-            const parentId = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(contract, origin.keyField);
+            const parentId = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(contract, origin.keyField);
             if (!parentId)
                 throw Error('Chave do contrato ausente.');
-            const [request] = yield (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_0__.loadArcGISJSAPIModules)(['esri/request']);
+            const [request] = yield (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_1__.loadArcGISJSAPIModules)(['esri/request']);
             const metadata = (yield request(l.url, { query: { f: 'json' }, responseType: 'json' })).data;
             if (metadata.error)
                 throw Error(metadata.error.message);
@@ -4163,7 +4169,7 @@ function saveEntry(bundle, kind, values, files, globalId) {
                 throw Error(freshReason);
             const fieldNames = [l.objectIdField, l.globalIdField, rel.keyField, ...Object.keys(values)];
             const read = () => __awaiter(this, void 0, void 0, function* () { return yield l.sdk.queryFeatures({ where: `${l.globalIdField} = '${globalId}'`, outFields: fieldNames, returnGeometry: false }); });
-            const checkExisting = (feature) => __awaiter(this, void 0, void 0, function* () { if ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(feature.attributes[rel.keyField]) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(parentId))
+            const checkExisting = (feature) => __awaiter(this, void 0, void 0, function* () { if ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(feature.attributes[rel.keyField]) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(parentId))
                 throw Error('GlobalID pertence a outro vínculo.'); if (!Object.keys(values).every(k => { var _a, _b; return String((_a = feature.attributes[k]) !== null && _a !== void 0 ? _a : '') === String((_b = values[k]) !== null && _b !== void 0 ? _b : ''); }))
                 throw Error('Este identificador já tem outro conteúdo. Consulte o histórico; não foi criada nova avaliação.'); if (files.length) {
                 const a = yield l.sdk.queryAttachments({ objectIds: [feature.attributes[l.objectIdField]], returnMetadata: true });
@@ -4179,7 +4185,7 @@ function saveEntry(bundle, kind, values, files, globalId) {
             // Re-read the original contract using its original key; never write a new parent.
             const parentCheck = yield parent.sdk.queryFeatures({ objectIds: [contract.oid], outFields: [parent.objectIdField, origin.keyField, 'id_pc'], returnGeometry: false });
             const p = (_e = (_d = parentCheck.features) === null || _d === void 0 ? void 0 : _d[0]) === null || _e === void 0 ? void 0 : _e.attributes;
-            if (!p || String(p.id_pc) !== String(bundle.config.contract.sourceId) || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(p[origin.keyField]) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(parentId))
+            if (!p || String(p.id_pc) !== String(bundle.config.contract.sourceId) || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(p[origin.keyField]) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(parentId))
                 throw Error('Contrato alterado ou fora do PC autorizado.');
             const attributes = { [l.globalIdField]: globalId, [rel.keyField]: parentId };
             for (const [key, value] of Object.entries(values)) {
@@ -4203,7 +4209,7 @@ function saveEntry(bundle, kind, values, files, globalId) {
                 attachments.push(Object.assign({ globalId: '{' + crypto.randomUUID().toUpperCase() + '}', parentGlobalId: globalId, name: file.name, contentType: file.type || (/\.pdf$/i.test(file.name) ? 'application/pdf' : 'image/jpeg'), data: btoa(raw) }, (supportsKeywords ? { keywords: keyword } : {})));
             }
             const result = (yield request(l.url + '/applyEdits', { method: 'post', query: Object.assign({ f: 'json', useGlobalIds: true, rollbackOnFailure: true, adds: JSON.stringify([{ attributes }]) }, (attachments.length ? { attachments: JSON.stringify({ adds: attachments }) } : {})), responseType: 'json' })).data;
-            if (result.error || ((_g = result.addResults) === null || _g === void 0 ? void 0 : _g.length) !== 1 || !result.addResults[0].success || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(result.addResults[0].globalId) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)(globalId) || (attachments.length && (((_j = (_h = result.attachments) === null || _h === void 0 ? void 0 : _h.addResults) === null || _j === void 0 ? void 0 : _j.length) !== attachments.length || result.attachments.addResults.some((a) => !a.success))))
+            if (result.error || ((_g = result.addResults) === null || _g === void 0 ? void 0 : _g.length) !== 1 || !result.addResults[0].success || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(result.addResults[0].globalId) !== (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.norm)(globalId) || (attachments.length && (((_j = (_h = result.attachments) === null || _h === void 0 ? void 0 : _h.addResults) === null || _j === void 0 ? void 0 : _j.length) !== attachments.length || result.attachments.addResults.some((a) => !a.success))))
                 throw Error('O serviço não confirmou registro e evidências. A tentativa foi mantida para conferência sem duplicar.');
             const saved = yield read();
             if (((_k = saved.features) === null || _k === void 0 ? void 0 : _k.length) !== 1)
@@ -4990,6 +4996,59 @@ function OperationalMap({ records = [], inspections, occurrences = [], displayOc
                         else
                             setError('Extensão de referência ainda não validada.'); }, children: "Extens\u00E3o de refer\u00EAncia" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: fit, children: "Enquadrar registros" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setSatellite(!satellite); if (api.current)
                             api.current.view.map.basemap = satellite ? 'gray-vector' : 'satellite'; }, children: "Mapa / sat\u00E9lite" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": expanded, onClick: () => setExpanded(!expanded), children: expanded ? 'Sair da tela cheia' : 'Tela cheia' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => setAnimate(!animate), children: [animate ? 'Pausar' : 'Ativar', " pulsos"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setSubset('all'); setMode('inspections'); setPopup(undefined); onSelect(undefined); }, children: "Limpar sele\u00E7\u00E3o" })] }), fitMessage && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { role: "status", children: fitMessage }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-map-wrap", style: expanded ? { flex: 1, minHeight: 280 } : undefined, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { ref: node, className: "fo-map", style: expanded ? { height: "100%" } : undefined }), points.map(p => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: 'fo-map-symbol ' + (p.pulse && animate && animations ? 'fo-critical-pulse' : '') + (p.complete ? ' fo-symbol-done' : ''), style: { left: p.x, top: p.y }, title: (0,_model__WEBPACK_IMPORTED_MODULE_6__.presentationId)(p.row, mode === 'occurrences' ? 'occurrences' : 'inspections') + ' · ' + (p.paralysis ? 'Paralisação · ' : '') + p.severity + ' · ' + (p.unknown ? 'Atendimento a verificar' : p.percentage + '%') + (p.inherited ? ' · Localização da inspeção' : ''), onClick: () => { setPopup(p.row); onSelect(p.row); }, children: p.complete ? '✓' : p.paralysis ? '■' : p.severity === 'fatalidade' ? '†' : p.pulse ? '!' : '•' }, p.key))] }), !tv && popup && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("aside", { className: "fo-map-popup", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-label": "Fechar resumo cartogr\u00E1fico", onClick: () => setPopup(undefined), children: "\u00D7" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_6__.presentationId)(popup, mode === 'occurrences' ? 'occurrences' : 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.dateBR)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_4__.when)(popup)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(undefined, 'sst_inspecao_frente', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_4__.val)(popup, 'sst_inspecao_frente') || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_4__.val)(popup.parent, 'sst_inspecao_frente')) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: mode === 'occurrences' ? (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(undefined, 'tipo_ocorrencia', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_4__.val)(popup, 'tipo_ocorrencia')) : ((_a = items.find(x => x.row.key === popup.key)) === null || _a === void 0 ? void 0 : _a.paralysis) ? '■ Paralisação' : '' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (() => { const x = items.find(x => { var _a; return x.row.key === popup.key || x.row.key === ((_a = popup.parent) === null || _a === void 0 ? void 0 : _a.key); }); return x ? x.unknown ? 'Atendimento a verificar' : x.done + ' de ' + x.total + ' concluídas · ' + x.percentage + '%' : ''; })() }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => onSelect(popup), children: "Consultar ficha" })] }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "status", className: "fo-map-message", children: error }), !tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-map-legend", children: [['sem_ocorrencias', '● Sem ocorrências'], ['desvio', '● Desvio'], ['incidente', '● Incidente'], ['acidente', '◆ Acidente'], ['fatalidade', '† Fatalidade'], ['paralysis', '■ Paralisação'], ['complete', '✓ 100% atendida']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setSubset(subset === k ? 'all' : k), "aria-pressed": subset === k, children: l }, k)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [plotted.length - valid.length, " registro(s) sem posi\u00E7\u00E3o validada. ", ((_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent) ? 'Enquadramento restrito à extensão configurada.' : 'Limite do contrato ainda não validado. Enquadramento manual pelos pontos disponíveis.', " Pulsos representam o atendimento de todas as ocorr\u00EAncias da inspe\u00E7\u00E3o."] })] })] });
+}
+
+
+/***/ },
+
+/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts"
+/*!******************************************************************************************!*\
+  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts ***!
+  \******************************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   assignmentBlock: () => (/* binding */ assignmentBlock),
+/* harmony export */   operationalProfile: () => (/* binding */ operationalProfile)
+/* harmony export */ });
+// Mapeamento local do aplicativo. Não concede privilégios no ArcGIS.
+const policy = {
+    pc: '406', source: '10406', item: '70a2372886b7401ea9aac2ed34452615',
+    users: [
+        { login: 'cpmoperacional', events: true, responsible: [
+                { code: 'elvys_souza', label: 'Elvys Souza' }
+            ] }
+    ]
+};
+const normalize = (v) => String(v !== null && v !== void 0 ? v : '').trim().replace(/\s+/g, ' ').toLowerCase();
+function operationalProfile(bundle) {
+    var _a;
+    const cfg = bundle.config;
+    if (((_a = cfg === null || cfg === void 0 ? void 0 : cfg.contract) === null || _a === void 0 ? void 0 : _a.pc) !== policy.pc || cfg.contract.sourceId !== policy.source ||
+        cfg.sourceReferenceItemId !== policy.item)
+        return undefined;
+    return policy.users.find(u => { var _a, _b; return u.login === ((_b = (_a = bundle.user) === null || _a === void 0 ? void 0 : _a.username) === null || _b === void 0 ? void 0 : _b.toLowerCase()); });
+}
+function assignmentBlock(bundle, assigned, choices) {
+    if (bundle.canEdit)
+        return null;
+    const profile = operationalProfile(bundle);
+    if (!profile)
+        return 'Sua conta tem acesso de consulta nesta ocorrência. Solicite ao gestor a verificação do seu perfil.';
+    const key = normalize(assigned);
+    if (!key)
+        return 'A ocorrência está sem responsável. Solicite ao gestor a atribuição da tratativa.';
+    const domain = choices.filter(c => normalize(c.code) === key);
+    const matches = profile.responsible.some(r => {
+        const label = normalize(r.label);
+        if (!domain.length)
+            return key === normalize(r.code) || key === label;
+        return domain.length === 1 && normalize(domain[0].name) === label &&
+            choices.filter(c => normalize(c.name) === label).length === 1;
+    });
+    return matches ? null : 'O responsável da ocorrência não corresponde ao seu perfil. Peça ao gestor que confira a atribuição.';
 }
 
 
@@ -7098,9 +7157,10 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   treatmentCapability: () => (/* binding */ treatmentCapability),
 /* harmony export */   validateCorrection: () => (/* binding */ validateCorrection)
 /* harmony export */ });
-/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
+/* harmony import */ var _operational_policy__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./operational-policy */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts");
+/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -7113,30 +7173,27 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
+
 const required = ['sst_status', 'sst_correcao_em', 'sst_correcao_descricao', 'sst_correcao_responsavel'];
 const guid = (v) => String(v !== null && v !== void 0 ? v : '').replace(/[{}]/g, '').toLowerCase();
 const field = (l, n) => l.fields.find((f) => f.name.toLowerCase() === n.toLowerCase());
 const av = (a, n) => a === null || a === void 0 ? void 0 : a[Object.keys(a || {}).find(k => k.toLowerCase() === n.toLowerCase()) || n];
-function responsibleChoices(layer, row) { var _a, _b, _c; const f = field(layer, 'sst_correcao_responsavel'), type = (_a = layer.metadata.types) === null || _a === void 0 ? void 0 : _a.find((t) => String(t.id) === String(row && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, layer.metadata.typeIdField))); return ((_c = (((_b = type === null || type === void 0 ? void 0 : type.domains) === null || _b === void 0 ? void 0 : _b[f === null || f === void 0 ? void 0 : f.name]) || (f === null || f === void 0 ? void 0 : f.domain))) === null || _c === void 0 ? void 0 : _c.codedValues) || []; }
+function responsibleChoices(layer, row) { var _a, _b, _c; const f = field(layer, 'sst_correcao_responsavel'), type = (_a = layer.metadata.types) === null || _a === void 0 ? void 0 : _a.find((t) => String(t.id) === String(row && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, layer.metadata.typeIdField))); return ((_c = (((_b = type === null || type === void 0 ? void 0 : type.domains) === null || _b === void 0 ? void 0 : _b[f === null || f === void 0 ? void 0 : f.name]) || (f === null || f === void 0 ? void 0 : f.domain))) === null || _c === void 0 ? void 0 : _c.codedValues) || []; }
 const keywordsEnabled = (m) => (m.attachmentProperties || []).some((p) => String(p.name).toLowerCase() === 'keywords' && p.isEnabled);
 function treatmentCapability(bundle, row) {
     var _a, _b, _c, _d, _e;
     const l = bundle.layers.find(l => l.id === row.layerId);
     if (!l || l.kind !== 'occurrences')
         return 'Ocorrência não identificada.';
-    const assignedToElvys = bundle.config?.contract?.pc === '406' &&
-        bundle.config.contract.sourceId === '10406' &&
-        bundle.config.sourceReferenceItemId === '70a2372886b7401ea9aac2ed34452615' &&
-        bundle.user?.username?.toLowerCase() === 'cpmoperacional' &&
-        av(row.a, 'sst_correcao_responsavel') === 'elvys_souza';
-    if (!bundle.canEdit && !assignedToElvys)
-        return 'O usuário não possui permissão de edição para este contrato.';
+    const block = (0,_operational_policy__WEBPACK_IMPORTED_MODULE_0__.assignmentBlock)(bundle, av(row.a, 'sst_correcao_responsavel'), responsibleChoices(l, row));
+    if (block)
+        return block;
     if (((_c = (_b = (_a = l.sdk) === null || _a === void 0 ? void 0 : _a.capabilities) === null || _b === void 0 ? void 0 : _b.operations) === null || _c === void 0 ? void 0 : _c.supportsUpdate) === false || !/(update|editing)/i.test(l.metadata.capabilities || 'Update'))
         return 'O serviço não permite atualizar esta ocorrência.';
     for (const n of required) {
         const f = field(l, n);
         if (!f || f.editable === false)
-            return 'Campo ausente ou sem permissão: ' + n;
+            return 'Não é possível editar ' + { sst_status: 'a situação', sst_correcao_em: 'a data', sst_correcao_descricao: 'a descrição', sst_correcao_responsavel: 'o responsável' }[n] + '. Solicite a revisão da camada.';
     }
     const domain = (_e = (_d = field(l, 'sst_status')) === null || _d === void 0 ? void 0 : _d.domain) === null || _e === void 0 ? void 0 : _e.codedValues;
     if (domain && !domain.some((v) => v.code === 'concluido'))
@@ -7144,19 +7201,19 @@ function treatmentCapability(bundle, row) {
     if (!l.metadata.hasAttachments)
         return 'A ocorrência não possui suporte a anexos.';
     if (!keywordsEnabled(l.metadata))
-        return 'O serviço não permite associar a fotografia à pergunta sst_correcao_foto (keywords).';
+        return 'O serviço não permite vincular a foto à correção. Solicite a revisão das configurações de anexos.';
     return null;
 }
 function validateCorrection(bundle, row, input) {
     var _a;
-    (0,_access__WEBPACK_IMPORTED_MODULE_2__.assertScoped)(bundle, row);
+    (0,_access__WEBPACK_IMPORTED_MODULE_3__.assertScoped)(bundle, row);
     const reason = treatmentCapability(bundle, row);
     if (reason)
         throw Error(reason);
-    const raw = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(input.date) ? input.date + '-03:00' : input.date, t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)(raw);
+    const raw = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?$/.test(input.date) ? input.date + '-03:00' : input.date, t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)(raw);
     if (t === null || t > Date.now())
         throw Error('Informe data e hora válidas, sem data futura.');
-    const event = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, 'data_ocorreica', 'data_ocorrencia'));
+    const event = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, 'data_ocorreica', 'data_ocorrencia'));
     if (event !== null && t < event)
         throw Error('A correção não pode anteceder a ocorrência.');
     if (!input.description.trim() || !input.responsible.trim())
@@ -7180,7 +7237,7 @@ function confirmedEdit(response, oid, attachmentId) { var _a, _b, _c; const u = 
 const inFlight = new Set();
 function conclude(bundle, row, input) {
     return __awaiter(this, void 0, void 0, function* () {
-        const key = String(bundle.config.contract.pc) + ':' + row.layerId + ':' + guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, 'globalid') || row.oid);
+        const key = String(bundle.config.contract.pc) + ':' + row.layerId + ':' + guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, 'globalid') || row.oid);
         if (inFlight.has(key))
             throw Error('Há uma conclusão em andamento para esta ocorrência.');
         const run = () => __awaiter(this, void 0, void 0, function* () { inFlight.add(key); try {
@@ -7197,7 +7254,7 @@ function conclude(bundle, row, input) {
 function commit(bundle, row, input, key) {
     return __awaiter(this, void 0, void 0, function* () {
         var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q;
-        const time = validateCorrection(bundle, row, input), layer = bundle.layers.find(l => l.id === row.layerId), [request] = yield (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_0__.loadArcGISJSAPIModules)(['esri/request']);
+        const time = validateCorrection(bundle, row, input), layer = bundle.layers.find(l => l.id === row.layerId), [request] = yield (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_1__.loadArcGISJSAPIModules)(['esri/request']);
         const call = (url, options, stage) => __awaiter(this, void 0, void 0, function* () { try {
             const d = (yield request(url, Object.assign({ responseType: 'json' }, options))).data;
             if (d === null || d === void 0 ? void 0 : d.error)
@@ -7218,8 +7275,8 @@ function commit(bundle, row, input, key) {
             throw Error('Não foi confirmado o relacionamento entre ocorrência e inspeção.');
         const columns = [layer.objectIdField, layer.globalIdField, ...Object.values(names), parentField, editField].filter(Boolean);
         const read = () => __awaiter(this, void 0, void 0, function* () { var _a; const d = yield call(layer.url + '/query', { query: { f: 'json', objectIds: String(row.oid), outFields: columns.join(','), returnGeometry: false, _ts: Date.now() } }, 'Releitura da ocorrência'); if (((_a = d.features) === null || _a === void 0 ? void 0 : _a.length) !== 1)
-            throw Error('Ocorrência indisponível para esta conta.'); const a = d.features[0].attributes; if (guid(av(a, parentField)) !== guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, parentField)))
-            throw Error('O vínculo da ocorrência foi alterado.'); if (layer.globalIdField && guid(av(a, layer.globalIdField)) !== guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, layer.globalIdField)))
+            throw Error('Ocorrência indisponível para esta conta.'); const a = d.features[0].attributes; if (guid(av(a, parentField)) !== guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, parentField)))
+            throw Error('O vínculo da ocorrência foi alterado.'); if (layer.globalIdField && guid(av(a, layer.globalIdField)) !== guid((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, layer.globalIdField)))
             throw Error('GlobalID divergente na ocorrência.'); return a; });
         const photos = () => __awaiter(this, void 0, void 0, function* () { const d = yield call(layer.url + '/' + row.oid + '/attachments', { query: { f: 'json', _ts: Date.now() } }, 'Consulta das fotografias'); if (!Array.isArray(d.attachmentInfos))
             throw Error('O serviço não retornou a lista de anexos.'); return d.attachmentInfos; });
@@ -7250,9 +7307,9 @@ function commit(bundle, row, input, key) {
             throw Error('A ocorrência já está concluída com outros dados ou sem confirmação desta fotografia; nenhuma alteração foi reenviada.');
         }
         for (const n of required)
-            if (String((_d = av(current, names[n])) !== null && _d !== void 0 ? _d : '') !== String((_e = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, n)) !== null && _e !== void 0 ? _e : ''))
+            if (String((_d = av(current, names[n])) !== null && _d !== void 0 ? _d : '') !== String((_e = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, n)) !== null && _e !== void 0 ? _e : ''))
                 throw Error('O registro foi alterado por outro usuário. Atualize a ficha; o preenchimento será preservado.');
-        if (editField && String((_f = av(current, editField)) !== null && _f !== void 0 ? _f : '') !== String((_g = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, editField)) !== null && _g !== void 0 ? _g : '') && !(photo && (prior === null || prior === void 0 ? void 0 : prior.digest) === digest))
+        if (editField && String((_f = av(current, editField)) !== null && _f !== void 0 ? _f : '') !== String((_g = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, editField)) !== null && _g !== void 0 ? _g : '') && !(photo && (prior === null || prior === void 0 ? void 0 : prior.digest) === digest))
             throw Error('O registro foi alterado desde a consulta. Atualize a ficha antes de concluir.');
         const atomic = meta.supportsApplyEditsWithGlobalIds === true && meta.supportsRollbackOnFailureParameter === true && !!layer.globalIdField;
         if (!photo && atomic) {
