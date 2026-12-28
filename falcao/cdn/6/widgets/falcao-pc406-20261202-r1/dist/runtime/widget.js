@@ -32,9 +32,9 @@ System.register(["jimu-core/emotion","jimu-core","jimu-arcgis"], function(__WEBP
 /******/ 	var __webpack_modules__ = ({
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css"
-/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css ***!
-  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -155,9 +155,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-diagnostic-context {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css"
-/*!*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css ***!
-  \*******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -643,9 +643,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-header-score {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css"
-/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css ***!
-  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \*********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -899,9 +899,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-monitor > header.fo-tv-header {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css"
-/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css ***!
-  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1150,9 +1150,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `@charset "UTF-8";
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/predict.css"
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/predict.css ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1448,9 +1448,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-predict.fp-card {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/revision.css"
-/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/revision.css ***!
-  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1985,9 +1985,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-header {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/style.css"
-/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/style.css ***!
-  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2874,9 +2874,9 @@ var vfs = {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css"
-/*!********************************************************************************************!*\
+/*!*****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css ***!
-  \********************************************************************************************/
+  \*****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2927,9 +2927,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css"
-/*!************************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css ***!
-  \************************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2980,9 +2980,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css"
-/*!*****************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css ***!
-  \*****************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3033,9 +3033,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css"
-/*!********************************************************************************!*\
+/*!*****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css ***!
-  \********************************************************************************/
+  \*****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3086,9 +3086,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.css"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict.css ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3139,9 +3139,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/revision.css"
-/*!***********************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/revision.css ***!
-  \***********************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3192,9 +3192,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/style.css"
-/*!********************************************************************************!*\
+/*!*****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/style.css ***!
-  \********************************************************************************/
+  \*****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3518,9 +3518,9 @@ module.exports = styleTagTransform;
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts"
-/*!********************************************************************************!*\
+/*!*****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/access.ts ***!
-  \********************************************************************************/
+  \*****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3672,9 +3672,9 @@ function loadOperational(config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx"
-/*!**************************************************************************************!*\
+/*!***********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx ***!
-  \**************************************************************************************/
+  \***********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3739,9 +3739,9 @@ function irregularTypes(rows) { const map = new Map(); for (const r of rows)
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts"
-/*!***********************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts ***!
-  \***********************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3816,9 +3816,9 @@ function monthlyChange(months) { return months.map((m, i) => { const prior = i ?
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts"
-/*!*******************************************************************************!*\
+/*!****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts ***!
-  \*******************************************************************************/
+  \****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3832,9 +3832,9 @@ const efficoHeader = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABxgAAAKWCAYA
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts"
-/*!*********************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts ***!
-  \*********************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3848,9 +3848,9 @@ const deviations = { "g01_d01": { "label": "Ausência de EPI obrigatório", "gro
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts"
-/*!***************************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts ***!
-  \***************************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3866,9 +3866,9 @@ const fieldLists = { "sst_inspecao_frente": "sst_frentes_prov", "sst_inspecao_li
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3929,9 +3929,9 @@ class MonitorController {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/deadlines.ts"
-/*!***********************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/deadlines.ts ***!
-  \***********************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3950,9 +3950,9 @@ function calendarDaysFromOccurrence(a) { const read = (key) => a[Object.keys(a).
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4038,9 +4038,9 @@ function EventEditor({ bundle, onSaved }) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/entries.ts"
-/*!*********************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/entries.ts ***!
-  \*********************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4184,9 +4184,9 @@ function saveEntry(bundle, kind, values, files, globalId) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/entry-model.ts"
-/*!*************************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/entry-model.ts ***!
-  \*************************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4225,9 +4225,9 @@ function eventValues(x, allowed = _official__WEBPACK_IMPORTED_MODULE_0__.officia
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4268,9 +4268,9 @@ function evidence(bundle, row) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts"
-/*!*********************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts ***!
-  \*********************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4318,9 +4318,9 @@ const moneyBR = (v) => v === null ? 'Custo não informado' : v.toLocaleString('p
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx"
-/*!********************************************************************************************!*\
+/*!*****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx ***!
-  \********************************************************************************************/
+  \*****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4346,10 +4346,80 @@ function FinancialDetails({ bundle, occurrences }) { const data = (0,_finance__W
 
 /***/ },
 
+/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts"
+/*!**************************************************************************!*\
+  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts ***!
+  \**************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   fmt: () => (/* binding */ fmt),
+/* harmony export */   iro: () => (/* binding */ iro)
+/* harmony export */ });
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _predict__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./predict */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts");
+
+
+
+const fmt = (x) => x === null ? '—' : x.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const stamp = (t) => new Date(t).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' });
+function iro(ins, occ, at) {
+    const start = at - 30 * 86400000;
+    const real = (r) => !(0,_predict__WEBPACK_IMPORTED_MODULE_2__.isSimulated)(r);
+    const valid = (r) => { var _a; const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)); return t !== null && t <= at && ((_a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'CreationDate', 'created_date'))) !== null && _a !== void 0 ? _a : 0) <= at; };
+    const recent = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)) > start;
+    const raw = (0,_predict__WEBPACK_IMPORTED_MODULE_2__.uniqueRows)(occ), classified = raw.filter(real).filter(_model__WEBPACK_IMPORTED_MODULE_1__.active), all = classified.filter(valid);
+    const ii = (0,_predict__WEBPACK_IMPORTED_MODULE_2__.uniqueRows)(ins).filter(real).filter(valid).filter(recent), oo = all.filter(recent);
+    const open = all.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded)(r) && ['pendente', 'em_tratamento', 'em_tratativa', 'reaberto'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.norm)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_status'))));
+    const due = (r) => (0,_model__WEBPACK_IMPORTED_MODULE_1__.occurrenceDeadline)(r, at).limit;
+    const timed = open.filter(r => due(r) !== null), late = timed.filter(r => due(r) < at);
+    const done = oo.filter(_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded), end = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_correcao_em'));
+    const usable = done.filter(r => due(r) !== null && end(r) >= (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)) && end(r) <= at);
+    const dev = oo.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'desvio');
+    const keys = dev.map(r => [(0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r.parent, 'sst_inspecao_frente'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_grupo'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_tipo')]).filter(a => a.every(v => v !== null)).map(a => JSON.stringify(a));
+    const stops = ii.filter(r => ['sim', 'nao'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.norm)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_houve_paralisacao'))));
+    const level = (r) => 1 + ['desvio', 'incidente', 'acidente', 'fatalidade'].indexOf((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r));
+    const unknown = all.length - open.length - all.filter(_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded).length;
+    const has = ii.length + oo.length + open.length > 0;
+    const rows = [];
+    function add(label, w, n, d, empty = false) {
+        rows.push({ label, w, n, d, v: !has ? null : d ? w * n / d : empty ? 0 : null });
+    }
+    add('Maior gravidade em aberto', 25, open.reduce((a, r) => Math.max(a, level(r)), 0), unknown && !open.length ? 0 : 4);
+    add('Vencidas entre abertas com prazo', 20, late.length, timed.length, !open.length && !unknown);
+    add('Repetições entre desvios classificáveis', 15, keys.length - new Set(keys).size, keys.length, !dev.length);
+    add('Incidentes, acidentes e fatalidades entre ocorrências', 15, oo.length - dev.length, oo.length, !oo.length && ii.length > 0);
+    add('Conclusões em atraso entre avaliáveis', 10, usable.filter(r => end(r) > due(r)).length, usable.length);
+    add('Inspeções com paralisação entre respostas válidas', 10, stops.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.norm)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_houve_paralisacao')) === 'sim').length, stops.length);
+    add('Déficit de cobertura contra plano indisponível', 5, 0, 0);
+    const weight = rows.reduce((a, r) => a + (r.v === null ? 0 : r.w), 0), sum = rows.reduce((a, r) => { var _a; return a + ((_a = r.v) !== null && _a !== void 0 ? _a : 0); }, 0);
+    const score = weight ? 100 * sum / weight : null;
+    const ids = (a) => a.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_1__.presentationId)(r, 'occurrences')).join(', ') || 'nenhuma';
+    const details = [
+        'ArcGIS · PC 406 integral, sem filtros da tela ou simulações. Últimas 720 horas por data do registro, de ' + stamp(start) + ' (exclusive) até ' + stamp(at) + ' (Brasília). Pendências de qualquer idade.',
+        ii.length + ' inspeções e ' + oo.length + ' ocorrências na janela. ' + raw.length + ' registros associados únicos, ' + (raw.length - raw.filter(real).length) + ' testes, ' + (raw.filter(real).length - classified.length) + ' fora das quatro categorias, ' + (classified.length - all.length) + ' com data inválida ou futura, ' + (all.length - oo.length) + ' anteriores.',
+        ['desvio', 'incidente', 'acidente', 'fatalidade'].map(k => k + ' ' + oo.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === k).length).join(' · '),
+        'Abertas (' + open.length + ') — ' + ids(open) + '. Vencidas — ' + ids(late) + '. Sem prazo válido — ' + (open.length - timed.length) + '. Status desconhecido — ' + unknown + '.',
+        'Concluídas na janela — ' + done.length + '. Sem data de conclusão — ' + ids(done.filter(r => end(r) === null)) + '. Sem avaliação de prazo — ' + (done.length - usable.length) + '.',
+        ...done.filter(r => !usable.includes(r)).map(r => ids([r]) + ' — ' + [due(r) === null ? 'prazo ausente ou inválido' : '', end(r) === null ? 'sem data de conclusão' : end(r) < (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)) ? 'conclusão anterior à ocorrência' : end(r) > at ? 'conclusão futura' : ''].filter(Boolean).join(', ')),
+        'Gravidade em aberto por categoria de 1 a 4, na ordem acima. Repetição após o primeiro desvio na mesma frente, grupo e tipo. ' + (dev.length - keys.length) + ' desvios incompletos. ' + (ii.length - stops.length) + ' inspeções sem resposta válida sobre paralisação.',
+        'Sem pendências, gravidade e vencimento valem zero. Sem desvios, repetição vale zero. Sem ocorrências em inspeções válidas, histórico vale zero. Prazo mede pontualidade, sem comprovar eficácia.',
+        ...rows.map(r => r.label + ' · ' + r.w + ' × ' + (r.d ? r.n + '/' + r.d : r.v === 0 ? '0' : 'indisponível') + ' = ' + fmt(r.v)),
+        'IRO v1 · ' + sum.toLocaleString('pt-BR', { maximumFractionDigits: 8 }) + ' × 100 / ' + weight + ' = ' + fmt(score) + ' pontos. Cálculo sem arredondamento intermediário. Pesos provisórios, redistribuídos proporcionalmente entre componentes disponíveis.'
+    ];
+    return { score, weight, details, rows, sum };
+}
+
+
+/***/ },
+
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts"
-/*!*******************************************************************************!*\
+/*!****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/model.ts ***!
-  \*******************************************************************************/
+  \****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4467,9 +4537,9 @@ function backlog(records, start, end) { const daily = new Map(); let unknown = f
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts"
-/*!**************************************************************************************!*\
+/*!***********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts ***!
-  \**************************************************************************************/
+  \***********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4583,9 +4653,9 @@ class MonitorData {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts"
-/*!*****************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts ***!
-  \*****************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4612,9 +4682,9 @@ function monitorMetrics(ins, occ, asOf) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx"
-/*!*************************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx ***!
-  \*************************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4623,20 +4693,19 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   Monitoring: () => (/* binding */ Monitoring)
 /* harmony export */ });
 /* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
-/* harmony import */ var _monitor_layout_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./monitor-layout.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css");
-/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! jimu-core */ "jimu-core");
-/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
-/* harmony import */ var _monitor_data__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./monitor-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts");
-/* harmony import */ var _operational_map__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./operational-map */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx");
-/* harmony import */ var _simulator__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./simulator */ "./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _monitor_metrics__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./monitor-metrics */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts");
-/* harmony import */ var _predict__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./predict */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts");
-/* harmony import */ var _predict_metric__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./predict-metric */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts");
-/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _brand__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts");
-/* harmony import */ var _shared_report_brand__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./shared/report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
+/* harmony import */ var _iro__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./iro */ "./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts");
+/* harmony import */ var _monitor_layout_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./monitor-layout.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css");
+/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! jimu-core */ "jimu-core");
+/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
+/* harmony import */ var _monitor_data__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./monitor-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts");
+/* harmony import */ var _operational_map__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./operational-map */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx");
+/* harmony import */ var _simulator__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./simulator */ "./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _monitor_metrics__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./monitor-metrics */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _brand__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts");
+/* harmony import */ var _shared_report_brand__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./shared/report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -4660,13 +4729,12 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
-
 function Monitoring({ config, filters, officialScore, traffic }) {
     var _a, _b;
-    const host = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(null), controller = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(new _critical__WEBPACK_IMPORTED_MODULE_3__.MonitorController()), source = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(new _monitor_data__WEBPACK_IMPORTED_MODULE_4__.MonitorData()), [data, setData] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(), [version, bump] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(0), [clock, setClock] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(Date.now()), [tv, setTv] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [admin, setAdmin] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [paused, setPaused] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [overview, setOverview] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(true), [simulation, setSimulation] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [scenario, setScenario] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState('normal'), [settings, setSettings] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(Object.assign({}, config.monitoring)), [sound, setSound] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [signal, setSignal] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(''), [resolved, setResolved] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState([]);
-    const c = controller.current, mode = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(simulation);
+    const host = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(null), controller = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(new _critical__WEBPACK_IMPORTED_MODULE_4__.MonitorController()), source = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(new _monitor_data__WEBPACK_IMPORTED_MODULE_5__.MonitorData()), [data, setData] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(), [version, bump] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(0), [clock, setClock] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(Date.now()), [tv, setTv] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [admin, setAdmin] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [paused, setPaused] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [overview, setOverview] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(true), [simulation, setSimulation] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [scenario, setScenario] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState('normal'), [settings, setSettings] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(Object.assign({}, config.monitoring)), [sound, setSound] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [signal, setSignal] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(''), [resolved, setResolved] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState([]);
+    const c = controller.current, mode = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(simulation);
     mode.current = simulation;
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { if (simulation)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { if (simulation)
         return; let disposed = false, timer, failures = 0; const update = () => __awaiter(this, void 0, void 0, function* () { try {
         const b = yield source.current.poll(Object.assign(Object.assign({}, config), { monitoring: settings }));
         if (disposed)
@@ -4674,7 +4742,7 @@ function Monitoring({ config, filters, officialScore, traffic }) {
         failures = 0;
         setData(b);
         const ins = b.layers.filter(l => l.kind === 'inspections').flatMap(l => l.rows), occ = b.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows);
-        c.reconcile((0,_critical__WEBPACK_IMPORTED_MODULE_3__.criticalSet)(ins, occ));
+        c.reconcile((0,_critical__WEBPACK_IMPORTED_MODULE_4__.criticalSet)(ins, occ));
         bump(v => v + 1);
     }
     catch (e) {
@@ -4685,14 +4753,14 @@ function Monitoring({ config, filters, officialScore, traffic }) {
         bump(v => v + 1);
     } if (!disposed)
         timer = setTimeout(update, Math.min(300000, Math.max(15000, settings.intervalMs || 30000) * Math.pow(2, Math.min(3, failures)))); }); update(); return () => { disposed = true; clearTimeout(timer); }; }, [simulation, settings.intervalMs, config.contract.pc]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { if (!simulation)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { if (!simulation)
         return; if (scenario === 'error') {
         c.fail('Falha simulada: dados anteriores preservados.');
         bump(v => v + 1);
         return;
-    } const x = (0,_simulator__WEBPACK_IMPORTED_MODULE_6__.simulate)(scenario); c.reconcile((0,_critical__WEBPACK_IMPORTED_MODULE_3__.criticalSet)(x.ins, x.occ)); bump(v => v + 1); }, [simulation, scenario]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { const timer = setInterval(() => setClock(Date.now()), 1000); const change = () => setTv(document.fullscreenElement === host.current); document.addEventListener('fullscreenchange', change); return () => { clearInterval(timer); document.removeEventListener('fullscreenchange', change); }; }, []);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { if (c.newKeys.size) {
+    } const x = (0,_simulator__WEBPACK_IMPORTED_MODULE_7__.simulate)(scenario); c.reconcile((0,_critical__WEBPACK_IMPORTED_MODULE_4__.criticalSet)(x.ins, x.occ)); bump(v => v + 1); }, [simulation, scenario]);
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { const timer = setInterval(() => setClock(Date.now()), 1000); const change = () => setTv(document.fullscreenElement === host.current); document.addEventListener('fullscreenchange', change); return () => { clearInterval(timer); document.removeEventListener('fullscreenchange', change); }; }, []);
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { if (c.newKeys.size) {
         setResolved([]);
         const x = c.queue.find(x => c.newKeys.has(x.key));
         if (x)
@@ -4717,10 +4785,8 @@ function Monitoring({ config, filters, officialScore, traffic }) {
         setResolved(c.resolved);
         setSignal('INSPEÇÃO INTEGRALMENTE ATENDIDA — 100%');
     } const timer = setTimeout(() => { setSignal(''); setResolved([]); }, settings.alertMs || 5000); return () => clearTimeout(timer); }, [version]);
-    const [predictSettings, setPredictSettings] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(_predict__WEBPACK_IMPORTED_MODULE_9__.getPredictSession);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => (0,_predict__WEBPACK_IMPORTED_MODULE_9__.subscribePredict)(() => setPredictSettings(Object.assign({}, (0,_predict__WEBPACK_IMPORTED_MODULE_9__.getPredictSession)()))), []);
     const focus = !overview && !paused ? c.queue[c.index] : undefined, focusKey = (focus === null || focus === void 0 ? void 0 : focus.key) || '';
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { if (paused || c.error || !c.queue.length)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { if (paused || c.error || !c.queue.length)
         return; const timer = setTimeout(() => { if (overview) {
         setOverview(false);
     }
@@ -4732,21 +4798,21 @@ function Monitoring({ config, filters, officialScore, traffic }) {
         c.next();
         bump(v => v + 1);
     } }, overview ? settings.overviewMs || 10000 : (settings.focusMs || 20000) + (settings.transitionMs || 2500)); return () => clearTimeout(timer); }, [overview, focusKey, paused, !!c.error, !!c.queue.length]);
-    const realIns = (data === null || data === void 0 ? void 0 : data.layers.filter((l) => l.kind === 'inspections').flatMap((l) => l.rows)) || [], realOcc = (data === null || data === void 0 ? void 0 : data.layers.filter((l) => l.kind === 'occurrences').flatMap((l) => l.rows)) || [], mock = simulation ? (scenario === 'error' ? { ins: [...c.known.values()].map(x => x.row), occ: [...c.known.values()].flatMap(x => x.occurrences) } : (0,_simulator__WEBPACK_IMPORTED_MODULE_6__.simulate)(scenario)) : null, ins = (mock === null || mock === void 0 ? void 0 : mock.ins) || realIns, occ = (mock === null || mock === void 0 ? void 0 : mock.occ) || realOcc, metrics = (0,_monitor_metrics__WEBPACK_IMPORTED_MODULE_8__.monitorMetrics)(ins, occ, clock), prediction = (0,_predict__WEBPACK_IMPORTED_MODULE_9__.forecast)(realIns, realOcc, clock, Object.assign(Object.assign({}, config), { prediction: Object.assign(Object.assign({}, config.prediction), { mode: predictSettings.mode, simulationDays: predictSettings.days }) })), ready = simulation || !!data, probability = prediction.percentage === null ? '—' : prediction.percentage > 99.9 && prediction.percentage < 100 ? '>99,9%' : (0,_predict_metric__WEBPACK_IMPORTED_MODULE_10__.percentLabel)(prediction.percentage);
+    const realIns = (data === null || data === void 0 ? void 0 : data.layers.filter((l) => l.kind === 'inspections').flatMap((l) => l.rows)) || [], realOcc = (data === null || data === void 0 ? void 0 : data.layers.filter((l) => l.kind === 'occurrences').flatMap((l) => l.rows)) || [], mock = simulation ? (scenario === 'error' ? { ins: [...c.known.values()].map(x => x.row), occ: [...c.known.values()].flatMap(x => x.occurrences) } : (0,_simulator__WEBPACK_IMPORTED_MODULE_7__.simulate)(scenario)) : null, ins = (mock === null || mock === void 0 ? void 0 : mock.ins) || realIns, occ = (mock === null || mock === void 0 ? void 0 : mock.occ) || realOcc, metrics = (0,_monitor_metrics__WEBPACK_IMPORTED_MODULE_9__.monitorMetrics)(ins, occ, clock), risk = (0,_iro__WEBPACK_IMPORTED_MODULE_1__.iro)(realIns, realOcc, (data === null || data === void 0 ? void 0 : data.loadedAt) || clock), ready = simulation || !!data;
     const normal = c.initialized && !c.error && !c.queue.length;
     const title = simulation ? 'SEM DADOS DE PRODUÇÃO' : !c.initialized ? 'Inicializando consulta autenticada' : c.error ? 'DADOS DESATUALIZADOS' : normal ? 'Sem situações críticas pendentes' : c.queue.length + ' situação(ões) crítica(s) em acompanhamento';
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { ref: host, className: 'fo-monitor ' + (tv ? 'fo-monitor-full ' : '') + (signal ? 'fo-monitor-alert ' : '') + (resolved.length ? 'fo-monitor-resolved' : ''), "aria-label": "Central de Monitoramento", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", { className: "fo-tv-header", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-identity", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-brand", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _brand__WEBPACK_IMPORTED_MODULE_13__.efficoHeader, alt: "EfficoGIS" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { className: "fo-tv-falcao", src: _shared_report_brand__WEBPACK_IMPORTED_MODULE_14__.falcaoLogo, alt: "Falc\u00E3o SST" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: ["FALC\u00C3O SST | PC ", config.contract.pc] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "DETECTAR, ATUAR E PREVENIR" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("time", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(clock) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metrics", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Nota oficial" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: simulation ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.decimal)(officialScore) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["Farol: ", traffic] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric fo-tv-prediction", title: prediction.reason, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Probabilidade de acidente \u00B7 30 dias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: simulation || !ready ? '—' : probability }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [simulation ? 'Simulador isolado' : predictSettings.mode === 'simulation' ? 'Simulação' : 'Operacional', !simulation && ready && prediction.percentage === null ? ' · ' + prediction.status : ''] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Dias observados desde acidente" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.decimal)(metrics.daysObserved) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Hist\u00F3rico consultado" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Inspe\u00E7\u00F5es hoje" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.today }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(clock, false) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Hist\u00F3rico de ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-split", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.accidents }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Acidentes" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.paralyses }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Paralisa\u00E7\u00F5es" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.fatalities }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Fatalidades" })] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Acompanhamento atual" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-split", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.criticalPending }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Cr\u00EDticas pendentes" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.toVerify }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "A verificar" })] })] })] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-monitor-status", role: "status", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: [simulation ? 'SIMULAÇÃO ISOLADA · ' : metrics.simulatedRows ? metrics.simulatedRows + ' registros de teste no histórico · ' : '', c.error ? 'Conexão indisponível' : signal || title] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: paused ? 'Ciclo pausado · consultas ativas' : c.error ? 'Conexão indisponível — última atualização em ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(c.lastUpdate) : 'Última atualização: ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(c.lastUpdate) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-monitor-map", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_operational_map__WEBPACK_IMPORTED_MODULE_5__.OperationalMap, { inspections: ins, occurrences: occ, focusKey: focus === null || focus === void 0 ? void 0 : focus.row.key, config: Object.assign(Object.assign({}, config), { monitoring: settings }), tv: true, animations: settings.animations, onSelect: () => { } }), focus && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("aside", { className: "fo-tv-popup", style: { maxHeight: 'calc(100% - 40px)', overflowY: 'auto' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [c.index + 1, " de ", c.queue.length] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h2", { children: [focus.severity.toUpperCase(), focus.paralysis ? ' + PARALISAÇÃO' : ''] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_11__.presentationId)(focus.row, 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.when)(focus.row)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.codeLabel)(data, 'sst_inspecao_frente', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.val)(focus.row, 'sst_inspecao_frente'), focus.row.layerId) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: focus.percentage === null ? 'Atendimento a verificar' : (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.decimal)(focus.percentage) + '% atendida' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { value: (_a = focus.percentage) !== null && _a !== void 0 ? _a : 0, max: 100 }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [focus.total, " ocorr\u00EAncias \u00B7 ", focus.done, " conclu\u00EDdas \u00B7 ", focus.pending, " pendentes \u00B7 ", focus.overdue, " vencidas"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { "aria-label": "Motivo do alerta", style: { maxHeight: '35vh', overflowY: 'auto', overflowWrap: 'anywhere', whiteSpace: 'pre-wrap' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { style: { color: 'inherit' }, children: "Motivo do alerta" }), focus.paralysis && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Paralisa\u00E7\u00E3o informada na inspe\u00E7\u00E3o." }) }), (0,_monitor_metrics__WEBPACK_IMPORTED_MODULE_8__.alertOccurrences)(focus.occurrences).map(item => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-occurrence", style: { borderTop: '1px solid #ffffff55', padding: '8px 0' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: [(0,_model__WEBPACK_IMPORTED_MODULE_11__.presentationId)(item.row, 'occurrences'), " \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.codeLabel)(data, 'tipo_ocorrencia', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.val)(item.row, 'tipo_ocorrencia'), item.row.layerId)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: [item.group && (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.codeLabel)(data, 'sst_grupo', item.group, item.row.layerId), item.subtype && (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.codeLabel)(data, 'sst_tipo', item.subtype, item.row.layerId)].filter(Boolean).join(' · ') || 'Classificação específica não informada' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.codeLabel)(data, 'sst_status', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.val)(item.row, 'sst_status'), item.row.layerId) }), item.exposure && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Exposi\u00E7\u00E3o:" }), " ", item.exposure] }), item.observation && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Observa\u00E7\u00F5es:" }), " ", item.observation] })] }, item.row.key)), !focus.occurrences.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.val)(focus.row, 'sst_exposicao_descricao') || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_12__.val)(focus.row, 'obs_sst') || 'Sem ocorrência vinculada. Consulte a inspeção para verificar o motivo da paralisação.') })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_critical__WEBPACK_IMPORTED_MODULE_3__.geometryAudit)(focus.row.geometry, (_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent).valid ? 'Localização da inspeção' : 'Sem localização validada — mantida na fila' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["H\u00E1 ", Math.max(0, Math.floor((clock - (focus.opened || clock)) / 3600000)), " hora(s) \u00B7 Atendimento n\u00E3o equivale \u00E0 libera\u00E7\u00E3o formal da atividade."] })] }), resolved.length > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-confirmation", children: ["\u2713 ", resolved.length, " inspe\u00E7\u00E3o(\u00F5es) integralmente atendida(s) \u2014 100%"] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("footer", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: c.error ? 'Conexão em recuperação' : normal ? 'Sem situações críticas pendentes' : 'Acompanhamento até conclusão de todas as ocorrências' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: ["Monitoramento hist\u00F3rico do PC ", config.contract.pc, " \u00B7 consulta \u00B7 ", simulation ? 'SIMULAÇÃO' : c.state] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setAdmin(!admin), "aria-label": "Configura\u00E7\u00F5es do monitoramento", children: "\u2699" }), !tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; setAdmin(false); setPaused(false); setTv(true); (_a = host.current) === null || _a === void 0 ? void 0 : _a.requestFullscreen().catch(() => setSignal('Modo TV em janela — tela cheia não suportada pelo navegador')); }, children: "Ativar modo TV" }), tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setTv(false); if (document.fullscreenElement)
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { ref: host, className: 'fo-monitor ' + (tv ? 'fo-monitor-full ' : '') + (signal ? 'fo-monitor-alert ' : '') + (resolved.length ? 'fo-monitor-resolved' : ''), "aria-label": "Central de Monitoramento", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", { className: "fo-tv-header", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-identity", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-brand", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _brand__WEBPACK_IMPORTED_MODULE_12__.efficoHeader, alt: "EfficoGIS" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { className: "fo-tv-falcao", src: _shared_report_brand__WEBPACK_IMPORTED_MODULE_13__.falcaoLogo, alt: "Falc\u00E3o SST" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: ["FALC\u00C3O SST | PC ", config.contract.pc] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "DETECTAR, ATUAR E PREVENIR" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("time", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(clock) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metrics", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Nota oficial" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: simulation ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.decimal)(officialScore) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["Farol: ", traffic] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric fo-tv-prediction", title: "\u00CDndice preventivo parcial", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "\u00CDndice de Risco Operacional" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: simulation || !ready || risk.score === null ? "—" : (0,_iro__WEBPACK_IMPORTED_MODULE_1__.fmt)(risk.score) + " / 100" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: simulation ? "Simulador isolado" : "Parcial · peso " + risk.weight + "/100" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Dias observados desde acidente" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.decimal)(metrics.daysObserved) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Hist\u00F3rico consultado" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Inspe\u00E7\u00F5es hoje" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.today }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(clock, false) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Hist\u00F3rico de ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-split", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.accidents }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Acidentes" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.paralyses }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Paralisa\u00E7\u00F5es" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.fatalities }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Fatalidades" })] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-metric", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Acompanhamento atual" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-split", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.criticalPending }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Cr\u00EDticas pendentes" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: !ready ? '—' : metrics.toVerify }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "A verificar" })] })] })] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-monitor-status", role: "status", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: [simulation ? 'SIMULAÇÃO ISOLADA · ' : metrics.simulatedRows ? metrics.simulatedRows + ' registros de teste no histórico · ' : '', c.error ? 'Conexão indisponível' : signal || title] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: paused ? 'Ciclo pausado · consultas ativas' : c.error ? 'Conexão indisponível — última atualização em ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(c.lastUpdate) : 'Última atualização: ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(c.lastUpdate) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-monitor-map", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_operational_map__WEBPACK_IMPORTED_MODULE_6__.OperationalMap, { inspections: ins, occurrences: occ, focusKey: focus === null || focus === void 0 ? void 0 : focus.row.key, config: Object.assign(Object.assign({}, config), { monitoring: settings }), tv: true, animations: settings.animations, onSelect: () => { } }), focus && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("aside", { className: "fo-tv-popup", style: { maxHeight: 'calc(100% - 40px)', overflowY: 'auto' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [c.index + 1, " de ", c.queue.length] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h2", { children: [focus.severity.toUpperCase(), focus.paralysis ? ' + PARALISAÇÃO' : ''] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_10__.presentationId)(focus.row, 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.when)(focus.row)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.codeLabel)(data, 'sst_inspecao_frente', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.val)(focus.row, 'sst_inspecao_frente'), focus.row.layerId) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: focus.percentage === null ? 'Atendimento a verificar' : (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.decimal)(focus.percentage) + '% atendida' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { value: (_a = focus.percentage) !== null && _a !== void 0 ? _a : 0, max: 100 }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [focus.total, " ocorr\u00EAncias \u00B7 ", focus.done, " conclu\u00EDdas \u00B7 ", focus.pending, " pendentes \u00B7 ", focus.overdue, " vencidas"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { "aria-label": "Motivo do alerta", style: { maxHeight: '35vh', overflowY: 'auto', overflowWrap: 'anywhere', whiteSpace: 'pre-wrap' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { style: { color: 'inherit' }, children: "Motivo do alerta" }), focus.paralysis && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Paralisa\u00E7\u00E3o informada na inspe\u00E7\u00E3o." }) }), (0,_monitor_metrics__WEBPACK_IMPORTED_MODULE_9__.alertOccurrences)(focus.occurrences).map(item => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-occurrence", style: { borderTop: '1px solid #ffffff55', padding: '8px 0' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: [(0,_model__WEBPACK_IMPORTED_MODULE_10__.presentationId)(item.row, 'occurrences'), " \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.codeLabel)(data, 'tipo_ocorrencia', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.val)(item.row, 'tipo_ocorrencia'), item.row.layerId)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: [item.group && (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.codeLabel)(data, 'sst_grupo', item.group, item.row.layerId), item.subtype && (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.codeLabel)(data, 'sst_tipo', item.subtype, item.row.layerId)].filter(Boolean).join(' · ') || 'Classificação específica não informada' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.codeLabel)(data, 'sst_status', (0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.val)(item.row, 'sst_status'), item.row.layerId) }), item.exposure && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Exposi\u00E7\u00E3o:" }), " ", item.exposure] }), item.observation && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Observa\u00E7\u00F5es:" }), " ", item.observation] })] }, item.row.key)), !focus.occurrences.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.val)(focus.row, 'sst_exposicao_descricao') || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_11__.val)(focus.row, 'obs_sst') || 'Sem ocorrência vinculada. Consulte a inspeção para verificar o motivo da paralisação.') })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_critical__WEBPACK_IMPORTED_MODULE_4__.geometryAudit)(focus.row.geometry, (_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent).valid ? 'Localização da inspeção' : 'Sem localização validada — mantida na fila' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["H\u00E1 ", Math.max(0, Math.floor((clock - (focus.opened || clock)) / 3600000)), " hora(s) \u00B7 Atendimento n\u00E3o equivale \u00E0 libera\u00E7\u00E3o formal da atividade."] })] }), resolved.length > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-tv-confirmation", children: ["\u2713 ", resolved.length, " inspe\u00E7\u00E3o(\u00F5es) integralmente atendida(s) \u2014 100%"] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("footer", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: c.error ? 'Conexão em recuperação' : normal ? 'Sem situações críticas pendentes' : 'Acompanhamento até conclusão de todas as ocorrências' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: ["Monitoramento hist\u00F3rico do PC ", config.contract.pc, " \u00B7 consulta \u00B7 ", simulation ? 'SIMULAÇÃO' : c.state] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setAdmin(!admin), "aria-label": "Configura\u00E7\u00F5es do monitoramento", children: "\u2699" }), !tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; setAdmin(false); setPaused(false); setTv(true); (_a = host.current) === null || _a === void 0 ? void 0 : _a.requestFullscreen().catch(() => setSignal('Modo TV em janela — tela cheia não suportada pelo navegador')); }, children: "Ativar modo TV" }), tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setTv(false); if (document.fullscreenElement)
                             document.exitFullscreen(); }, children: "Sair do modo TV" })] }), admin && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-monitor-admin", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => setPaused(!paused), children: [paused ? 'Retomar' : 'Pausar', " ciclo"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { c.next(); setOverview(false); bump(v => v + 1); }, children: "Pr\u00F3ximo evento" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setOverview(true), children: "Vis\u00E3o geral" }), [['intervalMs', 'Consulta (segundos)', 15, 300], ['focusMs', 'Foco (segundos)', 5, 120], ['overviewMs', 'Visão geral (segundos)', 5, 120], ['transitionMs', 'Transição (segundos)', 0, 10]].map(([key, label, min, max]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [label, (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: min, max: max, value: settings[key] / 1000, onChange: e => { const n = Number(e.target.value); if (n >= min && n <= max)
-                                    setSettings(Object.assign(Object.assign({}, settings), { [key]: n * 1000 })); } })] }, key)), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Zoom", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "8", max: "19", value: settings.zoom, onChange: e => setSettings(Object.assign(Object.assign({}, settings), { zoom: Math.max(8, Math.min(19, Number(e.target.value))) })) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "checkbox", checked: !!settings.animations, onChange: e => setSettings(Object.assign(Object.assign({}, settings), { animations: e.target.checked })) }), "Anima\u00E7\u00F5es"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "checkbox", checked: sound, onChange: e => setSound(e.target.checked) }), "Som para novidades"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Falc\u00E3o Predict", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: predictSettings.mode, onChange: e => (0,_predict__WEBPACK_IMPORTED_MODULE_9__.setPredictSession)(Object.assign(Object.assign({}, predictSettings), { mode: e.target.value })), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "operational", children: "Operacional" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "simulation", children: "Simula\u00E7\u00E3o dos registros existentes" })] })] }), predictSettings.mode === 'simulation' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Exposi\u00E7\u00E3o simulada (dias)", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0.01", value: Number.isFinite(predictSettings.days) ? predictSettings.days : '', onChange: e => (0,_predict__WEBPACK_IMPORTED_MODULE_9__.setPredictSession)(Object.assign(Object.assign({}, predictSettings), { days: e.target.value === '' ? NaN : Number(e.target.value) })) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Totais: hist\u00F3rico consultado, incluindo registros de teste. A conclus\u00E3o de tratativas n\u00E3o apaga acidentes ou paralisa\u00E7\u00F5es. Dias observados n\u00E3o comprovam cobertura cont\u00EDnua." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Fotografias desativadas para preservar a privacidade." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { controller.current = new _critical__WEBPACK_IMPORTED_MODULE_3__.MonitorController(); setSimulation(!simulation); setScenario('normal'); setOverview(true); bump(v => v + 1); }, children: simulation ? 'Encerrar simulação' : 'Abrir simulador isolado' }), simulation && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Cen\u00E1rio", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: scenario, onChange: e => setScenario(e.target.value), children: [['normal', 'Sem críticas'], ['accident', 'Acidente 0%'], ['partial', 'Acidente concluído + desvio pendente: 50%'], ['complete', 'Atendimento 100%'], ['reopened', 'Reabertura'], ['paralysis', 'Paralisação'], ['fatality', 'Fatalidade'], ['multiple', 'Fila múltipla'], ['invalid', 'Geometria inválida'], ['error', 'Falha de conexão']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] })] })] });
+                                    setSettings(Object.assign(Object.assign({}, settings), { [key]: n * 1000 })); } })] }, key)), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Zoom", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "8", max: "19", value: settings.zoom, onChange: e => setSettings(Object.assign(Object.assign({}, settings), { zoom: Math.max(8, Math.min(19, Number(e.target.value))) })) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "checkbox", checked: !!settings.animations, onChange: e => setSettings(Object.assign(Object.assign({}, settings), { animations: e.target.checked })) }), "Anima\u00E7\u00F5es"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "checkbox", checked: sound, onChange: e => setSound(e.target.checked) }), "Som para novidades"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "IRO \u00B7 somente registros operacionais." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Totais: hist\u00F3rico consultado, incluindo registros de teste. A conclus\u00E3o de tratativas n\u00E3o apaga acidentes ou paralisa\u00E7\u00F5es. Dias observados n\u00E3o comprovam cobertura cont\u00EDnua." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Fotografias desativadas para preservar a privacidade." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { controller.current = new _critical__WEBPACK_IMPORTED_MODULE_4__.MonitorController(); setSimulation(!simulation); setScenario('normal'); setOverview(true); bump(v => v + 1); }, children: simulation ? 'Encerrar simulação' : 'Abrir simulador isolado' }), simulation && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Cen\u00E1rio", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: scenario, onChange: e => setScenario(e.target.value), children: [['normal', 'Sem críticas'], ['accident', 'Acidente 0%'], ['partial', 'Acidente concluído + desvio pendente: 50%'], ['complete', 'Atendimento 100%'], ['reopened', 'Reabertura'], ['paralysis', 'Paralisação'], ['fatality', 'Fatalidade'], ['multiple', 'Fila múltipla'], ['invalid', 'Geometria inválida'], ['error', 'Falha de conexão']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] })] })] });
 }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/official.ts"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/official.ts ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4760,9 +4826,9 @@ const official = { "tipo_g1": [{ "code": "APR", "label": "Análise Preliminar de
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx"
-/*!******************************************************************************************!*\
+/*!***************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx ***!
-  \******************************************************************************************/
+  \***************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4836,9 +4902,9 @@ function OperationalMap({ records = [], inspections, occurrences = [], displayOc
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts"
-/*!**************************************************************************************!*\
+/*!***********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts ***!
-  \**************************************************************************************/
+  \***********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4854,9 +4920,9 @@ const localFields = { "tipo_documento_g1": "tipo_g1", "tipo_documento_g2": "tipo
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts"
-/*!*****************************************************************************!*\
+/*!**************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts ***!
-  \*****************************************************************************/
+  \**************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4997,9 +5063,9 @@ function exportPdf(bundle_1, filters_1, row_1) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts"
-/*!****************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts ***!
-  \****************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5030,7 +5096,7 @@ function preventiveIndex(ins, occ, asOf) {
     let overdue = 0;
     for (const row of all) {
         const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(row)), linked = (0,_model__WEBPACK_IMPORTED_MODULE_2__.children)(row, os), declared = String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, 'sst_houve_ocorrencia') || '').toLowerCase(), stop = String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, 'sst_houve_paralisacao')).toLowerCase() === 'sim';
-        const invalid = t === null || t > asOf || linked.some(o => { const at = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(o)), created = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'CreationDate', 'created_date')), closed = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'sst_correcao_em')); return at === null || at > asOf || created !== null && created > asOf || !['pendente', 'em_tratamento', 'em_tratativa', 'reaberto', 'concluido'].includes(String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'sst_status'))) || (0,_model__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(o) && (closed === null || closed > asOf); }) || !linked.length && (stop || declared !== 'nao');
+        const invalid = t === null || t > asOf || linked.some(o => { const at = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(o)), created = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'CreationDate', 'created_date')), closed = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'sst_correcao_em')); return at === null || at > asOf || created !== null && created > asOf || !['pendente', 'em_tratamento', 'em_tratativa', 'reaberto', 'concluido'].includes(String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'sst_status'))) || (0,_model__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(o) && (closed !== null && closed > asOf); }) || !linked.length && (stop || declared !== 'nao');
         if (invalid) {
             unknown.push(row);
             continue;
@@ -5075,9 +5141,9 @@ function displayMetric(ins, occ, asOf, config, observations = [], knownAt = asOf
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts"
-/*!****************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts ***!
-  \****************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5087,28 +5153,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   predictTechnicalReport: () => (/* binding */ predictTechnicalReport),
 /* harmony export */   preserveReportPagination: () => (/* binding */ preserveReportPagination)
 /* harmony export */ });
-/* harmony import */ var _predict__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./predict */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts");
-/* harmony import */ var _predict_metric__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./predict-metric */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _iro__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./iro */ "./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts");
 
-
-
-const metric = (ins, occ, config, context) => (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.displayMetric)(ins, occ, (context === null || context === void 0 ? void 0 : context.asOf) || Date.now(), Object.assign(Object.assign({}, config), { prediction: Object.assign(Object.assign({}, config.prediction), { mode: (0,_predict__WEBPACK_IMPORTED_MODULE_0__.getPredictSession)().mode, simulationDays: (0,_predict__WEBPACK_IMPORTED_MODULE_0__.getPredictSession)().days }) }), (context === null || context === void 0 ? void 0 : context.observations) || [], Date.now());
-function predictReport(ins, occ, filters, config, context = {}) { const m = metric(ins, occ, config, context); return [{ text: 'FALCÃO PREDICT — MODELO PROBABILÍSTICO BIRD–FALCÃO', style: 'section', fontSize: 14, bold: true, color: '#1f3b4d', margin: [0, 16, 0, 8] }, { columns: [{ text: m.label + '\n' + (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.percentLabel)(m.value), bold: true }, { text: 'Mês anterior\n' + (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.percentLabel)(m.previous) }, { text: 'Variação mensal\n' + (m.delta === null ? '—' : (m.delta > 0 ? '+' : '') + (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.delta) + ' p.p.') }], fontSize: 11 }, { text: m.badge + ' · ' + m.horizon + ' · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.dateBR)(m.asOf), fontSize: 9, margin: [0, 8, 0, 8] }, { text: m.chartTitle, bold: true }, ...(m.history.length > 1 ? [{ table: { headerRows: 1, widths: ['*', '*'], body: [['Mês', m.kind === 'index' ? 'Índice (%)' : 'Probabilidade (%)'], ...m.history.map(p => [(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.monthBR)(p.month), (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.percentLabel)(p.value)])] }, fontSize: 9, layout: 'lightHorizontalLines' }] : [{ text: m.history.length ? 'Primeira observação: ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.monthBR)(m.history[0].month) + '. Sem mês anterior comparável.' : 'Histórico mensal ainda indisponível.', fontSize: 9 }]), { text: 'Fundamentação e limites no apêndice técnico.', fontSize: 8 }]; }
+function predictReport(ins, occ, filters, config, context = {}) {
+    const m = (0,_iro__WEBPACK_IMPORTED_MODULE_0__.iro)(ins, occ, context.asOf);
+    return [{ text: 'FALCÃO PREDICT — Índice de Risco Operacional', style: 'section', bold: true }, { text: (0,_iro__WEBPACK_IMPORTED_MODULE_0__.fmt)(m.score) + ' / 100 pontos · parcial · peso disponível ' + m.weight + '/100. Atenção preventiva, sem estimativa de probabilidade.' }];
+}
 function predictTechnicalReport(ins, occ, config, context = {}) {
-    const m = metric(ins, occ, config, context), p = m.prediction, d = p.diagnostic;
-    return [{ text: 'Apêndice — Metodologia Bird–Falcão', style: 'section', pageBreak: 'before', bold: true, color: '#1f3b4d' }, ...[
-            m.kind === 'index' ? `Índice experimental = 100 × inspeções com pendências ÷ inspeções com situação verificável. Atual: ${m.index.numerator}/${m.index.denominator}; ${m.index.unknown} inspeções a verificar. Não é probabilidade de acidente nem previsão para 30 dias.` : p.reason,
-            `Desvios: ${d.deviations}; incidentes: ${d.incidents}; acidentes: ${d.accidents}; fatalidades: ${d.fatalities}; paralisações: ${d.paralyses}; pendentes: ${d.pending}; vencidas: ${d.overdue}; concluídas: ${d.concluded}.`,
-            'Cada inspeção conta uma vez. Conclusões e reaberturas recalculam a proporção; vencimentos e recorrências atualizam o detalhamento sem pesos arbitrários. Conclusão não significa liberação operacional ou ausência de risco.',
-            'Bird orienta a investigação de precursores; suas proporções não são uma probabilidade universal. O IRA anterior não é convertido em probabilidade.',
-            'Modelo Poisson candidato: P = 100 × [1 − exp(−λ)]. A frequência esperada exige exposição e cobertura verificáveis e validação temporal. Uma distribuição prévia bayesiana também precisa de justificativa; não foi inventada para preencher o painel. Inspeções não substituem horas-homem.',
-            p.reason + ' λ: ' + p.lambda + '; modo: ' + (0,_predict__WEBPACK_IMPORTED_MODULE_0__.getPredictSession)().mode + '; exposição simulada: ' + (0,_predict__WEBPACK_IMPORTED_MODULE_0__.getPredictSession)().days + ' dias.',
-            'O índice usa a situação atual do contrato. Datas e status desconhecidos são explicitados e excluídos do denominador. O filtro de período do relatório não reconstrói estados históricos ausentes.',
-            'Histórico operacional: referências verificadas. Histórico simulado: contagem acumulada em cada mês com a mesma exposição hipotética; não é validação retrospectiva. Ausência de mês não recebe zero.',
-            `Versão do índice: ${_predict_metric__WEBPACK_IMPORTED_MODULE_1__.INDEX_VERSION}. Modelo probabilístico: ${p.model}; versão: ${p.version}. Coeficientes e incerteza: ${p.percentage === null ? 'indisponíveis para uso operacional' : p.interval ? (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.percentLabel)(p.interval[0]) + ' a ' + (0,_predict_metric__WEBPACK_IMPORTED_MODULE_1__.percentLabel)(p.interval[1]) : 'intervalo não fornecido'}.`,
-            'Referências: NIST, Poisson Distribution (itl.nist.gov/div898/handbook/eda/section3/eda366j.htm); Stan User’s Guide, Prior Predictive Checks (mc-stan.org/docs/stan-users-guide/posterior-predictive-checks.html).'
-        ].map(text => ({ text, fontSize: 9, margin: [0, 6, 0, 0] }))];
+    return [{ text: 'Memória de cálculo do IRO', pageBreak: 'before', bold: true }, ...(0,_iro__WEBPACK_IMPORTED_MODULE_0__.iro)(ins, occ, context.asOf).details.map(text => ({ text, fontSize: 9, margin: [0, 6, 0, 0] }))];
 }
 const preserveReportPagination = (base) => (node, following, next, previous) => node.pageBreak === 'before' || Array.isArray(previous) && previous.length === 0 ? false : typeof base === 'function' ? base(node, following, next, previous) : false;
 
@@ -5116,9 +5168,9 @@ const preserveReportPagination = (base) => (node, following, next, previous) => 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts"
-/*!*********************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts ***!
-  \*********************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5154,7 +5206,7 @@ const distributionProbability = (lambda, family, size) => family === 'poisson' ?
 function uniqueRows(rows) { return [...new Map(rows.map(r => [String(r.layerId) + ':' + String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'globalid') || r.key).replace(/[{}]/g, '').toLowerCase(), r])).values()]; }
 function snapshot(inspections, occurrences, asOf) {
     var _a, _b;
-    const dated = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)), available = (r) => dated(r) !== null && dated(r) <= asOf && ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'CreationDate', 'created_date')) === null || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'CreationDate', 'created_date')) <= asOf), ins = uniqueRows(inspections).filter(available), occ = uniqueRows(occurrences).filter(available), acc = occ.filter(r => ['acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r))), closedAt = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_correcao_em')), pending = occ.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded)(r) || closedAt(r) === null || closedAt(r) > asOf), overdue = pending.filter(r => { const deadline = (0,_model__WEBPACK_IMPORTED_MODULE_1__.occurrenceDeadline)(r, asOf).limit; return deadline !== null && deadline < asOf; }), dates = [...ins, ...occ].map(dated).filter((n) => n !== null).sort((a, b) => a - b);
+    const dated = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.when)(r)), available = (r) => dated(r) !== null && dated(r) <= asOf && ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'CreationDate', 'created_date')) === null || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'CreationDate', 'created_date')) <= asOf), ins = uniqueRows(inspections).filter(available), occ = uniqueRows(occurrences).filter(available), acc = occ.filter(r => ['acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r))), closedAt = (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_correcao_em')), pending = occ.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded)(r) || closedAt(r) > asOf), overdue = pending.filter(r => { const deadline = (0,_model__WEBPACK_IMPORTED_MODULE_1__.occurrenceDeadline)(r, asOf).limit; return deadline !== null && deadline < asOf; }), dates = [...ins, ...occ].map(dated).filter((n) => n !== null).sort((a, b) => a - b);
     const editsAfterCutoff = occ.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'EditDate', 'last_edited_date')) > asOf).length;
     return { inspections: ins.length, occurrences: occ.length, deviations: occ.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'desvio').length, incidents: occ.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'incidente').length, accidents: acc.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'acidente').length, fatalities: acc.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'fatalidade').length, targetEvents: acc.length, paralyses: ins.filter(r => String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_houve_paralisacao')).toLowerCase() === 'sim').length, pending: pending.length, overdue: overdue.length, concluded: occ.length - pending.length, first: (_a = dates[0]) !== null && _a !== void 0 ? _a : null, last: (_b = dates[dates.length - 1]) !== null && _b !== void 0 ? _b : null, unknownStatuses: occ.filter(r => !['pendente', 'em_tratamento', 'em_tratativa', 'concluido', 'reaberto'].includes(String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_status')))).length, unknownCategories: occ.filter(r => !['desvio', 'incidente', 'acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r))).length, missingConclusionDates: occ.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_1__.isConcluded)(r) && closedAt(r) === null).length, missingDates: uniqueRows([...inspections, ...occurrences]).filter(r => dated(r) === null).length, editsAfterCutoff, coverageVerified: false, exposure: null, features: { deviations: occ.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'desvio').length, incidents: occ.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'incidente').length, accidents: acc.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'acidente').length, fatalities: acc.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.type)(r) === 'fatalidade').length, pending: pending.length, overdue: overdue.length, inspections: ins.length, paralyses: ins.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(r, 'sst_houve_paralisacao') === 'sim').length } };
 }
@@ -5370,9 +5422,9 @@ function forecast(ins, occ, asOf, config = {}, horizonDays = 30) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts"
-/*!**************************************************************************************!*\
+/*!***********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts ***!
-  \**************************************************************************************/
+  \***********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5483,9 +5535,9 @@ const decimal = (n) => n === null || n === undefined ? '—' : typeof n === 'num
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts"
-/*!*****************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts ***!
-  \*****************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5523,62 +5575,49 @@ function revisionReport(bundle, filters) {
     const date = _presentation__WEBPACK_IMPORTED_MODULE_3__.dateBR;
     const critical = (0,_critical__WEBPACK_IMPORTED_MODULE_2__.criticalSet)(ins, allOcc);
     const predictContext = { asOf: bundle.loadedAt, observations: (0,_predict_metric__WEBPACK_IMPORTED_MODULE_0__.readHistory)(bundle.config, ((_a = bundle.user) === null || _a === void 0 ? void 0 : _a.username) || '') };
-    return [...(0,_predict_report__WEBPACK_IMPORTED_MODULE_1__.predictReport)(allIns, allOcc, filters, bundle.config, predictContext), heading('Situações críticas — atendimento da inspeção'), table(['Inspeção', 'Criticidade', 'Paralisação', 'Atendimento (%)', 'Pendências', 'Verificação'], critical.filter(x => x.critical).map(x => [(0,_model__WEBPACK_IMPORTED_MODULE_8__.presentationId)(x.row, 'inspections'), (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'tipo_ocorrencia', x.severity), x.paralysis ? 'Sim' : 'Não', x.percentage, x.pending, x.unknown ? 'Necessária' : x.complete ? 'Atendida; histórico preservado' : 'Em acompanhamento'])), { text: 'Farol oficial: ' + (0,_shared_management__WEBPACK_IMPORTED_MODULE_4__.executiveTraffic)((0,_shared_scoring__WEBPACK_IMPORTED_MODULE_6__.mean)(months.map(m => m.total)), bundle.config) + '. Atender ocorrências não equivale à liberação formal da atividade.', fontSize: 9 },
+    return [...(0,_predict_report__WEBPACK_IMPORTED_MODULE_1__.predictReport)(allIns, get('occurrences'), filters, bundle.config, predictContext), heading('Situações críticas — atendimento da inspeção'), table(['Inspeção', 'Criticidade', 'Paralisação', 'Atendimento (%)', 'Pendências', 'Verificação'], critical.filter(x => x.critical).map(x => [(0,_model__WEBPACK_IMPORTED_MODULE_8__.presentationId)(x.row, 'inspections'), (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'tipo_ocorrencia', x.severity), x.paralysis ? 'Sim' : 'Não', x.percentage, x.pending, x.unknown ? 'Necessária' : x.complete ? 'Atendida; histórico preservado' : 'Em acompanhamento'])), { text: 'Farol oficial: ' + (0,_shared_management__WEBPACK_IMPORTED_MODULE_4__.executiveTraffic)((0,_shared_scoring__WEBPACK_IMPORTED_MODULE_6__.mean)(months.map(m => m.total)), bundle.config) + '. Atender ocorrências não equivale à liberação formal da atividade.', fontSize: 9 },
         heading('Desempenho oficial do contrato'), { text: 'Nota consolidada: ' + fmt((_c = (_b = months.find(m => m.month === (filters.competence || filters.end.slice(0, 7)))) === null || _b === void 0 ? void 0 : _b.total) !== null && _c !== void 0 ? _c : null) + '. Nota SST da inspeção não substitui a nota consolidada. Competências independentes; débitos institucionais separados. Avaliação incompleta não possui nota oficial.', fontSize: 9 }, table(['Mês', 'Consolidada', 'Legal', 'Boas práticas', 'Campo', 'Deflatores', 'Farol'], months.map(m => [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.monthBR)(m.month), m.total, m.legal, m.practices, m.field, m.penalty, (0,_shared_management__WEBPACK_IMPORTED_MODULE_4__.executiveTraffic)(m.total, bundle.config)])),
         heading('Documentos e eventos'), table(['Analisados', 'Não conformes', 'Não conformidade (%)', 'Eventos', 'Duração (min)', 'Participação média (%)'], [[doc.total, doc.nc, doc.percentage, evt.count, evt.duration, evt.participation]]), table(['Tipo de evento', 'Quantidade', 'Pontuação informada'], evt.types.map(t => [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'tipo_evento', t.label), t.value, t.points])), ...(doc.empty ? [{ text: `Atenção: ${doc.empty} avaliação(ões) documental(is) sem documentos. A nota 1000 segue o XLSForm, sem comprovar conformidade integral.`, fontSize: 9, color: '#8a5c14' }] : []),
         heading('Rankings operacionais'), table(['Técnico SST', 'Inspeções', 'Ocorrências', 'Ocorrências / inspeção'], (0,_analytics__WEBPACK_IMPORTED_MODULE_7__.inspectionRanking)(ins, occ).map(g => [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'sst_inspecao_tecnico', g.label), g.value, g.occurrences, g.average])), table(['Responsável pela correção', 'Conclusões', 'Tempo médio (dias)', 'Pendências'], (0,_analytics__WEBPACK_IMPORTED_MODULE_7__.correctionRanking)(allOcc, filters.start, filters.end).map(g => [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'sst_correcao_responsavel', g.label), g.value, g.averageDays, g.pending])), table(['Técnico SST', 'Desvios identificados', 'Grupos / tipos distintos'], (0,_analytics__WEBPACK_IMPORTED_MODULE_7__.deviationRanking)(ins, occ).map(g => [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.codeLabel)(bundle, 'sst_inspecao_tecnico', g.label), g.value, g.groups.length + ' / ' + g.types.length])), { text: 'Posições de produtividade não concedem automaticamente Falcão de Ouro e não medem isoladamente a qualidade do técnico.', fontSize: 8 }, Object.assign(Object.assign({}, heading('Diagnóstico dinâmico de alerta SST')), { pageBreak: 'before' }), { text: d.situation + '; variação de registros: ' + fmt(d.delta) + '. Previsão e situação da calibração detalhadas acima.', fontSize: 9 }, table(['Ocorrências', 'Pendências', 'Vencidas', 'Classificações repetidas'], [[d.current.length, d.pending.length, d.overdue.length, d.repetitions.length]]), ...d.factors.map(f => ({ text: '• ' + f.label, fontSize: 9, margin: [0, 3, 0, 0] })),
         heading('Prazos das ocorrências'), { text: 'Regra confirmada: dias corridos desde data/hora da ocorrência. Datas inválidas ou ausentes não geram vencimento presumido.', fontSize: 8 }, table(['Código', 'Ocorrência', 'Data-limite', 'Situação'], occ.map(r => [(0,_model__WEBPACK_IMPORTED_MODULE_8__.presentationId)(r, 'occurrences'), date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_5__.when)(r)), date((0,_model__WEBPACK_IMPORTED_MODULE_8__.occurrenceDeadline)(r, Date.now()).limit), (0,_model__WEBPACK_IMPORTED_MODULE_8__.occurrenceDeadline)(r, Date.now()).state])),
-        ...(0,_predict_report__WEBPACK_IMPORTED_MODULE_1__.predictTechnicalReport)(allIns, allOcc, bundle.config, predictContext)];
+        ...(0,_predict_report__WEBPACK_IMPORTED_MODULE_1__.predictTechnicalReport)(allIns, get('occurrences'), bundle.config, predictContext)];
 }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx"
-/*!**********************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx ***!
-  \**********************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   ProbabilityHistory: () => (/* binding */ ProbabilityHistory),
 /* harmony export */   RiskPanel: () => (/* binding */ RiskPanel)
 /* harmony export */ });
 /* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
-/* harmony import */ var _predict__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./predict */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts");
-/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! jimu-core */ "jimu-core");
-/* harmony import */ var _predict_metric__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./predict-metric */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts");
-/* harmony import */ var _use_predict_data__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./use-predict-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/use-predict-data.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _predict_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./predict.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.css");
+/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! jimu-core */ "jimu-core");
+/* harmony import */ var _iro__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./iro */ "./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts");
+/* harmony import */ var _predict_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./predict.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.css");
 
 
 
 
-
-
-
-const monthLabel = _presentation__WEBPACK_IMPORTED_MODULE_5__.monthBR;
-function ProbabilityHistory({ data, metric }) { const [tip, setTip] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(null), rows = [...data].sort((a, b) => a.month.localeCompare(b.month)).slice(-12); if (!rows.length)
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fp-empty", children: rows.length ? `Primeira observação: ${monthLabel(rows[0].month)} · ${(0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(rows[0].value)}. Sem mês anterior comparável.` : 'Histórico mensal ainda indisponível.' }); const x = (i) => rows.length === 1 ? 390 : 58 + i * 675 / Math.max(1, rows.length - 1), y = (n) => 220 - n * 1.8, consecutive = (a, b) => { const d = new Date(a + '-15T12:00Z'); d.setUTCMonth(d.getUTCMonth() + 1); return d.toISOString().slice(0, 7) === b; }; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-chart", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", { viewBox: "0 0 780 270", role: "img", "aria-label": metric.chartTitle + ' · escala de 0% a 100%', children: [[0, 25, 50, 75, 100].map(n => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("g", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("line", { x1: "50", x2: "744", y1: y(n), y2: y(n), stroke: "#e3e8e3", strokeDasharray: "4 4" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("text", { x: "40", y: y(n) + 5, textAnchor: "end", children: [n, "%"] })] }, n)), rows.map((r, i) => { const delta = i && consecutive(rows[i - 1].month, r.month) ? r.value - rows[i - 1].value : null; const details = Object.assign(Object.assign({}, r), { delta }); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("g", { children: [i > 0 && consecutive(rows[i - 1].month, r.month) && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("line", { x1: x(i - 1), x2: x(i), y1: y(rows[i - 1].value), y2: y(r.value), stroke: "#687B58", strokeWidth: "2.5" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("circle", { tabIndex: 0, role: "button", "aria-label": `${monthLabel(r.month)}: ${(0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(r.value)}, ${delta === null ? 'sem variação comparável' : (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.decimal)(delta) + ' p.p.'}`, cx: x(i), cy: y(r.value), r: "5", fill: "#687B58", stroke: "white", strokeWidth: "2", onMouseEnter: () => setTip(details), onMouseLeave: () => setTip(null), onFocus: () => setTip(details), onBlur: () => setTip(null), children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("title", { children: [monthLabel(r.month), " \u00B7 ", (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(r.value), " \u00B7 ", delta === null ? 'Variação indisponível' : (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.decimal)(delta) + ' p.p.'] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: x(i), y: "253", textAnchor: "middle", children: monthLabel(r.month) })] }, r.month); })] }), tip && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-tooltip", role: "status", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: monthLabel(tip.month) }), " \u00B7 ", (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(tip.value), " \u00B7 ", tip.delta === null ? 'Sem comparação' : (tip.delta > 0 ? '+' : '') + (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.decimal)(tip.delta) + ' p.p.', (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: metric.kind === 'index' ? 'Índice experimental · observação local' : metric.badge })] })] }); }
-function RiskPanel({ bundle, inspections, occurrences, filters, config, onRecords, onDetails, updatedAt, compact = false }) {
-    var _a, _b, _c, _d, _e;
-    const [settings, setSettings] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(_predict__WEBPACK_IMPORTED_MODULE_1__.getPredictSession);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => (0,_predict__WEBPACK_IMPORTED_MODULE_1__.subscribePredict)(() => setSettings(Object.assign({}, (0,_predict__WEBPACK_IMPORTED_MODULE_1__.getPredictSession)()))), []);
-    const runtimeConfig = Object.assign(Object.assign({}, config), { prediction: Object.assign(Object.assign({}, config.prediction), { mode: settings.mode, simulationDays: settings.days }) });
-    const live = (0,_use_predict_data__WEBPACK_IMPORTED_MODULE_4__.usePredictData)(bundle, inspections, occurrences, updatedAt, config), m = (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.displayMetric)(live.ins, live.occ, Date.now(), runtimeConfig), p = m.prediction, d = p.diagnostic;
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { ref: live.node, className: 'fo-panel fo-predict fp-card ' + (compact ? 'fp-compact' : 'fp-detail'), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h2", { children: _predict_metric__WEBPACK_IMPORTED_MODULE_3__.PREDICT_TITLE }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-body", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-controls", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Modo ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: settings.mode, onChange: e => (0,_predict__WEBPACK_IMPORTED_MODULE_1__.setPredictSession)(Object.assign(Object.assign({}, settings), { mode: e.target.value })), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "operational", children: "Operacional" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "simulation", children: "Simula\u00E7\u00E3o" })] })] }), settings.mode === 'simulation' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Exposi\u00E7\u00E3o simulada (dias) ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0.01", step: "1", value: Number.isFinite(settings.days) ? settings.days : '', onChange: e => (0,_predict__WEBPACK_IMPORTED_MODULE_1__.setPredictSession)(Object.assign(Object.assign({}, settings), { days: e.target.value === '' ? NaN : Number(e.target.value) })) })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-compact-main", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fp-label", children: "Probabilidade de acidente nos pr\u00F3ximos 30 dias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { className: "fp-value", children: m.value !== null && m.value > 99.9 && m.value < 100 ? '>99,9%' : (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fp-horizon", children: p.percentage === null ? p.reason : 'Modelo Probabilístico Bird–Falcão · ' + p.model }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [settings.mode === 'simulation' ? 'Cenário hipotético · ' : '', m.delta === null ? 'Sem mês anterior comparável' : (m.delta > 0 ? '+' : '') + (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.decimal)(m.delta) + ' p.p.'] })] }), m.value !== null && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", { viewBox: "0 0 200 120", width: "180", role: "img", "aria-label": 'Probabilidade ' + (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("path", { d: "M20 100 A80 80 0 0 1 180 100", fill: "none", stroke: "#e8ece8", strokeWidth: "16", pathLength: "100" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("path", { d: "M20 100 A80 80 0 0 1 180 100", fill: "none", stroke: "#687B58", strokeWidth: "16", pathLength: "100", strokeDasharray: m.value + ' 100' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: "100", y: "100", textAnchor: "middle", children: m.value > 99.9 && m.value < 100 ? '>99,9%' : (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.value) })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-caption", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { className: "fp-badge", children: [p.status, live.stale ? ' · atualização indisponível' : ''] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["Atualizado: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.dateBR)(live.at)] }), compact && onDetails && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: onDetails, children: "Ver em Indicadores SST \u2192" })] }), !compact && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { className: "fp-method", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("summary", { children: "Ver detalhes da estimativa" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fp-comparison", children: ["Atual: ", (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.value), " \u00B7 Anterior: ", (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.previous), " \u00B7 Varia\u00E7\u00E3o: ", m.delta === null ? 'indisponível' : (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.decimal)(m.delta) + ' p.p.'] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: m.chartTitle }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(ProbabilityHistory, { data: m.history, metric: m }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-kpis fp-data-kpis", children: [['Inspeções únicas', d.inspections], ['Sem ocorrências confirmadas', d.withoutOccurrences], ['Sem classificação', d.unknownCategories], ['Desvios', d.deviations], ['Incidentes', d.incidents], ['Acidentes', d.accidents], ['Fatalidades', d.fatalities], ['Recorrências', d.recurrences], ['Pendentes', d.pending], ['Vencidas', d.overdue], ['Concluídas', d.concluded]].map(([label, value]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-kpi", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: label }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: value })] }, label)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Indicador complementar de pend\u00EAncias: ", (0,_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel)(m.index.percentage), ". N\u00E3o \u00E9 probabilidade de acidente."] })] }), !compact && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { className: "fp-method", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("summary", { children: "Metodologia Bird\u2013Falc\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Simula\u00E7\u00E3o: \u03BB = (acidentes + fatalidades \u00FAnicos) / dias informados \u00D7 30; P = [1 \u2212 exp(\u2212\u03BB)] \u00D7 100. A exposi\u00E7\u00E3o \u00E9 hipot\u00E9tica e n\u00E3o \u00E9 inferida pelas datas dos registros. Operacional: contagem de eventos com Poisson ou binomial negativa, exposi\u00E7\u00E3o verificada e coeficientes aprovados com valida\u00E7\u00E3o temporal. P(X \u2265 1) = 1 \u2212 exp(\u2212\u03BB); \u03BB = exposi\u00E7\u00E3o prevista \u00D7 taxa estimada. Inspe\u00E7\u00F5es n\u00E3o substituem horas-homem." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Bird orienta a sele\u00E7\u00E3o de precursores; a propor\u00E7\u00E3o hist\u00F3rica 1:10:30:600 n\u00E3o corresponde diretamente \u00E0s categorias do Falc\u00E3o e n\u00E3o \u00E9 usada como probabilidade nem como peso." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Janelas descritivas de 30, 60, 90 e 180 dias: ", d.windows.map((w) => `${w.days}d: ${w.inspections} inspeções, ${w.accidents} acidentes, ${w.deviations} desvios`).join(' · '), ". O hist\u00F3rico n\u00E3o \u00E9 apagado pela conclus\u00E3o de uma tratativa."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Inspe\u00E7\u00F5es sem ocorr\u00EAncias precisam de declara\u00E7\u00E3o expl\u00EDcita e v\u00EDnculo consistente; duplicadas s\u00E3o contadas uma vez. N\u00E3o h\u00E1 desconto autom\u00E1tico de risco por inspe\u00E7\u00F5es ou conclus\u00F5es administrativas. Recorr\u00EAncias, reaberturas, gravidade, paralisa\u00E7\u00F5es, cobertura e efetividade s\u00F3 influenciam a previs\u00E3o com coeficientes estimados e validados." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [p.reason, " \u03BB = ", p.lambda === null ? 'indisponível' : p.lambda.toLocaleString('pt-BR', { maximumFractionDigits: 6 }), ". ", (() => { var _a; const c = p.cohort; return c ? `Consultados: ${c.consultedIns} inspeções e ${c.consultedOcc} ocorrências. Simulados: ${c.simulatedIns} inspeções e ${c.simulatedOcc} ocorrências. Reais: ${c.realIns} inspeções e ${c.realOcc} ocorrências. Incluídos: ${c.includedIns} inspeções e ${c.includedOcc} ocorrências; excluídos: ${c.excluded}. Exposição simulada: ${(_a = c.days) !== null && _a !== void 0 ? _a : 'não se aplica'} dias.` : ''; })(), ". Registros marcados como simulados: ", d.simulatedRows, ". Na Simula\u00E7\u00E3o entram no cen\u00E1rio hipot\u00E9tico; no Operacional s\u00E3o exclu\u00EDdos. Evolu\u00E7\u00E3o simulada: contagem acumulada dispon\u00EDvel em cada m\u00EAs com a mesma exposi\u00E7\u00E3o hipot\u00E9tica, sem reconstruir calibra\u00E7\u00E3o operacional. Exposi\u00E7\u00E3o: ", ((_c = (((_a = config.prediction) === null || _a === void 0 ? void 0 : _a.observation) || ((_b = config.prediction) === null || _b === void 0 ? void 0 : _b.exposure))) === null || _c === void 0 ? void 0 : _c.verified) ? 'informada; sujeita à compatibilidade do artefato' : 'não verificada', ". Intervalo: ", p.interval ? p.interval.map(_predict_metric__WEBPACK_IMPORTED_MODULE_3__.percentLabel).join(' a ') : 'não disponível', "."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Modelo: ", p.model, ". Vers\u00E3o: ", p.version, ". Coeficientes: ", ((_e = (_d = config.prediction) === null || _d === void 0 ? void 0 : _d.artifact) === null || _e === void 0 ? void 0 : _e.coefficients) ? JSON.stringify(config.prediction.artifact.coefficients) : 'a estimar com histórico real', ". Refer\u00EAncia: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_5__.dateBR)(live.at), ". Atualiza\u00E7\u00E3o a cada 60 segundos quando vis\u00EDvel, usando a mesma fonte autenticada do contrato."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "A evolu\u00E7\u00E3o mensal distingue previs\u00F5es validadas emitidas e estimativas preliminares com exposi\u00E7\u00E3o e dados comprovadamente dispon\u00EDveis na refer\u00EAncia. Meses ausentes n\u00E3o recebem zero; n\u00E3o h\u00E1 preenchimento retroativo com dados futuros." })] })] })] });
+function RiskPanel({ bundle, inspections, occurrences, onDetails, updatedAt, compact = false }) {
+    const at = updatedAt || bundle.loadedAt;
+    const m = jimu_core__WEBPACK_IMPORTED_MODULE_1__.React.useMemo(() => (0,_iro__WEBPACK_IMPORTED_MODULE_2__.iro)(inspections, occurrences, at), [inspections, occurrences, at]);
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { className: "fo-panel fo-predict fp-card", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h2", { children: "FALC\u00C3O PREDICT" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-body", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fp-label", children: "\u00CDndice de Risco Operacional \u00B7 PC 406" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { className: "fp-value", children: m.score === null ? 'Indisponível' : (0,_iro__WEBPACK_IMPORTED_MODULE_2__.fmt)(m.score) + ' / 100' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: m.weight ? 'Parcial · ' + m.weight + ' de 100 pontos de peso disponíveis' : 'Sem base para cálculo' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Quanto maior o \u00EDndice, maior a aten\u00E7\u00E3o preventiva. N\u00E3o expressa probabilidade de acidente." }), bundle.predictStale && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "alert", children: "Falha na atualiza\u00E7\u00E3o. Exibindo a \u00FAltima consulta v\u00E1lida." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["\u00DAltima consulta \u00B7 ", new Date(at).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }), " \u00B7 30 dias e pend\u00EAncias anteriores"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { className: "fp-method", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("summary", { children: "Mem\u00F3ria de c\u00E1lculo do IRO" }), m.details.map((s, i) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: s }, i))] }), compact && onDetails && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: onDetails, children: "Ver em Indicadores SST \u2192" })] })] });
 }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx"
-/*!***************************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx ***!
-  \***************************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5610,9 +5649,9 @@ function scoreMemoryReport(months) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/assessment-access.ts"
-/*!**************************************************************************************************!*\
+/*!***********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/assessment-access.ts ***!
-  \**************************************************************************************************/
+  \***********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5637,9 +5676,9 @@ function assessmentAccess(owner, groups, configured, layers) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/compact-report.ts"
-/*!***********************************************************************************************!*\
+/*!********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/compact-report.ts ***!
-  \***********************************************************************************************/
+  \********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5705,9 +5744,9 @@ function inspectionDocument(row, children, filters, labels, context = {}, images
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts"
-/*!************************************************************************************************!*\
+/*!*********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts ***!
-  \************************************************************************************************/
+  \*********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5771,9 +5810,9 @@ function awardSection(s, bundle) { const award = s.recognition; return [{ text: 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-summary.ts"
-/*!*************************************************************************************************!*\
+/*!**********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-summary.ts ***!
-  \*************************************************************************************************/
+  \**********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5816,9 +5855,9 @@ function grouped(records, label) { const map = new Map(); for (const r of (0,_do
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/data.ts"
-/*!*************************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/data.ts ***!
-  \*************************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6007,9 +6046,9 @@ function saveAssessment(bundle, row, value) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts"
-/*!***************************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts ***!
-  \***************************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6139,9 +6178,9 @@ const deadlineText = (r) => { const t = due(r), days = number(val(r, 'sst_prazo_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts"
-/*!**************************************************************************************************!*\
+/*!***********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts ***!
-  \**************************************************************************************************/
+  \***********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6156,9 +6195,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts"
-/*!***************************************************************************************************!*\
+/*!************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts ***!
-  \***************************************************************************************************/
+  \************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6223,9 +6262,9 @@ function managementDeadline(children, complete, asOf) { const a = attendance(chi
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management-report.ts"
-/*!**************************************************************************************************!*\
+/*!***********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/management-report.ts ***!
-  \**************************************************************************************************/
+  \***********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6274,9 +6313,9 @@ function managementDocument(bundle, f, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts"
-/*!*******************************************************************************************!*\
+/*!****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts ***!
-  \*******************************************************************************************/
+  \****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6361,9 +6400,9 @@ function componentGaps(score) { return [['Conformidade legal', 'legal', 1000], [
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-awards.ts"
-/*!**********************************************************************************************!*\
+/*!*******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-awards.ts ***!
-  \**********************************************************************************************/
+  \*******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6394,9 +6433,9 @@ function reportAwards(bundle, filters, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts"
-/*!*********************************************************************************************!*\
+/*!******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts ***!
-  \*********************************************************************************************/
+  \******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6413,9 +6452,9 @@ const falcaoLogo = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABOYAAATmCAYAAA
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-model.ts"
-/*!*********************************************************************************************!*\
+/*!******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-model.ts ***!
-  \*********************************************************************************************/
+  \******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6473,9 +6512,9 @@ function executiveDocument(contracts, inspections, occurrences, documents, event
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-source.ts"
-/*!**********************************************************************************************!*\
+/*!*******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-source.ts ***!
-  \**********************************************************************************************/
+  \*******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6598,9 +6637,9 @@ function freshInspectionData(bundle, row) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts"
-/*!****************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts ***!
-  \****************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6724,9 +6763,9 @@ function exportExecutivePdf(bundle, filters, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts"
-/*!****************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts ***!
-  \****************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6898,9 +6937,9 @@ function scoreTraffic(value, _config = {}) { return value === null ? 'Não avali
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts"
-/*!***********************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts ***!
-  \***********************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6920,9 +6959,9 @@ function simulate(stage) { const ins = []; const occ = []; if (stage === 'normal
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts"
-/*!***********************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts ***!
-  \***********************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7190,55 +7229,6 @@ function commit(bundle, row, input, key) {
 
 /***/ },
 
-/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/use-predict-data.ts"
-/*!******************************************************************************************!*\
-  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/use-predict-data.ts ***!
-  \******************************************************************************************/
-(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-/* harmony export */ __webpack_require__.d(__webpack_exports__, {
-/* harmony export */   PREDICT_REFRESH_MS: () => (/* binding */ PREDICT_REFRESH_MS),
-/* harmony export */   usePredictData: () => (/* binding */ usePredictData)
-/* harmony export */ });
-/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! jimu-core */ "jimu-core");
-/* harmony import */ var _monitor_data__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./monitor-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts");
-var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
-    function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
-    return new (P || (P = Promise))(function (resolve, reject) {
-        function fulfilled(value) { try { step(generator.next(value)); } catch (e) { reject(e); } }
-        function rejected(value) { try { step(generator["throw"](value)); } catch (e) { reject(e); } }
-        function step(result) { result.done ? resolve(result.value) : adopt(result.value).then(fulfilled, rejected); }
-        step((generator = generator.apply(thisArg, _arguments || [])).next());
-    });
-};
-
-
-const PREDICT_REFRESH_MS = 60000;
-function usePredictData(bundle, initialIns, initialOcc, updatedAt, config) { var _a; const node = jimu_core__WEBPACK_IMPORTED_MODULE_0__.React.useRef(null), [data, setData] = jimu_core__WEBPACK_IMPORTED_MODULE_0__.React.useState({ ins: initialIns, occ: initialOcc, at: updatedAt || Date.now() }), [stale, setStale] = jimu_core__WEBPACK_IMPORTED_MODULE_0__.React.useState(false); jimu_core__WEBPACK_IMPORTED_MODULE_0__.React.useEffect(() => { setData({ ins: initialIns, occ: initialOcc, at: updatedAt || Date.now() }); setStale(false); }, [bundle, updatedAt]); jimu_core__WEBPACK_IMPORTED_MODULE_0__.React.useEffect(() => { var _a; if (!bundle || ((_a = bundle.config) === null || _a === void 0 ? void 0 : _a.centralRefresh))
-    return; let disposed = false, visible = false, busy = false, timer; const source = new _monitor_data__WEBPACK_IMPORTED_MODULE_1__.MonitorData(); source.bundle = bundle; source.lastFull = bundle.loadedAt || Date.now(); source.watermark = source.lastFull; const update = () => __awaiter(this, void 0, void 0, function* () { if (disposed || busy || !visible || document.visibilityState === 'hidden')
-    return; busy = true; try {
-    const b = yield source.poll(config);
-    if (!disposed) {
-        setData({ ins: b.layers.filter(l => l.kind === 'inspections').flatMap(l => l.rows), occ: b.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows), at: b.loadedAt || Date.now() });
-        setStale(false);
-    }
-}
-catch (_a) {
-    if (!disposed)
-        setStale(true);
-}
-finally {
-    busy = false;
-} }); const visibility = () => { if (document.visibilityState === 'visible')
-    update(); }; const observer = new IntersectionObserver(entries => { visible = entries.some(e => e.isIntersecting); if (visible && Date.now() - source.watermark > PREDICT_REFRESH_MS)
-    update(); }); if (node.current)
-    observer.observe(node.current); timer = setInterval(update, PREDICT_REFRESH_MS); window.addEventListener('focus', visibility); document.addEventListener('visibilitychange', visibility); return () => { disposed = true; clearInterval(timer); observer.disconnect(); window.removeEventListener('focus', visibility); document.removeEventListener('visibilitychange', visibility); }; }, [bundle, (_a = config.contract) === null || _a === void 0 ? void 0 : _a.pc]); return Object.assign(Object.assign({}, data), { stale, node }); }
-
-
-/***/ },
-
 /***/ "jimu-arcgis"
 /*!******************************!*\
   !*** external "jimu-arcgis" ***!
@@ -7385,9 +7375,9 @@ __webpack_require__.p = window.jimuConfig.baseUrl;
 // This entry needs to be wrapped in an IIFE because it needs to be in strict mode.
 (() => {
 "use strict";
-/*!*********************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/widget.tsx ***!
-  \*********************************************************************************/
+  \******************************************************************************/
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ Widget)
@@ -7540,8 +7530,10 @@ function Widget(props) {
         }
     }
     catch (e) {
-        if (seq === session.current)
+        if (seq === session.current) {
+            setBundle(old => old ? Object.assign(Object.assign({}, old), { predictStale: true }) : old);
             setError(e.message);
+        }
     }
     finally {
         if (seq === session.current)
@@ -7562,11 +7554,14 @@ function Widget(props) {
         return; try {
         const b = yield poller.current.poll(cfg);
         if (active) {
+            setError(old => old.startsWith('Atualização automática indisponível') ? '' : old);
             setBundle(b);
             setSelected(old => old ? b.layers.flatMap(l => l.rows).find(r => r.key === old.key) : undefined);
         }
     }
     catch (e) {
+        if (active)
+            setBundle(old => old ? Object.assign(Object.assign({}, old), { predictStale: true }) : old);
         if (active)
             setError('Atualização automática indisponível: ' + e.message);
     } }), 60000); return () => { active = false; clearInterval(timer); }; }, [cfg.contract.pc, loading]);
