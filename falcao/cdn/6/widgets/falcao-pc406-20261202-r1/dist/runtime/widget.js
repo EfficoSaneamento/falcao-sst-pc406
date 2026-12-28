@@ -31,10 +31,187 @@ System.register(["jimu-core/emotion","jimu-core","jimu-arcgis"], function(__WEBP
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
+/***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/detail.css"
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/detail.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/runtime/sourceMaps.js */ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/runtime/sourceMaps.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/runtime/api.js */ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/runtime/api.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1__);
+// Imports
+
+
+var ___CSS_LOADER_EXPORT___ = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_api_js__WEBPACK_IMPORTED_MODULE_1___default()((_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_runtime_sourceMaps_js__WEBPACK_IMPORTED_MODULE_0___default()));
+// Module
+___CSS_LOADER_EXPORT___.push([module.id, `.fo-app .fo-summary {
+  background: #f2f6f3;
+  border: 1px solid #d8e4dc;
+  border-radius: 10px;
+  padding: 12px;
+  margin: 12px 0;
+  color: #173648;
+}
+
+.fo-app .fo-summary dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+  gap: 10px 14px;
+  margin: 0;
+}
+
+.fo-app .fo-summary dt {
+  font-size: 12px;
+  color: #466259;
+  line-height: 1.4;
+}
+
+.fo-app .fo-summary dd {
+  margin: 2px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.fo-app .fo-summary button {
+  margin-top: 12px;
+}
+
+.fo-app .fo-map-popup {
+  width: min(318px, 100% - 24px);
+  max-width: calc(100% - 24px);
+  max-height: calc(100% - 32px);
+  top: 16px;
+  overflow: auto;
+  box-sizing: border-box;
+}
+
+.fo-app .fo-map-popup .fo-compact {
+  padding: 9px;
+  margin: 8px 0;
+}
+
+.fo-app .fo-compact dl {
+  gap: 6px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.fo-app .fo-compact dd {
+  font-size: 12px;
+}
+
+.fo-app .fo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(208px, 100%), 1fr));
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.fo-app .fo-gallery h4 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #274457;
+}
+
+.fo-app .fo-gallery .fo-preview, .fo-app .fo-gallery a {
+  display: grid;
+  gap: 5px;
+  padding: 9px;
+  border: 1px solid #d5e2dd;
+  border-radius: 10px;
+  background: #fff;
+  color: #174b45;
+  margin-bottom: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.fo-app .fo-gallery a:hover, .fo-app .fo-gallery a:focus-visible {
+  outline: 2px solid #487563;
+}
+
+.fo-app .fo-gallery small {
+  text-decoration: underline;
+  color: #2f5748;
+}
+
+.fo-app .fo-gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #eff3f4;
+  border-radius: 6px;
+}
+
+.fo-app .fo-fields dd {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.fo-app .fo-kpi strong {
+  overflow-wrap: anywhere;
+}
+
+.fo-app .fo-gallery .fo-preview {
+  width: 100%;
+  text-align: left;
+  cursor: zoom-in;
+  white-space: normal;
+}
+
+.fo-app .fo-gallery .fo-preview:hover {
+  background: #f2f6f3;
+  color: #174b45;
+}
+
+.fo-app .fo-photo-view {
+  width: min(95vw, 1120px);
+  max-height: 94vh;
+  padding: 16px;
+  border: 0;
+  border-radius: 12px;
+  background: white;
+  color: #173648;
+  box-sizing: border-box;
+}
+
+.fo-app .fo-photo-view::backdrop {
+  background: rgba(12, 27, 40, 0.8117647059);
+}
+
+.fo-app .fo-photo-view header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+}
+
+.fo-app .fo-gallery .fo-photo-view img {
+  height: calc(90vh - 110px);
+  width: 100%;
+  object-fit: contain;
+}`, "",{"version":3,"sources":["webpack://././your-extensions/widgets/falcao-pc406/src/runtime/detail.css","webpack://././your-extensions/widgets/falcao-pc406/src/runtime/detail.css"],"names":[],"mappings":"AAAA;EAAoB,mBAAA;EAAmB,yBAAA;EAAyB,mBAAA;EAAmB,aAAA;EAAa,cAAA;EAAc,cAAA;ACO9G;;ADNA;EAAuB,aAAA;EAAa,sEAAA;EAAmE,cAAA;EAAc,SAAA;ACarH;;ADZA;EAAuB,eAAA;EAAe,cAAA;EAAc,gBAAA;ACkBpD;;ADjBA;EAAuB,eAAA;EAAe,eAAA;EAAe,gBAAA;EAAgB,gBAAA;EAAgB,uBAAA;ACyBrF;;ADxBA;EAA2B,gBAAA;AC4B3B;;AD3BA;EAAsB,8BAAA;EAAmC,4BAAA;EAA4B,6BAAA;EAA6B,SAAA;EAAS,cAAA;EAAc,sBAAA;ACoCzI;;ADnCA;EAAkC,YAAA;EAAY,aAAA;ACwC9C;;ADvCA;EAAuB,QAAA;EAAQ,8BAAA;AC4C/B;;AD3CA;EAAuB,eAAA;AC+CvB;;AD9CA;EAAoB,aAAA;EAAa,sEAAA;EAAmE,SAAA;EAAS,cAAA;ACqD7G;;ADpDA;EAAuB,eAAA;EAAe,eAAA;EAAe,cAAA;AC0DrD;;ADzDA;EAAsD,aAAA;EAAa,QAAA;EAAQ,YAAA;EAAY,yBAAA;EAAyB,mBAAA;EAAmB,gBAAA;EAAgB,cAAA;EAAc,kBAAA;EAAkB,qBAAA;EAAqB,eAAA;EAAe,uBAAA;ACuEvN;;ADtEA;EAAgE,0BAAA;AC0EhE;;ADzEA;EAA0B,0BAAA;EAA0B,cAAA;AC8EpD;;AD7EA;EAAwB,WAAA;EAAW,aAAA;EAAa,mBAAA;EAAmB,mBAAA;EAAmB,kBAAA;ACqFtF;;ADpFA;EAAsB,qBAAA;EAAqB,uBAAA;ACyF3C;;ADxFA;EAAuB,uBAAA;AC4FvB;;AD1FA;EAAgC,WAAA;EAAW,gBAAA;EAAgB,eAAA;EAAe,mBAAA;ACiG1E;;ADhGA;EAAsC,mBAAA;EAAmB,cAAA;ACqGzD;;ADpGA;EAAuB,wBAAA;EAAuB,gBAAA;EAAgB,aAAA;EAAa,SAAA;EAAS,mBAAA;EAAmB,iBAAA;EAAiB,cAAA;EAAc,sBAAA;AC+GtI;;AD9GA;EAAiC,0CAAA;ACkHjC;;ADjHA;EAA8B,aAAA;EAAa,mBAAA;EAAmB,eAAA;EAAe,8BAAA;EAA8B,QAAA;EAAQ,oBAAA;AC0HnH;;ADzHA;EAAuC,0BAAA;EAA0B,WAAA;EAAW,mBAAA;AC+H5E","sourcesContent":[".fo-app .fo-summary{background:#f2f6f3;border:1px solid #d8e4dc;border-radius:10px;padding:12px;margin:12px 0;color:#173648}\n.fo-app .fo-summary dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr));gap:10px 14px;margin:0}\n.fo-app .fo-summary dt{font-size:12px;color:#466259;line-height:1.4}\n.fo-app .fo-summary dd{margin:2px 0 0;font-size:14px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}\n.fo-app .fo-summary button{margin-top:12px}\n.fo-app .fo-map-popup{width:min(318px,calc(100% - 24px));max-width:calc(100% - 24px);max-height:calc(100% - 32px);top:16px;overflow:auto;box-sizing:border-box}\n.fo-app .fo-map-popup .fo-compact{padding:9px;margin:8px 0}\n.fo-app .fo-compact dl{gap:6px;grid-template-columns:1fr 1fr}\n.fo-app .fo-compact dd{font-size:12px}\n.fo-app .fo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(208px,100%),1fr));gap:12px;margin:10px 0}\n.fo-app .fo-gallery h4{margin:0 0 8px;font-size:14px;color:#274457}\n.fo-app .fo-gallery .fo-preview,.fo-app .fo-gallery a{display:grid;gap:5px;padding:9px;border:1px solid #d5e2dd;border-radius:10px;background:#fff;color:#174b45;margin-bottom:8px;text-decoration:none;font-size:13px;overflow-wrap:anywhere}\n.fo-app .fo-gallery a:hover,.fo-app .fo-gallery a:focus-visible{outline:2px solid #487563}\n.fo-app .fo-gallery small{text-decoration:underline;color:#2f5748}\n.fo-app .fo-gallery img{width:100%;height:190px;object-fit:contain;background:#eff3f4;border-radius:6px}\n.fo-app .fo-fields dd{white-space:pre-line;overflow-wrap:anywhere}\n.fo-app .fo-kpi strong{overflow-wrap:anywhere}\r\n\n.fo-app .fo-gallery .fo-preview{width:100%;text-align:left;cursor:zoom-in;white-space:normal}\n.fo-app .fo-gallery .fo-preview:hover{background:#f2f6f3;color:#174b45}\n.fo-app .fo-photo-view{width:min(95vw,1120px);max-height:94vh;padding:16px;border:0;border-radius:12px;background:white;color:#173648;box-sizing:border-box}\n.fo-app .fo-photo-view::backdrop{background:#0c1b28cf}\n.fo-app .fo-photo-view header{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-bottom:10px}\n.fo-app .fo-gallery .fo-photo-view img{height:calc(90vh - 110px);width:100%;object-fit:contain}\n",".fo-app .fo-summary {\n  background: #f2f6f3;\n  border: 1px solid #d8e4dc;\n  border-radius: 10px;\n  padding: 12px;\n  margin: 12px 0;\n  color: #173648;\n}\n\n.fo-app .fo-summary dl {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));\n  gap: 10px 14px;\n  margin: 0;\n}\n\n.fo-app .fo-summary dt {\n  font-size: 12px;\n  color: #466259;\n  line-height: 1.4;\n}\n\n.fo-app .fo-summary dd {\n  margin: 2px 0 0;\n  font-size: 14px;\n  font-weight: 600;\n  line-height: 1.4;\n  overflow-wrap: anywhere;\n}\n\n.fo-app .fo-summary button {\n  margin-top: 12px;\n}\n\n.fo-app .fo-map-popup {\n  width: min(318px, 100% - 24px);\n  max-width: calc(100% - 24px);\n  max-height: calc(100% - 32px);\n  top: 16px;\n  overflow: auto;\n  box-sizing: border-box;\n}\n\n.fo-app .fo-map-popup .fo-compact {\n  padding: 9px;\n  margin: 8px 0;\n}\n\n.fo-app .fo-compact dl {\n  gap: 6px;\n  grid-template-columns: 1fr 1fr;\n}\n\n.fo-app .fo-compact dd {\n  font-size: 12px;\n}\n\n.fo-app .fo-gallery {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(min(208px, 100%), 1fr));\n  gap: 12px;\n  margin: 10px 0;\n}\n\n.fo-app .fo-gallery h4 {\n  margin: 0 0 8px;\n  font-size: 14px;\n  color: #274457;\n}\n\n.fo-app .fo-gallery .fo-preview, .fo-app .fo-gallery a {\n  display: grid;\n  gap: 5px;\n  padding: 9px;\n  border: 1px solid #d5e2dd;\n  border-radius: 10px;\n  background: #fff;\n  color: #174b45;\n  margin-bottom: 8px;\n  text-decoration: none;\n  font-size: 13px;\n  overflow-wrap: anywhere;\n}\n\n.fo-app .fo-gallery a:hover, .fo-app .fo-gallery a:focus-visible {\n  outline: 2px solid #487563;\n}\n\n.fo-app .fo-gallery small {\n  text-decoration: underline;\n  color: #2f5748;\n}\n\n.fo-app .fo-gallery img {\n  width: 100%;\n  height: 190px;\n  object-fit: contain;\n  background: #eff3f4;\n  border-radius: 6px;\n}\n\n.fo-app .fo-fields dd {\n  white-space: pre-line;\n  overflow-wrap: anywhere;\n}\n\n.fo-app .fo-kpi strong {\n  overflow-wrap: anywhere;\n}\n\n.fo-app .fo-gallery .fo-preview {\n  width: 100%;\n  text-align: left;\n  cursor: zoom-in;\n  white-space: normal;\n}\n\n.fo-app .fo-gallery .fo-preview:hover {\n  background: #f2f6f3;\n  color: #174b45;\n}\n\n.fo-app .fo-photo-view {\n  width: min(95vw, 1120px);\n  max-height: 94vh;\n  padding: 16px;\n  border: 0;\n  border-radius: 12px;\n  background: white;\n  color: #173648;\n  box-sizing: border-box;\n}\n\n.fo-app .fo-photo-view::backdrop {\n  background: rgba(12, 27, 40, 0.8117647059);\n}\n\n.fo-app .fo-photo-view header {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n  justify-content: space-between;\n  gap: 8px;\n  padding-bottom: 10px;\n}\n\n.fo-app .fo-gallery .fo-photo-view img {\n  height: calc(90vh - 110px);\n  width: 100%;\n  object-fit: contain;\n}"],"sourceRoot":""}]);
+// Exports
+/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (___CSS_LOADER_EXPORT___);
+
+
+/***/ },
+
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css"
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -155,9 +332,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-diagnostic-context {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css"
-/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css ***!
-  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \******************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -643,9 +820,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-header-score {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css"
-/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css ***!
-  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \***********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -899,9 +1076,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-monitor > header.fo-tv-header {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css"
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1150,9 +1327,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `@charset "UTF-8";
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/predict.css"
-/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/predict.css ***!
-  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1448,9 +1625,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-predict.fp-card {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/revision.css"
-/*!****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/revision.css ***!
-  \****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -1985,9 +2162,9 @@ ___CSS_LOADER_EXPORT___.push([module.id, `.fo-header {
 /***/ },
 
 /***/ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/style.css"
-/*!*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+/*!**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** ./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/style.css ***!
-  \*************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+  \**************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
 (module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2873,10 +3050,63 @@ var vfs = {
 
 /***/ },
 
+/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/detail.css"
+/*!********************************************************************************!*\
+  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/detail.css ***!
+  \********************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "default": () => (__WEBPACK_DEFAULT_EXPORT__)
+/* harmony export */ });
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/injectStylesIntoStyleTag.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/styleDomAPI.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/styleDomAPI.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/insertBySelector.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/insertBySelector.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/setAttributesWithoutAttributes.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/insertStyleElement.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/insertStyleElement.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! !../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/styleTagTransform.js */ "./node_modules/.pnpm/style-loader@4.0.0_webpack@5.107.2/node_modules/style-loader/dist/runtime/styleTagTransform.js");
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5__);
+/* harmony import */ var _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_3_use_1_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_resolve_url_loader_5_0_0_node_modules_resolve_url_loader_index_js_ruleSet_1_rules_3_use_2_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_sass_loader_16_0_8_sass_1_101_0_webpack_5_107_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_3_use_3_detail_css__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! !!../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!../../../../../AppData/Local/Effico/ExB-1.21/preparacao/client/node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./detail.css */ "./node_modules/.pnpm/css-loader@7.1.4_webpack@5.107.2/node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[3].use[1]!./node_modules/.pnpm/resolve-url-loader@5.0.0/node_modules/resolve-url-loader/index.js??ruleSet[1].rules[3].use[2]!./node_modules/.pnpm/sass-loader@16.0.8_sass@1.101.0_webpack@5.107.2/node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[3].use[3]!./your-extensions/widgets/falcao-pc406/src/runtime/detail.css");
+
+      
+      
+      
+      
+      
+      
+      
+      
+      
+
+var options = {};
+
+options.styleTagTransform = (_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleTagTransform_js__WEBPACK_IMPORTED_MODULE_5___default());
+options.setAttributes = (_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_setAttributesWithoutAttributes_js__WEBPACK_IMPORTED_MODULE_3___default());
+options.insert = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertBySelector_js__WEBPACK_IMPORTED_MODULE_2___default().bind(null, "head");
+options.domAPI = (_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_styleDomAPI_js__WEBPACK_IMPORTED_MODULE_1___default());
+options.insertStyleElement = (_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_insertStyleElement_js__WEBPACK_IMPORTED_MODULE_4___default());
+
+var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_style_loader_4_0_0_webpack_5_107_2_node_modules_style_loader_dist_runtime_injectStylesIntoStyleTag_js__WEBPACK_IMPORTED_MODULE_0___default()(_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_3_use_1_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_resolve_url_loader_5_0_0_node_modules_resolve_url_loader_index_js_ruleSet_1_rules_3_use_2_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_sass_loader_16_0_8_sass_1_101_0_webpack_5_107_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_3_use_3_detail_css__WEBPACK_IMPORTED_MODULE_6__["default"], options);
+
+
+
+
+       /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = (_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_3_use_1_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_resolve_url_loader_5_0_0_node_modules_resolve_url_loader_index_js_ruleSet_1_rules_3_use_2_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_sass_loader_16_0_8_sass_1_101_0_webpack_5_107_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_3_use_3_detail_css__WEBPACK_IMPORTED_MODULE_6__["default"] && _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_3_use_1_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_resolve_url_loader_5_0_0_node_modules_resolve_url_loader_index_js_ruleSet_1_rules_3_use_2_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_sass_loader_16_0_8_sass_1_101_0_webpack_5_107_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_3_use_3_detail_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals ? _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_css_loader_7_1_4_webpack_5_107_2_node_modules_css_loader_dist_cjs_js_ruleSet_1_rules_3_use_1_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_resolve_url_loader_5_0_0_node_modules_resolve_url_loader_index_js_ruleSet_1_rules_3_use_2_AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_sass_loader_16_0_8_sass_1_101_0_webpack_5_107_2_node_modules_sass_loader_dist_cjs_js_ruleSet_1_rules_3_use_3_detail_css__WEBPACK_IMPORTED_MODULE_6__["default"].locals : undefined);
+
+
+/***/ },
+
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css"
-/*!******************************************************************************************!*\
+/*!*******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/diagnostic-layout.css ***!
-  \******************************************************************************************/
+  \*******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2927,9 +3157,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css"
-/*!**********************************************************************************!*\
+/*!***********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css ***!
-  \**********************************************************************************/
+  \***********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -2980,9 +3210,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css"
-/*!***************************************************************************************!*\
+/*!****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-layout.css ***!
-  \***************************************************************************************/
+  \****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3033,9 +3263,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css"
-/*!******************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css ***!
-  \******************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3086,9 +3316,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.css"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict.css ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3139,9 +3369,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/revision.css"
-/*!*********************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/revision.css ***!
-  \*********************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3192,9 +3422,9 @@ var update = _AppData_Local_Effico_ExB_1_21_preparacao_client_node_modules_pnpm_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/style.css"
-/*!******************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/style.css ***!
-  \******************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3518,9 +3748,9 @@ module.exports = styleTagTransform;
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts"
-/*!******************************************************************************!*\
+/*!*******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/access.ts ***!
-  \******************************************************************************/
+  \*******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3672,9 +3902,9 @@ function loadOperational(config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx"
-/*!************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx ***!
-  \************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3741,9 +3971,9 @@ function irregularTypes(rows) { const map = new Map(); for (const r of rows)
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts"
-/*!*********************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts ***!
-  \*********************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3760,26 +3990,28 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   splitCodes: () => (/* binding */ splitCodes),
 /* harmony export */   sumKnown: () => (/* binding */ sumKnown)
 /* harmony export */ });
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+
 
 
 
 
 const splitCodes = (v) => String(v || '').split(/\s+/).filter(Boolean);
-const sumKnown = (rows, field) => rows.length && rows.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, field)) !== null) ? rows.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, field)), 0) : rows.length ? null : 0;
-function documentSummary(rows) { const total = sumKnown(rows, 'total_analisados'), nc = sumKnown(rows, 'total_nao_conforme'); return { total, nc, percentage: total && nc !== null ? 100 * nc / total : total === 0 ? null : null, empty: rows.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'total_analisados')) === 0).length }; }
-function eventSummary(rows) { return { count: rows.length, duration: sumKnown(rows, 'duracao_evento'), participants: sumKnown(rows, 'total_colaboradores_presente'), participation: rows.length && rows.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_evento_part_pct')) !== null) ? rows.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_evento_part_pct')), 0) / rows.length : null, types: (0,_model__WEBPACK_IMPORTED_MODULE_3__.groupBy)(rows, 'tipo_evento').map(g => (Object.assign(Object.assign({}, g), { points: (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_1__.periodPracticePoints)(g.rows) }))) }; }
+const sumKnown = (rows, field) => rows.length && rows.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, field)) !== null) ? rows.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, field)), 0) : rows.length ? null : 0;
+function documentSummary(rows) { const total = sumKnown(rows, 'total_analisados'), nc = sumKnown(rows, 'total_nao_conforme'); return { total, nc, percentage: total && nc !== null ? 100 * nc / total : total === 0 ? null : null, empty: rows.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'total_analisados')) === 0).length }; }
+function eventSummary(rows) { return { count: rows.length, duration: sumKnown(rows, 'duracao_evento'), participants: sumKnown(rows, 'total_colaboradores_presente'), participation: rows.length && rows.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_evento_part_pct')) !== null) ? rows.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_evento_part_pct')), 0) / rows.length : null, types: (0,_model__WEBPACK_IMPORTED_MODULE_4__.groupBy)(rows, 'tipo_evento').map(g => (Object.assign(Object.assign({}, g), { points: (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_2__.periodPracticePoints)(g.rows) }))) }; }
 function previousPeriod(start, end) { const a = Date.parse(start + 'T12:00Z'), b = Date.parse(end + 'T12:00Z'); if (!Number.isFinite(a) || !Number.isFinite(b) || b < a)
     return null; const length = b - a + 86400000; return { start: new Date(a - length).toISOString().slice(0, 10), end: new Date(a - 86400000).toISOString().slice(0, 10) }; }
 function diagnostic(all, start, end, now = Date.now()) {
-    const prev = previousPeriod(start, end), current = all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r), start, end)), previous = prev ? all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r), prev.start, prev.end)) : [];
-    const pending = current.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r)), deadlines = pending.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(r, now));
+    const prev = previousPeriod(start, end), current = all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.when)(r), start, end)), previous = prev ? all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.when)(r), prev.start, prev.end)) : [];
+    const pending = current.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_4__.isConcluded)(r)), deadlines = pending.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.occurrenceDeadline)(r, now));
     const repeated = new Map();
     for (const r of current) {
-        const g = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_grupo'), t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_tipo'), f = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r.parent, 'sst_inspecao_frente');
+        const g = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_grupo'), t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_tipo'), f = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r.parent, 'sst_inspecao_frente');
         if (!g || !t)
             continue;
         const key = [g, t, f !== null && f !== void 0 ? f : ''].join('|');
@@ -3789,11 +4021,11 @@ function diagnostic(all, start, end, now = Date.now()) {
     const delta = prev ? current.length - previous.length : null;
     const factors = [];
     for (const type of ['fatalidade', 'acidente', 'incidente']) {
-        const rows = current.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.type)(r) === type);
+        const rows = current.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.type)(r) === type);
         if (rows.length)
             factors.push({ label: `${rows.length} ${type}(s) no período`, rows });
     }
-    const overdue = pending.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(r, now).overdue === true);
+    const overdue = pending.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.occurrenceDeadline)(r, now).overdue === true);
     if (overdue.length)
         factors.push({ label: `${overdue.length} tratativa(s) vencida(s)`, rows: overdue });
     if (pending.length)
@@ -3802,25 +4034,25 @@ function diagnostic(all, start, end, now = Date.now()) {
         factors.push({ label: `${repetitions.length} classificação(ões) repetida(s) na mesma frente`, rows: repetitions.flatMap(x => x.rows) });
     if (delta !== null && delta > 0)
         factors.push({ label: `${delta} registro(s) a mais que o período anterior`, rows: current });
-    return { current, previous, previousPeriod: prev, delta, pending, overdue, repetitions, unknownDeadlines: deadlines.filter(d => d.limit === null).length, factors, situation: factors.length ? 'Fatores de atenção identificados' : current.length ? 'Sem fatores adicionais identificados no recorte' : 'Sem registros no período', months: (0,_model__WEBPACK_IMPORTED_MODULE_3__.groupBy)(current.map(r => (Object.assign(Object.assign({}, r), { a: Object.assign(Object.assign({}, r.a), { _month: (0,_model__WEBPACK_IMPORTED_MODULE_3__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r))).slice(0, 7) }) }))), '_month').sort((a, b) => a.label.localeCompare(b.label)) };
+    return { current, previous, previousPeriod: prev, delta, pending, overdue, repetitions, unknownDeadlines: deadlines.filter(d => d.limit === null).length, factors, situation: factors.length ? 'Fatores de atenção identificados' : current.length ? 'Sem fatores adicionais identificados no recorte' : 'Sem registros no período', months: (0,_model__WEBPACK_IMPORTED_MODULE_4__.groupBy)(current.map(r => (Object.assign(Object.assign({}, r), { a: Object.assign(Object.assign({}, r.a), { _month: (0,_model__WEBPACK_IMPORTED_MODULE_4__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.when)(r))).slice(0, 7) }) }))), '_month').sort((a, b) => a.label.localeCompare(b.label)) };
 }
-function inspectionRanking(inspections, occurrences) { return (0,_model__WEBPACK_IMPORTED_MODULE_3__.groupBy)(inspections, 'sst_inspecao_tecnico').map(g => { const os = occurrences.filter(o => g.rows.some(i => { var _a; return ((_a = o.parent) === null || _a === void 0 ? void 0 : _a.key) === i.key; })); return Object.assign(Object.assign({}, g), { occurrences: os.length, average: g.value ? os.length / g.value : null, occurrenceRows: os }); }); }
-function correctionRanking(all, start, end) { const done = all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r) && (0,_model__WEBPACK_IMPORTED_MODULE_3__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em'), start, end)); return (0,_model__WEBPACK_IMPORTED_MODULE_3__.groupBy)(done, 'sst_correcao_responsavel').map(g => { const durations = g.rows.map(r => { const a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r)), b = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em')); return a !== null && b !== null && b >= a ? (b - a) / 86400000 : null; }).filter((x) => x !== null); const limits = g.rows.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(r, Date.now())).filter(d => d.limit !== null); const onTime = g.rows.filter(r => { const limit = (0,_model__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(r, Date.now()).limit, at = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em')); return limit !== null && at !== null && at <= limit; }).length; return Object.assign(Object.assign({}, g), { onTimeRate: limits.length === g.rows.length && limits.length ? onTime / limits.length * 100 : null, averageDays: durations.length ? durations.reduce((a, b) => a + b, 0) / durations.length : null, pending: all.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_responsavel') === g.label).length }); }); }
-function deviationRanking(inspections, occurrences) { const deviations = occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.type)(r) === 'desvio'), groups = new Map(); for (const r of deviations) {
-    const origin = String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'origem_identificacao', 'sst_origem', 'origem') || '').toLowerCase(), code = ['olhos_falcao', 'olhos_do_falcao'].includes(origin) ? 'olhos_do_falcao' : String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r.parent, 'sst_inspecao_tecnico') || '');
+function inspectionRanking(inspections, occurrences) { return (0,_model__WEBPACK_IMPORTED_MODULE_4__.groupBy)(inspections, 'sst_inspecao_tecnico').map(g => { const os = occurrences.filter(o => g.rows.some(i => { var _a; return ((_a = o.parent) === null || _a === void 0 ? void 0 : _a.key) === i.key; })); return Object.assign(Object.assign({}, g), { occurrences: os.length, average: g.value ? os.length / g.value : null, occurrenceRows: os }); }); }
+function correctionRanking(all, start, end) { const done = all.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.isConcluded)(r) && (0,_model__WEBPACK_IMPORTED_MODULE_4__.inPeriod)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_correcao_em'), start, end)); return (0,_model__WEBPACK_IMPORTED_MODULE_4__.groupBy)(done, 'sst_correcao_responsavel').map(g => { const durations = g.rows.map(r => { const a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.when)(r)), b = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_correcao_em')); return a !== null && b !== null && b >= a ? (b - a) / 86400000 : null; }).filter((x) => x !== null); const limits = g.rows.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_4__.occurrenceDeadline)(r, Date.now())).filter(d => d.limit !== null); const onTime = g.rows.filter(r => { const limit = (0,_model__WEBPACK_IMPORTED_MODULE_4__.occurrenceDeadline)(r, Date.now()).limit, at = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_correcao_em')); return limit !== null && at !== null && at <= limit; }).length; return Object.assign(Object.assign({}, g), { onTimeRate: limits.length === g.rows.length && limits.length ? onTime / limits.length * 100 : null, averageDays: durations.length ? durations.reduce((a, b) => a + b, 0) / durations.length : null, pending: all.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_4__.isConcluded)(r) && (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.personKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_correcao_responsavel')) === g.label).length }); }); }
+function deviationRanking(inspections, occurrences) { const deviations = occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.type)(r) === 'desvio'), groups = new Map(); for (const r of deviations) {
+    const origin = String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'origem_identificacao', 'sst_origem', 'origem') || '').toLowerCase(), code = ['olhos_falcao', 'olhos_do_falcao'].includes(origin) ? 'olhos_do_falcao' : String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r.parent, 'sst_inspecao_tecnico') || '');
     if (!code)
         continue;
     groups.set(code, [...(groups.get(code) || []), r]);
-} return [...groups].map(([label, rows]) => ({ label, displayLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_0__.codeLabel)(null, 'sst_inspecao_tecnico', label, undefined, true), fullLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_0__.codeLabel)(null, 'sst_inspecao_tecnico', label), value: rows.length, rows, groups: [...new Set(rows.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_grupo')).filter(Boolean))], types: [...new Set(rows.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_tipo')).filter(Boolean))] })); }
+} return [...groups].map(([label, rows]) => ({ label, displayLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(null, 'sst_inspecao_tecnico', label, undefined, true), fullLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(null, 'sst_inspecao_tecnico', label), value: rows.length, rows, groups: [...new Set(rows.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_grupo')).filter(Boolean))], types: [...new Set(rows.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_3__.val)(r, 'sst_tipo')).filter(Boolean))] })); }
 function monthlyChange(months) { return months.map((m, i) => { const prior = i ? months[i - 1] : null; const date = Date.parse(m.month + '-01T12:00Z'), expected = new Date(date); expected.setUTCMonth(expected.getUTCMonth() - 1); const consecutive = (prior === null || prior === void 0 ? void 0 : prior.month) === expected.toISOString().slice(0, 7); const delta = consecutive && m.total !== null && (prior === null || prior === void 0 ? void 0 : prior.total) !== null ? m.total - prior.total : null; return Object.assign(Object.assign({}, m), { delta, trend: delta === null ? 'Histórico insuficiente' : delta > 0 ? 'Alta' : delta < 0 ? 'Queda' : 'Estável' }); }); }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts"
-/*!*****************************************************************************************!*\
+/*!******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts ***!
-  \*****************************************************************************************/
+  \******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3852,9 +4084,9 @@ function assessmentStatus(m) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts"
-/*!*****************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts ***!
-  \*****************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3868,9 +4100,9 @@ const efficoHeader = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABxgAAAKWCAYA
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts"
-/*!*******************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts ***!
-  \*******************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3884,9 +4116,9 @@ const deviations = { "g01_d01": { "label": "Ausência de EPI obrigatório", "gro
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts"
-/*!*************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts ***!
-  \*************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3902,9 +4134,9 @@ const fieldLists = { "sst_inspecao_frente": "sst_frentes_prov", "sst_inspecao_li
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3965,9 +4197,9 @@ class MonitorController {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/deadlines.ts"
-/*!*********************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/deadlines.ts ***!
-  \*********************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -3985,10 +4217,94 @@ function calendarDaysFromOccurrence(a) { const read = (key) => a[Object.keys(a).
 
 /***/ },
 
+/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts"
+/*!*************************************************************************************!*\
+  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts ***!
+  \*************************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   assessment: () => (/* binding */ assessment),
+/* harmony export */   days: () => (/* binding */ days),
+/* harmony export */   durationText: () => (/* binding */ durationText),
+/* harmony export */   friendly: () => (/* binding */ friendly),
+/* harmony export */   monetary: () => (/* binding */ monetary),
+/* harmony export */   personKey: () => (/* binding */ personKey),
+/* harmony export */   photoTitle: () => (/* binding */ photoTitle),
+/* harmony export */   responsibleName: () => (/* binding */ responsibleName),
+/* harmony export */   titleFor: () => (/* binding */ titleFor)
+/* harmony export */ });
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/inspection-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts");
+
+
+const names = {
+    sst_foto_ocorrencia: 'Foto da ocorrência', sst_foto_principal: 'Foto da inspeção', sst_correcao_foto: 'Foto da correção',
+    sst_exposicao_descricao: 'Descrição da exposição', obs_sst: 'Observação', sst_correcao_descricao: 'Descrição da correção',
+    sst_correcao_responsavel: 'Responsável pela tratativa', sst_prazo_dias: 'Prazo concedido (dias)',
+    sst_correcao_em: 'Data e hora da conclusão', data_registro: 'Data e hora do registro', data_ocorreica: 'Data e hora da ocorrência',
+    data_ocorrencia: 'Data e hora da ocorrência', sst_inspecao_em: 'Data e hora da inspeção', sst_nota_sst_inspecao: 'Nota SST',
+    custo_afastamento: 'Custo do afastamento', valor_homem_hora: 'Valor da hora de trabalho', campanha_sst: 'Campanha de SST',
+    dds: 'Diálogo Diário de Segurança', saude_mental: 'Saúde mental', sst_status: 'Situação', tipo_ocorrencia: 'Tipo de ocorrência',
+    sst_inspecao_frente: 'Frente de obra', sst_inspecao_tecnico: 'Técnico SST', elvys_souza: 'Elvys Souza'
+};
+function friendly(s) {
+    return String(s !== null && s !== void 0 ? s : '').replace(/\b[a-z][a-z0-9_]*\b/g, key => names[key] || key);
+}
+function titleFor(f) {
+    const key = f.name.toLowerCase();
+    if (names[key])
+        return names[key];
+    const alias = String(f.alias || f.name).replace(/^[^\p{L}\d]+/u, '');
+    if (!alias.includes('_'))
+        return alias;
+    const normal = alias.replace(/^sst_/i, '').replace(/_/g, ' ');
+    return normal.charAt(0).toUpperCase() + normal.slice(1);
+}
+function responsibleName(value) {
+    const raw = String(value !== null && value !== void 0 ? value : '').trim().replace(/\s+/g, ' ');
+    if (/^elvys[ _]souza$/i.test(raw))
+        return 'Elvys Souza';
+    if (/^elvys$/i.test(raw))
+        return 'Elvys Souza';
+    return undefined;
+}
+// Equivalência confirmada para a apresentação do PC 406. Nunca usar em permissões ou gravações.
+function personKey(v) {
+    return responsibleName(v) ? 'elvys_souza' : v;
+}
+function assessment(row) {
+    const score = (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_1__.validSst)(row);
+    return score === null ? 'Pendente' : score.toLocaleString('pt-BR', { maximumFractionDigits: 2 }) + '%';
+}
+const days = (n) => n == null ? 'Não informado' : String(n) + (Number(n) === 1 ? ' dia' : ' dias');
+const durationText = (s) => s.replace(/(\d+) dia\(s\)/g, (_, n) => days(n)).replace('Restam 1 dia', 'Resta 1 dia');
+function photoTitle(file, occurrence) {
+    const type = String(file.keywords || '').trim().toLowerCase();
+    if (names[type] && type.includes('foto'))
+        return names[type];
+    if (!type) {
+        const known = Object.keys(names).find(k => k.includes('foto') && String(file.name).toLowerCase().startsWith(k + '-'));
+        if (known)
+            return names[known];
+    }
+    return occurrence ? 'Evidência da ocorrência' : 'Evidência do registro';
+}
+function monetary(row, field) {
+    const raw = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_0__.val)(row, field);
+    const n = Number(raw);
+    return raw == null || !Number.isFinite(n) ? 'Não informado' : n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+}
+
+
+/***/ },
+
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4074,9 +4390,9 @@ function EventEditor({ bundle, onSaved }) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/entries.ts"
-/*!*******************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/entries.ts ***!
-  \*******************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4226,9 +4542,9 @@ function saveEntry(bundle, kind, values, files, globalId) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/entry-model.ts"
-/*!***********************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/entry-model.ts ***!
-  \***********************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4267,9 +4583,9 @@ function eventValues(x, allowed = _official__WEBPACK_IMPORTED_MODULE_0__.officia
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4310,9 +4626,9 @@ function evidence(bundle, row) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts"
-/*!*******************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts ***!
-  \*******************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4360,9 +4676,9 @@ const moneyBR = (v) => v === null ? 'Custo não informado' : v.toLocaleString('p
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx"
-/*!******************************************************************************************!*\
+/*!*******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx ***!
-  \******************************************************************************************/
+  \*******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4389,9 +4705,9 @@ function FinancialDetails({ bundle, occurrences }) { const data = (0,_finance__W
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts"
-/*!***************************************************************************!*\
+/*!****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/iro.ts ***!
-  \***************************************************************************/
+  \****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4459,16 +4775,16 @@ function iro(ins, occ, at) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts"
-/*!*****************************************************************************!*\
+/*!******************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/model.ts ***!
-  \*****************************************************************************/
+  \******************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   active: () => (/* binding */ active),
-/* harmony export */   attendance: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.attendance),
+/* harmony export */   attendance: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.attendance),
 /* harmony export */   backlog: () => (/* binding */ backlog),
 /* harmony export */   businessDates: () => (/* binding */ businessDates),
 /* harmony export */   byDay: () => (/* binding */ byDay),
@@ -4478,43 +4794,45 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   deadlineLabels: () => (/* binding */ deadlineLabels),
 /* harmony export */   groupBy: () => (/* binding */ groupBy),
 /* harmony export */   inPeriod: () => (/* binding */ inPeriod),
-/* harmony export */   isConcluded: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded),
+/* harmony export */   isConcluded: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded),
 /* harmony export */   observedSafety: () => (/* binding */ observedSafety),
-/* harmony export */   occurrenceDeadline: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.occurrenceDeadline),
+/* harmony export */   occurrenceDeadline: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline),
 /* harmony export */   operationalSummary: () => (/* binding */ operationalSummary),
-/* harmony export */   presentationId: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.presentationId),
+/* harmony export */   presentationId: () => (/* reexport safe */ _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.presentationId),
 /* harmony export */   productivity: () => (/* binding */ productivity),
 /* harmony export */   windowRows: () => (/* binding */ windowRows)
 /* harmony export */ });
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/inspection-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/inspection-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts");
+
 
 
 
 
 const dateKey = (n) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(n));
 function inPeriod(value, start, end) { if (typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value))
-    return value >= start && value <= end; const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)(value), from = Date.parse(start + 'T00:00:00-03:00'), until = Date.parse(end + 'T00:00:00-03:00') + 86400000; return t !== null && Number.isFinite(from) && Number.isFinite(until) && from < until && t >= from && t < until; }
+    return value >= start && value <= end; const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)(value), from = Date.parse(start + 'T00:00:00-03:00'), until = Date.parse(end + 'T00:00:00-03:00') + 86400000; return t !== null && Number.isFinite(from) && Number.isFinite(until) && from < until && t >= from && t < until; }
 const deadlineLabels = {
     overdue: 'Pendentes vencidas', open: 'Pendentes dentro do prazo', ontime: 'Concluídas no prazo', late: 'Concluídas após o prazo', undated: 'Concluídas sem data de correção', unknown: 'Sem prazo válido'
 };
 function deadlineClass(row, at = Date.now()) {
-    const closed = (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(row), end = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(row, 'sst_correcao_em')), limit = (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.occurrenceDeadline)(row, at).limit;
+    const closed = (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(row), end = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(row, 'sst_correcao_em')), limit = (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(row, at).limit;
     if (closed && end === null)
         return 'undated';
     if (limit === null)
         return 'unknown';
     return closed ? (end > limit ? 'late' : 'ontime') : (at > limit ? 'overdue' : 'open');
 }
-function windowRows(records, filters, kind) { return records.filter(r => { const p = kind === 'occurrences' ? r.parent : r; return inPeriod((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r), filters.start, filters.end) && (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(p, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(p, 'sst_inspecao_frente') === filters.front) && (kind !== 'occurrences' || ((!filters.status || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_status') === filters.status) && (!filters.type || ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'tipo_ocorrencia') === filters.type || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.type)(r) === filters.type)) && (!filters.group || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_grupo') === filters.group) && (!filters.subtype || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_tipo') === filters.subtype) && (!filters.responsible || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_responsavel') === filters.responsible) && (!filters.deadline || deadlineClass(r, filters.asOf) === filters.deadline))) && (kind !== 'events' || !filters.eventType || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'tipo_evento') === filters.eventType) && (kind !== 'documents' || !filters.documentType || [(0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'tipo_documento_g1'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'tipo_documento_g2')].flatMap(v => String(v || '').split(/\s+/)).includes(filters.documentType)); }); }
-const active = (r) => ['desvio', 'incidente', 'acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.type)(r));
+function windowRows(records, filters, kind) { return records.filter(r => { const p = kind === 'occurrences' ? r.parent : r; return inPeriod((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r), filters.start, filters.end) && (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(p, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(p, 'sst_inspecao_frente') === filters.front) && (kind !== 'occurrences' || ((!filters.status || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_status') === filters.status) && (!filters.type || ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'tipo_ocorrencia') === filters.type || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.type)(r) === filters.type)) && (!filters.group || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_grupo') === filters.group) && (!filters.subtype || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_tipo') === filters.subtype) && (!filters.responsible || (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.personKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_responsavel')) === (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.personKey)(filters.responsible)) && (!filters.deadline || deadlineClass(r, filters.asOf) === filters.deadline))) && (kind !== 'events' || !filters.eventType || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'tipo_evento') === filters.eventType) && (kind !== 'documents' || !filters.documentType || [(0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'tipo_documento_g1'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'tipo_documento_g2')].flatMap(v => String(v || '').split(/\s+/)).includes(filters.documentType)); }); }
+const active = (r) => ['desvio', 'incidente', 'acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.type)(r));
 const children = (r, occurrences) => occurrences.filter(o => { var _a; return ((_a = o.parent) === null || _a === void 0 ? void 0 : _a.key) === r.key && active(o); });
 function operationalSummary(inspections, occurrences, asOf = Date.now(), allOccurrences = occurrences) {
-    const os = occurrences.filter(active), done = os.filter(_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded), pending = os.filter(o => !(0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(o));
-    const deadlines = pending.map(o => (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.occurrenceDeadline)(o, asOf));
-    const states = inspections.map(i => (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.attendance)(children(i, allOccurrences)));
-    return { total: inspections.length, complete: states.filter(a => a.percentage === 100).length, partial: states.filter(a => a.percentage > 0 && a.percentage < 100).length, unattended: states.filter(a => a.percentage === 0).length, without: states.filter(a => a.total === 0).length, occurrences: os.length, done: done.length, pending: pending.length, overdue: deadlines.some(d => d.limit === null) ? null : deadlines.filter(d => d.overdue).length, knownOverdue: deadlines.filter(d => d.overdue).length, unknownDeadlines: deadlines.filter(d => d.limit === null).length, rate: (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.attendance)(os).percentage, unknownStatuses: os.filter(o => !['pendente', 'em_tratamento', 'concluido'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.norm)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(o, 'sst_status')))).length };
+    const os = occurrences.filter(active), done = os.filter(_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded), pending = os.filter(o => !(0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(o));
+    const deadlines = pending.map(o => (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(o, asOf));
+    const states = inspections.map(i => (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.attendance)(children(i, allOccurrences)));
+    return { total: inspections.length, complete: states.filter(a => a.percentage === 100).length, partial: states.filter(a => a.percentage > 0 && a.percentage < 100).length, unattended: states.filter(a => a.percentage === 0).length, without: states.filter(a => a.total === 0).length, occurrences: os.length, done: done.length, pending: pending.length, overdue: deadlines.some(d => d.limit === null) ? null : deadlines.filter(d => d.overdue).length, knownOverdue: deadlines.filter(d => d.overdue).length, unknownDeadlines: deadlines.filter(d => d.limit === null).length, rate: (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.attendance)(os).percentage, unknownStatuses: os.filter(o => !['pendente', 'em_tratamento', 'concluido'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.norm)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(o, 'sst_status')))).length };
 }
 function businessDates(start, end) { if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !/^\d{4}-\d{2}-\d{2}$/.test(end) || end < start)
     return []; const out = []; let t = Date.parse(start + 'T12:00:00Z'), last = Date.parse(end + 'T12:00:00Z'); if ((last - t) / 86400000 > 3660)
@@ -4526,11 +4844,11 @@ function businessDates(start, end) { if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !
 function productivity(records, start, end, asOf = Date.now()) {
     const endEffective = end < dateKey(asOf) ? end : dateKey(asOf);
     const days = businessDates(start, endEffective);
-    const completed = records.filter(r => active(r) && (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(r) && inPeriod((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_em'), start, endEffective));
-    const onWorkdays = completed.filter(r => days.includes(dateKey((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_em')))));
-    const pending = records.filter(r => active(r) && !(0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(r)).length;
-    const dated = records.filter(r => active(r) && (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(r));
-    const missing = dated.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_em')) === null).length;
+    const completed = records.filter(r => active(r) && (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r) && inPeriod((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em'), start, endEffective));
+    const onWorkdays = completed.filter(r => days.includes(dateKey((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em')))));
+    const pending = records.filter(r => active(r) && !(0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r)).length;
+    const dated = records.filter(r => active(r) && (0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r));
+    const missing = dated.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em')) === null).length;
     const enough = days.length >= 5 && onWorkdays.length >= 3 && !missing;
     const rate = enough ? onWorkdays.length / days.length : null;
     let eta = null, needed = rate ? Math.ceil(pending / rate) : null;
@@ -4544,38 +4862,39 @@ function productivity(records, start, end, asOf = Date.now()) {
         }
         eta = new Date(t).toISOString().slice(0, 10);
     }
-    const durations = completed.map(r => { const a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r)), b = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_em')); return a !== null && b !== null && b >= a ? (b - a) / 86400000 : null; }).filter((n) => n !== null);
+    const durations = completed.map(r => { const a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r)), b = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em')); return a !== null && b !== null && b >= a ? (b - a) / 86400000 : null; }).filter((n) => n !== null);
     return { completed, pending, rate, needed, eta, missing, workdays: days.length, averageDays: durations.length ? durations.reduce((a, b) => a + b, 0) / durations.length : null, rule: 'Estimativa do estoque atual, sem novas ocorrências; segunda a sexta, sem feriados. Mínimo: 5 dias úteis e 3 conclusões em dias úteis. Data da correção usada como data operacional declarada, não como trilha de transição de status.' };
 }
 function byDay(records, field) { const result = new Map(); for (const r of records) {
-    const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)(field ? (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, field) : (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r));
+    const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)(field ? (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, field) : (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r));
     if (t !== null) {
         const d = dateKey(t);
         result.set(d, (result.get(d) || 0) + 1);
     }
 } return [...result].sort(([a], [b]) => a.localeCompare(b)).map(([label, value]) => ({ label, value })); }
 function groupBy(records, field, parent = false) { var _a; const groups = new Map(); for (const r of records) {
-    const key = String((_a = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(parent ? r.parent : r, field)) !== null && _a !== void 0 ? _a : 'Não informado');
+    const raw = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(parent ? r.parent : r, field);
+    const key = String((_a = (field === 'sst_correcao_responsavel' ? (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.personKey)(raw) : raw)) !== null && _a !== void 0 ? _a : 'Não informado');
     groups.set(key, [...(groups.get(key) || []), r]);
-} return [...groups].map(([label, rows]) => ({ label, displayLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_0__.codeLabel)(null, field, label, undefined, true), fullLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_0__.codeLabel)(null, field, label), value: rows.length, rows })).sort((a, b) => b.value - a.value); }
+} return [...groups].map(([label, rows]) => ({ label, displayLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(null, field, label, undefined, true), fullLabel: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.codeLabel)(null, field, label), value: rows.length, rows })).sort((a, b) => b.value - a.value); }
 function observedSafety(records, asOf = Date.now()) {
-    const accidents = records.filter(r => active(r) && ['acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.type)(r)));
-    const dates = accidents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r))).filter((x) => x !== null && x <= asOf).sort((a, b) => a - b);
-    const missing = accidents.some(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r)) === null);
+    const accidents = records.filter(r => active(r) && ['acidente', 'fatalidade'].includes((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.type)(r)));
+    const dates = accidents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r))).filter((x) => x !== null && x <= asOf).sort((a, b) => a - b);
+    const missing = accidents.some(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r)) === null);
     const days = dates.length && !missing ? Math.floor((asOf - dates[dates.length - 1]) / 86400000) : null;
     const gaps = dates.slice(1).map((t, i) => Math.floor((t - dates[i]) / 86400000));
-    const costs = accidents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'custo_afastamento')));
-    return { accidents: accidents.length, withLeave: accidents.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'status_acidente') === 'afastamento').length, withoutLeave: accidents.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'status_acidente') === 'sem_afastamento').length, days, record: dates.length > 1 && !missing ? Math.max(...gaps, days !== null && days !== void 0 ? days : 0) : null, cost: costs.length && costs.every(x => x !== null) ? costs.reduce((a, b) => a + b, 0) : null, leaveDays: accidents.length && accidents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'status_acidente') !== 'afastamento' || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'dias_afastado')) !== null) ? accidents.reduce((s, r) => s + ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'dias_afastado')) || 0), 0) : null };
+    const costs = accidents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'custo_afastamento')));
+    return { accidents: accidents.length, withLeave: accidents.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'status_acidente') === 'afastamento').length, withoutLeave: accidents.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'status_acidente') === 'sem_afastamento').length, days, record: dates.length > 1 && !missing ? Math.max(...gaps, days !== null && days !== void 0 ? days : 0) : null, cost: costs.length && costs.every(x => x !== null) ? costs.reduce((a, b) => a + b, 0) : null, leaveDays: accidents.length && accidents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'status_acidente') !== 'afastamento' || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'dias_afastado')) !== null) ? accidents.reduce((s, r) => s + ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'dias_afastado')) || 0), 0) : null };
 }
 function backlog(records, start, end) { const daily = new Map(); let unknown = false; for (const r of records.filter(active)) {
-    const created = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.when)(r)), done = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, 'sst_correcao_em'));
-    if (created === null || ((0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(r) && done === null)) {
+    const created = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.when)(r)), done = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, 'sst_correcao_em'));
+    if (created === null || ((0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r) && done === null)) {
         unknown = true;
         continue;
     }
     const a = dateKey(created);
     daily.set(a, (daily.get(a) || 0) + 1);
-    if ((0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_2__.isConcluded)(r) && done !== null) {
+    if ((0,_shared_inspection_summary__WEBPACK_IMPORTED_MODULE_3__.isConcluded)(r) && done !== null) {
         const b = dateKey(done);
         daily.set(b, (daily.get(b) || 0) - 1);
     }
@@ -4592,9 +4911,9 @@ function backlog(records, start, end) { const daily = new Map(); let unknown = f
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts"
-/*!************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts ***!
-  \************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4708,9 +5027,9 @@ class MonitorData {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts"
-/*!***************************************************************************************!*\
+/*!****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitor-metrics.ts ***!
-  \***************************************************************************************/
+  \****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4737,9 +5056,9 @@ function monitorMetrics(ins, occ, asOf) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx"
-/*!***********************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx ***!
-  \***********************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4865,9 +5184,9 @@ function Monitoring({ config, filters, officialScore, traffic }) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/official.ts"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/official.ts ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4881,9 +5200,9 @@ const official = { "tipo_g1": [{ "code": "APR", "label": "Análise Preliminar de
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx"
-/*!****************************************************************************************!*\
+/*!*****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx ***!
-  \****************************************************************************************/
+  \*****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -4892,12 +5211,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   OperationalMap: () => (/* binding */ OperationalMap)
 /* harmony export */ });
 /* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! jimu-core */ "jimu-core");
-/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
-/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _record_summary__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./record-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/record-summary.tsx");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! jimu-core */ "jimu-core");
+/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -4914,18 +5234,19 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
+
 function OperationalMap({ bundle, records = [], inspections, occurrences = [], displayOccurrences, onSelect = () => { }, focusKey, config = {}, tv = false, animations = true }) {
     var _a, _b;
-    const node = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(null), host = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(null), api = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(undefined), onClick = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(onSelect), [ready, setReady] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(0), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(''), [points, setPoints] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState([]), [mode, setMode] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState('inspections'), [subset, setSubset] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState('all'), [satellite, setSatellite] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false), [animate, setAnimate] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(true), [popup, setPopup] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState();
+    const node = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(null), host = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(null), api = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(undefined), onClick = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(onSelect), [ready, setReady] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(0), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(''), [points, setPoints] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState([]), [mode, setMode] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState('inspections'), [subset, setSubset] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState('all'), [satellite, setSatellite] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false), [animate, setAnimate] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(true), [popup, setPopup] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState();
     onClick.current = onSelect;
-    const ins = inspections || records.filter((r) => !r.parent || r.parent === r.contract), items = (0,_critical__WEBPACK_IMPORTED_MODULE_5__.criticalSet)(ins, occurrences), byParent = new Map(items.map(x => [x.row.key, x]));
+    const ins = inspections || records.filter((r) => !r.parent || r.parent === r.contract), items = (0,_critical__WEBPACK_IMPORTED_MODULE_6__.criticalSet)(ins, occurrences), byParent = new Map(items.map(x => [x.row.key, x]));
     let plotted = mode === 'occurrences' ? (displayOccurrences || occurrences).map((r) => { var _a, _b, _c; return (Object.assign(Object.assign({}, byParent.get((_a = r.parent) === null || _a === void 0 ? void 0 : _a.key)), { key: r.key, row: r, geometry: r.geometry || ((_b = r.parent) === null || _b === void 0 ? void 0 : _b.geometry), inherited: !r.geometry && !!((_c = r.parent) === null || _c === void 0 ? void 0 : _c.geometry) })); }) : items.map(x => (Object.assign(Object.assign({}, x), { geometry: x.row.geometry })));
     plotted = plotted.filter(x => x.row && (mode !== 'critical' || x.pulse || x.overdue > 0) && (subset === 'all' || subset === 'pending' && x.pulse || subset === 'complete' && x.complete || subset === 'paralysis' && x.paralysis || subset === x.severity));
-    const valid = plotted.filter(x => { var _a; return (0,_critical__WEBPACK_IMPORTED_MODULE_5__.geometryAudit)(x.geometry, (_a = config.map) === null || _a === void 0 ? void 0 : _a.operationalExtent).valid; });
-    const latest = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useRef(valid);
+    const valid = plotted.filter(x => { var _a; return (0,_critical__WEBPACK_IMPORTED_MODULE_6__.geometryAudit)(x.geometry, (_a = config.map) === null || _a === void 0 ? void 0 : _a.operationalExtent).valid; });
+    const latest = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useRef(valid);
     latest.current = valid;
     const signature = JSON.stringify(valid.map(x => [x.key, x.severity, x.paralysis, x.percentage, x.geometry]));
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { let disposed = false, view, watch, click, frame = null; (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_3__.loadArcGISJSAPIModules)(['esri/Map', 'esri/views/MapView', 'esri/layers/GraphicsLayer', 'esri/Graphic']).then((_a) => __awaiter(this, [_a], void 0, function* ([ArcMap, MapView, GraphicsLayer, Graphic]) { var _b; if (disposed)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { let disposed = false, view, watch, click, frame = null; (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_4__.loadArcGISJSAPIModules)(['esri/Map', 'esri/views/MapView', 'esri/layers/GraphicsLayer', 'esri/Graphic']).then((_a) => __awaiter(this, [_a], void 0, function* ([ArcMap, MapView, GraphicsLayer, Graphic]) { var _b; if (disposed)
         return; const graphics = new GraphicsLayer(); view = new MapView({ container: node.current, map: new ArcMap({ basemap: ((_b = config.map) === null || _b === void 0 ? void 0 : _b.basemap) || 'gray-vector', layers: [graphics] }), center: [-46.63, -23.55], zoom: 9, ui: { components: [] } }); yield view.when(); if (disposed) {
         view.destroy();
         return;
@@ -4936,13 +5257,13 @@ function OperationalMap({ bundle, records = [], inspections, occurrences = [], d
         onClick.current(x.row);
     } })); setReady(x => x + 1); })).catch(e => !disposed && setError('Não foi possível carregar o mapa. Os registros e alertas permanecem disponíveis.')); return () => { disposed = true; if (frame !== null)
         cancelAnimationFrame(frame); api.current = undefined; watch === null || watch === void 0 ? void 0 : watch.remove(); click === null || click === void 0 ? void 0 : click.remove(); view === null || view === void 0 ? void 0 : view.destroy(); }; }, []);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { const a = api.current; if (!a)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { const a = api.current; if (!a)
         return; const colors = { fatalidade: '#702654', acidente: '#b52832', incidente: '#d9aa22', desvio: '#687b58', sem_ocorrencias: '#326b5b' }; a.graphics.removeAll(); a.graphics.addMany(valid.map(x => new a.Graphic({ geometry: x.geometry, attributes: { key: x.key }, symbol: { type: 'simple-marker', style: x.paralysis ? 'square' : x.severity === 'acidente' ? 'diamond' : 'circle', size: tv ? 22 : 16, color: x.paralysis ? '#b52832' : colors[x.severity] || '#687b58', outline: { color: 'white', width: 2 } } }))); a.update(); }, [signature, ready]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { var _a, _b, _c, _d; const a = api.current, x = valid.find(x => x.key === focusKey || x.row.key === focusKey); (_a = a === null || a === void 0 ? void 0 : a.view.animation) === null || _a === void 0 ? void 0 : _a.stop(); if (a && x && (0,_critical__WEBPACK_IMPORTED_MODULE_5__.geometryAudit)(x.geometry, (_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent).valid)
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { var _a, _b, _c, _d; const a = api.current, x = valid.find(x => x.key === focusKey || x.row.key === focusKey); (_a = a === null || a === void 0 ? void 0 : a.view.animation) === null || _a === void 0 ? void 0 : _a.stop(); if (a && x && (0,_critical__WEBPACK_IMPORTED_MODULE_6__.geometryAudit)(x.geometry, (_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent).valid)
         a.view.goTo({ target: x.geometry, zoom: ((_c = config.monitoring) === null || _c === void 0 ? void 0 : _c.zoom) || 16 }, { duration: animations ? ((_d = config.monitoring) === null || _d === void 0 ? void 0 : _d.transitionMs) || 2500 : 0 }).catch(() => { }); return () => { var _a; return (_a = a === null || a === void 0 ? void 0 : a.view.animation) === null || _a === void 0 ? void 0 : _a.stop(); }; }, [focusKey, ready]);
-    const [expanded, setExpanded] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState(false);
-    const [fitMessage, setFitMessage] = jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useState('');
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => {
+    const [expanded, setExpanded] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState(false);
+    const [fitMessage, setFitMessage] = jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useState('');
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => {
         if (!expanded)
             return;
         const el = host.current;
@@ -4966,7 +5287,7 @@ function OperationalMap({ bundle, records = [], inspections, occurrences = [], d
             el.removeAttribute('popover');
         } };
     }, [expanded]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_2__.React.useEffect(() => { setFitMessage(''); setPopup(null); }, [signature, mode, subset]);
+    jimu_core__WEBPACK_IMPORTED_MODULE_3__.React.useEffect(() => { setFitMessage(''); setPopup(null); }, [signature, mode, subset]);
     const fit = () => __awaiter(this, void 0, void 0, function* () {
         var _a;
         const a = api.current;
@@ -4991,20 +5312,20 @@ function OperationalMap({ bundle, records = [], inspections, occurrences = [], d
             setFitMessage('Não foi possível enquadrar a seleção. Tente novamente após carregar o mapa.');
         }
     });
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-radar ' + (tv ? 'fo-radar-tv' : ''), ref: host, style: expanded ? { position: 'fixed', inset: 0, margin: 0, width: '100vw', height: '100dvh', maxWidth: 'none', maxHeight: 'none', zIndex: 2147483600, background: '#fff', padding: 14, boxSizing: 'border-box', overflow: 'auto', display: 'flex', flexDirection: 'column' } : undefined, children: [!tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-map-tools", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Visualiza\u00E7\u00E3o", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: mode, onChange: e => setMode(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "inspections", children: "Inspe\u00E7\u00F5es" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "occurrences", children: "Ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "critical", children: "Situa\u00E7\u00F5es cr\u00EDticas / vencidas" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Exibir", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: subset, onChange: e => setSubset(e.target.value), children: [['all', 'Todas'], ['sem_ocorrencias', 'Sem ocorrências'], ['desvio', 'Desvios'], ['incidente', 'Incidentes'], ['acidente', 'Acidentes'], ['fatalidade', 'Fatalidades'], ['paralysis', 'Paralisações'], ['pending', 'Críticas pendentes'], ['complete', 'Atendidas 100%']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; return (_a = api.current) === null || _a === void 0 ? void 0 : _a.view.goTo({ zoom: api.current.view.zoom + 1 }); }, children: "Ampliar" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; return (_a = api.current) === null || _a === void 0 ? void 0 : _a.view.goTo({ zoom: api.current.view.zoom - 1 }); }, children: "Reduzir" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a, _b; const e = (_a = config.map) === null || _a === void 0 ? void 0 : _a.referenceExtent; if (e)
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-radar ' + (tv ? 'fo-radar-tv' : ''), ref: host, style: expanded ? { position: 'fixed', inset: 0, margin: 0, width: '100vw', height: '100dvh', maxWidth: 'none', maxHeight: 'none', zIndex: 2147483600, background: '#fff', padding: 14, boxSizing: 'border-box', overflow: 'auto', display: 'flex', flexDirection: 'column' } : undefined, children: [!tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-map-tools", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Visualiza\u00E7\u00E3o", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: mode, onChange: e => { setPopup(undefined); setMode(e.target.value); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "inspections", children: "Inspe\u00E7\u00F5es" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "occurrences", children: "Ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "critical", children: "Situa\u00E7\u00F5es cr\u00EDticas / vencidas" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Exibir", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: subset, onChange: e => setSubset(e.target.value), children: [['all', 'Todas'], ['sem_ocorrencias', 'Sem ocorrências'], ['desvio', 'Desvios'], ['incidente', 'Incidentes'], ['acidente', 'Acidentes'], ['fatalidade', 'Fatalidades'], ['paralysis', 'Paralisações'], ['pending', 'Críticas pendentes'], ['complete', 'Atendidas 100%']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; return (_a = api.current) === null || _a === void 0 ? void 0 : _a.view.goTo({ zoom: api.current.view.zoom + 1 }); }, children: "Ampliar" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a; return (_a = api.current) === null || _a === void 0 ? void 0 : _a.view.goTo({ zoom: api.current.view.zoom - 1 }); }, children: "Reduzir" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { var _a, _b; const e = (_a = config.map) === null || _a === void 0 ? void 0 : _a.referenceExtent; if (e)
                             (_b = api.current) === null || _b === void 0 ? void 0 : _b.view.goTo(e);
                         else
                             setError('Extensão de referência ainda não validada.'); }, children: "Extens\u00E3o de refer\u00EAncia" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: fit, children: "Enquadrar registros" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setSatellite(!satellite); if (api.current)
-                            api.current.view.map.basemap = satellite ? 'gray-vector' : 'satellite'; }, children: "Mapa / sat\u00E9lite" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": expanded, onClick: () => setExpanded(!expanded), children: expanded ? 'Sair da tela cheia' : 'Tela cheia' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => setAnimate(!animate), children: [animate ? 'Pausar' : 'Ativar', " pulsos"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setSubset('all'); setMode('inspections'); setPopup(undefined); onSelect(undefined); }, children: "Limpar sele\u00E7\u00E3o" })] }), fitMessage && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { role: "status", children: fitMessage }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-map-wrap", style: expanded ? { flex: 1, minHeight: 280 } : undefined, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { ref: node, className: "fo-map", style: expanded ? { height: "100%" } : undefined }), points.map(p => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: 'fo-map-symbol ' + (p.pulse && animate && animations ? 'fo-critical-pulse' : '') + (p.complete ? ' fo-symbol-done' : ''), style: { left: p.x, top: p.y }, title: (0,_model__WEBPACK_IMPORTED_MODULE_6__.presentationId)(p.row, mode === 'occurrences' ? 'occurrences' : 'inspections') + ' · ' + (p.paralysis ? 'Paralisação · ' : '') + p.severity + ' · ' + (p.unknown ? 'Atendimento a verificar' : p.percentage + '%') + (p.inherited ? ' · Localização da inspeção' : ''), onClick: () => { setPopup(p.row); onSelect(p.row); }, children: p.complete ? '✓' : p.paralysis ? '■' : p.severity === 'fatalidade' ? '†' : p.pulse ? '!' : '•' }, p.key))] }), !tv && popup && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("aside", { className: "fo-map-popup", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-label": "Fechar resumo cartogr\u00E1fico", onClick: () => setPopup(undefined), children: "\u00D7" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_6__.presentationId)(popup, mode === 'occurrences' ? 'occurrences' : 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.dateBR)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_4__.when)(popup)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.rowLabel)(bundle, mode === 'occurrences' ? popup.parent : popup, 'sst_inspecao_frente') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: mode === 'occurrences' ? (0,_presentation__WEBPACK_IMPORTED_MODULE_1__.rowLabel)(bundle, popup, 'tipo_ocorrencia') : ((_a = items.find(x => x.row.key === popup.key)) === null || _a === void 0 ? void 0 : _a.paralysis) ? '■ Paralisação' : '' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (() => { const x = items.find(x => { var _a; return x.row.key === popup.key || x.row.key === ((_a = popup.parent) === null || _a === void 0 ? void 0 : _a.key); }); return x ? x.unknown ? 'Atendimento a verificar' : x.done + ' de ' + x.total + ' concluídas · ' + x.percentage + '%' : ''; })() }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => onSelect(popup), children: "Consultar ficha" })] }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "status", className: "fo-map-message", children: error }), !tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-map-legend", children: [['sem_ocorrencias', '● Sem ocorrências'], ['desvio', '● Desvio'], ['incidente', '● Incidente'], ['acidente', '◆ Acidente'], ['fatalidade', '† Fatalidade'], ['paralysis', '■ Paralisação'], ['complete', '✓ 100% atendida']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setSubset(subset === k ? 'all' : k), "aria-pressed": subset === k, children: l }, k)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [plotted.length - valid.length, " registro(s) sem posi\u00E7\u00E3o validada. ", ((_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent) ? 'Enquadramento restrito à extensão configurada.' : 'Limite do contrato ainda não validado. Enquadramento manual pelos pontos disponíveis.', " Pulsos representam o atendimento de todas as ocorr\u00EAncias da inspe\u00E7\u00E3o."] })] })] });
+                            api.current.view.map.basemap = satellite ? 'gray-vector' : 'satellite'; }, children: "Mapa / sat\u00E9lite" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": expanded, onClick: () => setExpanded(!expanded), children: expanded ? 'Sair da tela cheia' : 'Tela cheia' }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => setAnimate(!animate), children: [animate ? 'Pausar' : 'Ativar', " pulsos"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setSubset('all'); setMode('inspections'); setPopup(undefined); onSelect(undefined); }, children: "Limpar sele\u00E7\u00E3o" })] }), fitMessage && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { role: "status", children: fitMessage }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-map-wrap", style: expanded ? { flex: 1, minHeight: 280 } : undefined, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { ref: node, className: "fo-map", style: expanded ? { height: "100%" } : undefined }), points.map(p => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: 'fo-map-symbol ' + (p.pulse && animate && animations ? 'fo-critical-pulse' : '') + (p.complete ? ' fo-symbol-done' : ''), style: { left: p.x, top: p.y }, title: (0,_model__WEBPACK_IMPORTED_MODULE_7__.presentationId)(p.row, mode === 'occurrences' ? 'occurrences' : 'inspections') + ' · ' + (p.paralysis ? 'Paralisação · ' : '') + p.severity + ' · ' + (p.unknown ? 'Atendimento a verificar' : p.percentage + '%') + (p.inherited ? ' · Localização da inspeção' : ''), onClick: () => { setPopup(p.row); onSelect(p.row); }, children: p.complete ? '✓' : p.paralysis ? '■' : p.severity === 'fatalidade' ? '†' : p.pulse ? '!' : '•' }, p.key))] }), !tv && popup && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("aside", { className: "fo-map-popup", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-label": "Fechar resumo cartogr\u00E1fico", onClick: () => setPopup(undefined), children: "\u00D7" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_7__.presentationId)(popup, mode === 'occurrences' ? 'occurrences' : 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.dateBR)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_5__.when)(popup)) }), mode === 'occurrences' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.rowLabel)(bundle, popup, 'tipo_ocorrencia') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_1__.Summary, { compact: true, bundle: bundle, row: popup, occurrence: mode === 'occurrences' }), mode !== 'occurrences' && ((_a = items.find(x => x.row.key === popup.key)) === null || _a === void 0 ? void 0 : _a.paralysis) && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "Paralisa\u00E7\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (() => { const x = items.find(x => { var _a; return x.row.key === popup.key || x.row.key === ((_a = popup.parent) === null || _a === void 0 ? void 0 : _a.key); }); return x ? x.unknown ? 'Atendimento a verificar' : 'Atendimento da inspeção · ' + x.done + ' de ' + x.total + ' concluídas · ' + x.percentage + '%' : ''; })() }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => onSelect(popup), children: "Consultar ficha" })] }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "status", className: "fo-map-message", children: error }), !tv && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-map-legend", children: [['sem_ocorrencias', '● Sem ocorrências'], ['desvio', '● Desvio'], ['incidente', '● Incidente'], ['acidente', '◆ Acidente'], ['fatalidade', '† Fatalidade'], ['paralysis', '■ Paralisação'], ['complete', '✓ 100% atendida']].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setSubset(subset === k ? 'all' : k), "aria-pressed": subset === k, children: l }, k)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [plotted.length - valid.length, " registro(s) sem posi\u00E7\u00E3o validada. ", ((_b = config.map) === null || _b === void 0 ? void 0 : _b.operationalExtent) ? 'Enquadramento restrito à extensão configurada.' : 'Limite do contrato ainda não validado. Enquadramento manual pelos pontos disponíveis.', " Pulsos representam o atendimento de todas as ocorr\u00EAncias da inspe\u00E7\u00E3o."] })] })] });
 }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts"
-/*!******************************************************************************************!*\
+/*!*******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/operational-policy.ts ***!
-  \******************************************************************************************/
+  \*******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5055,9 +5376,9 @@ function assignmentBlock(bundle, assigned, choices) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts"
-/*!************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts ***!
-  \************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5073,9 +5394,9 @@ const localFields = { "tipo_documento_g1": "tipo_g1", "tipo_documento_g2": "tipo
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts"
-/*!***************************************************************************!*\
+/*!****************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts ***!
-  \***************************************************************************/
+  \****************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5083,23 +5404,24 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   exportPdf: () => (/* binding */ exportPdf)
 /* harmony export */ });
-/* harmony import */ var _shared_occurrence_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./shared/occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
-/* harmony import */ var _finance__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./finance */ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts");
-/* harmony import */ var _score_memory__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./score-memory */ "./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx");
-/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
-/* harmony import */ var _predict_report__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./predict-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts");
-/* harmony import */ var pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! pdfmake/build/pdfmake.min */ "./node_modules/.pnpm/pdfmake@0.2.23/node_modules/pdfmake/build/pdfmake.min.js");
-/* harmony import */ var pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_5___default = /*#__PURE__*/__webpack_require__.n(pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_5__);
-/* harmony import */ var pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! pdfmake/build/vfs_fonts */ "./node_modules/.pnpm/pdfmake@0.2.23/node_modules/pdfmake/build/vfs_fonts.js");
-/* harmony import */ var pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_6__);
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _report_revision__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./report-revision */ "./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts");
-/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
-/* harmony import */ var _shared_inspection_report__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./shared/inspection-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts");
-/* harmony import */ var _shared_contract_report__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./shared/contract-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts");
-/* harmony import */ var _shared_reports__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./shared/reports */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
+/* harmony import */ var _finance__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./finance */ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts");
+/* harmony import */ var _score_memory__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./score-memory */ "./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx");
+/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _predict_report__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./predict-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts");
+/* harmony import */ var pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! pdfmake/build/pdfmake.min */ "./node_modules/.pnpm/pdfmake@0.2.23/node_modules/pdfmake/build/pdfmake.min.js");
+/* harmony import */ var pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_6___default = /*#__PURE__*/__webpack_require__.n(pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_6__);
+/* harmony import */ var pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! pdfmake/build/vfs_fonts */ "./node_modules/.pnpm/pdfmake@0.2.23/node_modules/pdfmake/build/vfs_fonts.js");
+/* harmony import */ var pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_7___default = /*#__PURE__*/__webpack_require__.n(pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_7__);
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _report_revision__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./report-revision */ "./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
+/* harmony import */ var _shared_inspection_report__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./shared/inspection-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts");
+/* harmony import */ var _shared_contract_report__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./shared/contract-report */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts");
+/* harmony import */ var _shared_reports__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./shared/reports */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -5124,16 +5446,17 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
+
 function exportPdf(bundle_1, filters_1, row_1) {
     return __awaiter(this, arguments, void 0, function* (bundle, filters, row, mode = 'contract') {
         var _a, _b, _c;
         const records = row ? [row, ...bundle.layers.flatMap(l => l.rows).filter(r => { var _a; return ((_a = r.parent) === null || _a === void 0 ? void 0 : _a.key) === row.key; })] : bundle.layers.flatMap(l => l.rows);
-        records.forEach(r => (0,_access__WEBPACK_IMPORTED_MODULE_9__.assertScoped)(bundle, r));
+        records.forEach(r => (0,_access__WEBPACK_IMPORTED_MODULE_10__.assertScoped)(bundle, r));
         const images = [];
         if (row) {
-            const index = yield (0,_shared_reports__WEBPACK_IMPORTED_MODULE_12__.attachmentIndex)(bundle, records);
+            const index = yield (0,_shared_reports__WEBPACK_IMPORTED_MODULE_13__.attachmentIndex)(bundle, records);
             for (const p of index) {
-                const bitmap = yield createImageBitmap(yield (0,_shared_reports__WEBPACK_IMPORTED_MODULE_12__.imageBlob)(p));
+                const bitmap = yield createImageBitmap(yield (0,_shared_reports__WEBPACK_IMPORTED_MODULE_13__.imageBlob)(p));
                 try {
                     const canvas = document.createElement('canvas');
                     const scale = Math.min(1, 1400 / Math.max(bitmap.width, bitmap.height));
@@ -5152,58 +5475,58 @@ function exportPdf(bundle_1, filters_1, row_1) {
                 }
             }
         }
-        const definition = row ? (0,_shared_inspection_report__WEBPACK_IMPORTED_MODULE_10__.inspectionDocument)(row, records.slice(1), filters, (r, f) => (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, f), { complete: true, layers: bundle.layers, emittedAt: Date.now() }, images) : (0,_shared_contract_report__WEBPACK_IMPORTED_MODULE_11__.contractDocument)(bundle, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), bundle.config, images);
+        const definition = row ? (0,_shared_inspection_report__WEBPACK_IMPORTED_MODULE_11__.inspectionDocument)(row, records.slice(1), filters, (r, f) => (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, f), { complete: true, layers: bundle.layers, emittedAt: Date.now() }, images) : (0,_shared_contract_report__WEBPACK_IMPORTED_MODULE_12__.contractDocument)(bundle, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), bundle.config, images);
         if (!row && mode === 'contract') {
-            const allFinancial = bundle.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows), financialRows = (0,_model__WEBPACK_IMPORTED_MODULE_14__.windowRows)(allFinancial, filters, 'occurrences'), financial = (0,_finance__WEBPACK_IMPORTED_MODULE_1__.accidentCosts)(financialRows, bundle.layers, bundle.config);
-            definition.content.push({ text: 'Custos de acidentes registrados', fontSize: 13, bold: true, margin: [0, 12, 0, 6] }, { text: (0,_finance__WEBPACK_IMPORTED_MODULE_1__.moneyBR)(financial.total) + ' · ' + financial.coverage, fontSize: 10 }, { text: financial.entries.map(e => (0,_model__WEBPACK_IMPORTED_MODULE_14__.presentationId)(e.row, 'occurrences', bundle.layers) + ': ' + (0,_finance__WEBPACK_IMPORTED_MODULE_1__.moneyBR)(e.value) + ' (' + e.field + ')').join('; '), fontSize: 9 });
-            definition.content.push(...(0,_report_revision__WEBPACK_IMPORTED_MODULE_8__.revisionReport)(bundle, filters));
+            const allFinancial = bundle.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows), financialRows = (0,_model__WEBPACK_IMPORTED_MODULE_15__.windowRows)(allFinancial, filters, 'occurrences'), financial = (0,_finance__WEBPACK_IMPORTED_MODULE_2__.accidentCosts)(financialRows, bundle.layers, bundle.config);
+            definition.content.push({ text: 'Custos de acidentes registrados', fontSize: 13, bold: true, margin: [0, 12, 0, 6] }, { text: (0,_finance__WEBPACK_IMPORTED_MODULE_2__.moneyBR)(financial.total) + ' · ' + financial.coverage, fontSize: 10 }, { text: financial.entries.map(e => (0,_model__WEBPACK_IMPORTED_MODULE_15__.presentationId)(e.row, 'occurrences', bundle.layers) + ': ' + (0,_finance__WEBPACK_IMPORTED_MODULE_2__.moneyBR)(e.value) + ' (' + (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.friendly)(e.field) + ')').join('; '), fontSize: 9 });
+            definition.content.push(...(0,_report_revision__WEBPACK_IMPORTED_MODULE_9__.revisionReport)(bundle, filters));
             const rows = (kind) => bundle.layers.filter(l => l.kind === kind).flatMap(l => l.rows);
-            const scores = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_3__.contractScores)(rows('contracts'), rows('documents'), rows('events'), rows('inspections'), rows('occurrences'), bundle.config);
-            definition.content.push(...(0,_score_memory__WEBPACK_IMPORTED_MODULE_2__.scoreMemoryReport)([...scores.values()].flatMap(s => s.months).filter(m => m.month === (filters.competence || filters.end.slice(0, 7)))));
+            const scores = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_4__.contractScores)(rows('contracts'), rows('documents'), rows('events'), rows('inspections'), rows('occurrences'), bundle.config);
+            definition.content.push(...(0,_score_memory__WEBPACK_IMPORTED_MODULE_3__.scoreMemoryReport)([...scores.values()].flatMap(s => s.months).filter(m => m.month === (filters.competence || filters.end.slice(0, 7)))));
         }
         if (!row)
-            definition.pageBreakBefore = (0,_predict_report__WEBPACK_IMPORTED_MODULE_4__.preserveReportPagination)(definition.pageBreakBefore);
+            definition.pageBreakBefore = (0,_predict_report__WEBPACK_IMPORTED_MODULE_5__.preserveReportPagination)(definition.pageBreakBefore);
         if (!row && mode !== 'contract') {
-            const all = bundle.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows).filter(_model__WEBPACK_IMPORTED_MODULE_14__.active);
-            const base = all.filter(r => (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r.parent, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r.parent, 'sst_inspecao_frente') === filters.front));
-            const records = (0,_model__WEBPACK_IMPORTED_MODULE_14__.windowRows)(base, filters, 'occurrences').filter(r => { var _a; return !filters.scope || filters.scope.includes((_a = r.parent) === null || _a === void 0 ? void 0 : _a.key); });
-            const at = bundle.loadedAt || Date.now(), id = (r) => (0,_model__WEBPACK_IMPORTED_MODULE_14__.presentationId)(r, 'occurrences', bundle.layers);
+            const all = bundle.layers.filter(l => l.kind === 'occurrences').flatMap(l => l.rows).filter(_model__WEBPACK_IMPORTED_MODULE_15__.active);
+            const base = all.filter(r => (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r.parent, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r.parent, 'sst_inspecao_frente') === filters.front));
+            const records = (0,_model__WEBPACK_IMPORTED_MODULE_15__.windowRows)(base, filters, 'occurrences').filter(r => { var _a; return !filters.scope || filters.scope.includes((_a = r.parent) === null || _a === void 0 ? void 0 : _a.key); });
+            const at = bundle.loadedAt || Date.now(), id = (r) => (0,_model__WEBPACK_IMPORTED_MODULE_15__.presentationId)(r, 'occurrences', bundle.layers);
             const title = { occurrences: 'Ocorrências', treatments: 'Tratativas', productivity: 'Produtividade' }[mode];
             const heading = (text) => ({ text, bold: true, fontSize: 12, color: '#22594b', margin: [0, 14, 0, 6] });
             const table = (cols, widths, rows) => rows.length ? { table: { headerRows: 1, widths, keepWithHeaderRows: 1, body: [cols.map(text => ({ text, bold: true, color: '#ffffff', fillColor: '#22594b' })), ...rows.map((row, i) => row.map(v => ({ text: String(v !== null && v !== void 0 ? v : '—'), fillColor: i % 2 ? '#f1f5f4' : null, margin: [0, 3, 0, 3] })))] }, fontSize: 9, layout: 'lightHorizontalLines' } : { text: 'Sem registros no recorte.' };
-            const d = (v) => v == null ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(v);
-            const resp = (r) => (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, 'sst_correcao_responsavel');
+            const d = (v) => v == null ? '—' : (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(v);
+            const resp = (r) => (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, 'sst_correcao_responsavel');
             const content = [{ text: 'FALCÃO SST   /   PC ' + bundle.config.contract.pc, color: '#537764', bold: true }, { text: title, fontSize: 22, bold: true, color: '#1f3b4d', margin: [0, 6, 0, 6] },
-                { text: 'Período operacional · ' + filters.start + ' a ' + filters.end + '   |   Consulta · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(at) },
-                { text: 'Frente · ' + (filters.front ? (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, ((_a = base[0]) === null || _a === void 0 ? void 0 : _a.parent) || ((_b = bundle.layers.find(l => l.kind === 'inspections')) === null || _b === void 0 ? void 0 : _b.rows.find(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r, 'sst_inspecao_frente') === filters.front)), 'sst_inspecao_frente') : 'Todas') + '   |   Técnico · ' + (filters.technician || 'Todos'), margin: [0, 4, 0, 8] }];
+                { text: 'Período operacional · ' + filters.start + ' a ' + filters.end + '   |   Consulta · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(at) },
+                { text: 'Frente · ' + (filters.front ? (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, ((_a = base[0]) === null || _a === void 0 ? void 0 : _a.parent) || ((_b = bundle.layers.find(l => l.kind === 'inspections')) === null || _b === void 0 ? void 0 : _b.rows.find(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r, 'sst_inspecao_frente') === filters.front)), 'sst_inspecao_frente') : 'Todas') + '   |   Técnico · ' + (filters.technician || 'Todos'), margin: [0, 4, 0, 8] }];
             if (mode === 'productivity') {
-                const p = (0,_model__WEBPACK_IMPORTED_MODULE_14__.productivity)(base, filters.start, filters.end, at), missing = base.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_14__.isConcluded)(r) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r, 'sst_correcao_em')) === null);
-                content.push({ text: 'Conclusões por data da correção. Saldo atual de todas as datas. Aplicam-se apenas frente e técnico.' }, heading('Produção e saldo'), { text: p.completed.length + ' conclusões datadas · ' + p.pending + ' em aberto · ' + p.workdays + ' dias úteis' }, { text: 'Média por dia útil · ' + (p.rate == null ? 'Indisponível' : p.rate.toLocaleString('pt-BR', { maximumFractionDigits: 2 })) + '   |   Previsão · ' + (p.eta ? (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.dateBR)(p.eta, false) : 'Indisponível') });
+                const p = (0,_model__WEBPACK_IMPORTED_MODULE_15__.productivity)(base, filters.start, filters.end, at), missing = base.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_15__.isConcluded)(r) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r, 'sst_correcao_em')) === null);
+                content.push({ text: 'Conclusões por data da correção. Saldo atual de todas as datas. Aplicam-se apenas frente e técnico.' }, heading('Produção e saldo'), { text: p.completed.length + ' conclusões datadas · ' + p.pending + ' em aberto · ' + p.workdays + ' dias úteis' }, { text: 'Média por dia útil · ' + (p.rate == null ? 'Indisponível' : p.rate.toLocaleString('pt-BR', { maximumFractionDigits: 2 })) + '   |   Previsão · ' + (p.eta ? (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.dateBR)(p.eta, false) : 'Indisponível') });
                 if (missing.length)
                     content.push({ text: 'Média e previsão bloqueadas por ' + missing.length + ' conclusão(ões) sem data de correção · ' + missing.map(id).join(', '), color: '#894314', bold: true, margin: [0, 6, 0, 4] });
                 content.push({ text: p.rule, fontSize: 9 }, heading('Conclusões com data no período'), { columns: [
-                        { width: '55%', stack: [table(['Responsável', 'Total'], ['*', 42], (0,_model__WEBPACK_IMPORTED_MODULE_14__.groupBy)(p.completed, 'sst_correcao_responsavel').map(g => [resp(g.rows[0]), g.value]))] },
-                        { width: '*', stack: [table(['Data', 'Total'], ['*', 42], (0,_model__WEBPACK_IMPORTED_MODULE_14__.byDay)(p.completed, 'sst_correcao_em').map(g => [g.label, g.value]))] }
+                        { width: '55%', stack: [table(['Responsável', 'Total'], ['*', 42], (0,_model__WEBPACK_IMPORTED_MODULE_15__.groupBy)(p.completed, 'sst_correcao_responsavel').map(g => [resp(g.rows[0]), g.value]))] },
+                        { width: '*', stack: [table(['Data', 'Total'], ['*', 42], (0,_model__WEBPACK_IMPORTED_MODULE_15__.byDay)(p.completed, 'sst_correcao_em').map(g => [g.label, g.value]))] }
                     ], columnGap: 18 });
             }
             else {
-                const done = records.filter(_model__WEBPACK_IMPORTED_MODULE_14__.isConcluded).length;
-                content.push({ text: 'Seleção pela data da ocorrência' + (filters.deadline ? ' · ' + _model__WEBPACK_IMPORTED_MODULE_14__.deadlineLabels[filters.deadline] : '') + (filters.scope ? ' · inspeções selecionadas' : ''), fontSize: 9 }, heading(records.length + ' ocorrências · ' + done + ' concluídas · ' + (records.length - done) + ' em aberto'));
+                const done = records.filter(_model__WEBPACK_IMPORTED_MODULE_15__.isConcluded).length;
+                content.push({ text: 'Seleção pela data da ocorrência' + (filters.deadline ? ' · ' + _model__WEBPACK_IMPORTED_MODULE_15__.deadlineLabels[filters.deadline] : '') + (filters.scope ? ' · inspeções selecionadas' : ''), fontSize: 9 }, heading(records.length + ' ocorrências · ' + done + ' concluídas · ' + (records.length - done) + ' em aberto'));
                 if (!records.length)
                     content.push({ text: 'Sem registros no recorte.' });
                 for (const r of records) {
-                    const due = (0,_model__WEBPACK_IMPORTED_MODULE_14__.occurrenceDeadline)(r, at), parent = r.parent, code = parent ? (0,_model__WEBPACK_IMPORTED_MODULE_14__.presentationId)(parent, 'inspections', bundle.layers) : 'Sem vínculo';
-                    const header = { text: id(r) + '   /   ' + code + '   ·   ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, 'tipo_ocorrencia') + '   ·   ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, 'sst_status'), bold: true, color: '#1f3b4d', margin: [0, 8, 0, 3] };
+                    const due = (0,_model__WEBPACK_IMPORTED_MODULE_15__.occurrenceDeadline)(r, at), parent = r.parent, code = parent ? (0,_model__WEBPACK_IMPORTED_MODULE_15__.presentationId)(parent, 'inspections', bundle.layers) : 'Sem vínculo';
+                    const header = { text: id(r) + '   /   ' + code + '   ·   ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, 'tipo_ocorrencia') + '   ·   ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, 'sst_status'), bold: true, color: '#1f3b4d', margin: [0, 8, 0, 3] };
                     const lines = mode === 'occurrences' ? [
-                        'Ocorrência · ' + d((0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.when)(r)) + '   |   Frente · ' + (parent ? (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, parent, 'sst_inspecao_frente') : '—'),
-                        'Grupo · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, 'sst_grupo') + '   |   Tipo · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_7__.rowLabel)(bundle, r, 'sst_tipo'),
+                        'Ocorrência · ' + d((0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.when)(r)) + '   |   Frente · ' + (parent ? (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, parent, 'sst_inspecao_frente') : '—'),
+                        'Grupo · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, 'sst_grupo') + '   |   Tipo · ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_8__.rowLabel)(bundle, r, 'sst_tipo'),
                         'Responsável · ' + resp(r) + '   |   Vencimento · ' + d(due.limit),
-                        'Descrição · ' + (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_0__.occurrenceSummary)(r)
+                        'Descrição · ' + (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.occurrenceSummary)(r)
                     ] :
-                        ['Responsável · ' + resp(r) + '   |   Conclusão · ' + d((0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r, 'sst_correcao_em')),
-                            'Vencimento · ' + d(due.limit) + '   |   ' + due.state,
-                            'Correção · ' + ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_13__.val)(r, 'sst_correcao_descricao') || 'Não informada')];
-                    const warning = (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_0__.completionWarning)(r);
+                        ['Responsável · ' + resp(r) + '   |   Conclusão · ' + d((0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r, 'sst_correcao_em')),
+                            'Vencimento · ' + d(due.limit) + '   |   ' + (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.durationText)(due.state),
+                            'Correção · ' + ((0,_shared_domain__WEBPACK_IMPORTED_MODULE_14__.val)(r, 'sst_correcao_descricao') || 'Não informada')];
+                    const warning = (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.completionWarning)(r);
                     if (warning)
                         lines.push(warning);
                     content.push({ unbreakable: lines.join('').length < 1000, stack: [header, ...lines.map(text => ({ text, margin: [0, 1, 0, 1] }))] });
@@ -5213,10 +5536,10 @@ function exportPdf(bundle_1, filters_1, row_1) {
         }
         const normalize = (node) => { if (typeof node === 'string') {
             const source = String(bundle.config.contract.sourceId || ''), visible = String(bundle.config.contract.pc);
-            let text = node.replace(/(?<![\w/])\b(\d{4})-(\d{2})-(\d{2})\b(?![\w/])/g, (_all, y, m, d) => d + '/' + m + '/' + y.slice(2));
+            let text = node.replace(/(?<![\w/])\b(\d{4})-(\d{2})-(\d{2})\b(?![\w/])/g, (_all, y, m, d) => d + '/' + m + '/' + y);
             if (/^\d+$/.test(source))
                 text = text.replace(new RegExp('PC\\s+' + source + '\\b', 'g'), 'PC ' + visible);
-            return text.replace(new RegExp('PC ' + visible + ' — PC ' + visible, 'g'), 'PC ' + visible).replace(/Relatório Executivo/g, 'Relatório Operacional').replace(/\b(\d{2}\/\d{2}\/)20(\d{2})\b/g, '$1$2').replace(/(\d{2}\/\d{2}\/\d{2}), (\d{2}:\d{2})/g, '$1 às $2');
+            return text.replace(new RegExp('PC ' + visible + ' — PC ' + visible, 'g'), 'PC ' + visible).replace(/Relatório Executivo/g, 'Relatório Operacional').replace(/(\d{2}\/\d{2}\/\d{4}), (\d{2}:\d{2})/g, '$1 às $2');
         } if (Array.isArray(node))
             return node.map(normalize); if (node && typeof node === 'object') {
             for (const key of Object.keys(node)) {
@@ -5227,7 +5550,7 @@ function exportPdf(bundle_1, filters_1, row_1) {
             }
         } return node; };
         normalize(definition);
-        const engine = pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_5__, fonts = pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_6__;
+        const engine = pdfmake_build_pdfmake_min__WEBPACK_IMPORTED_MODULE_6__, fonts = pdfmake_build_vfs_fonts__WEBPACK_IMPORTED_MODULE_7__;
         const pdf = engine.default || engine;
         const vfs = fonts.default || fonts;
         pdf.addVirtualFileSystem(((_c = vfs.pdfMake) === null || _c === void 0 ? void 0 : _c.vfs) || vfs);
@@ -5247,9 +5570,9 @@ function exportPdf(bundle_1, filters_1, row_1) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts"
-/*!**************************************************************************************!*\
+/*!***************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict-metric.ts ***!
-  \**************************************************************************************/
+  \***************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5325,9 +5648,9 @@ function displayMetric(ins, occ, asOf, config, observations = [], knownAt = asOf
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts"
-/*!**************************************************************************************!*\
+/*!***************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict-report.ts ***!
-  \**************************************************************************************/
+  \***************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5352,9 +5675,9 @@ const preserveReportPagination = (base) => (node, following, next, previous) => 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts"
-/*!*******************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/predict.ts ***!
-  \*******************************************************************************/
+  \********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5606,9 +5929,9 @@ function forecast(ins, occ, asOf, config = {}, horizonDays = 30) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts"
-/*!************************************************************************************!*\
+/*!*************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts ***!
-  \************************************************************************************/
+  \*************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5625,12 +5948,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   shortNames: () => (/* binding */ shortNames),
 /* harmony export */   timeBR: () => (/* binding */ timeBR)
 /* harmony export */ });
-/* harmony import */ var _official__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./official */ "./your-extensions/widgets/falcao-pc406/src/runtime/official.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _choice_labels__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./choice-labels */ "./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts");
-/* harmony import */ var _pc406_labels__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./pc406-labels */ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts");
-/* harmony import */ var _catalog__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./catalog */ "./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts");
-/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _official__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./official */ "./your-extensions/widgets/falcao-pc406/src/runtime/official.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _choice_labels__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./choice-labels */ "./your-extensions/widgets/falcao-pc406/src/runtime/choice-labels.ts");
+/* harmony import */ var _pc406_labels__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./pc406-labels */ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406-labels.ts");
+/* harmony import */ var _catalog__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./catalog */ "./your-extensions/widgets/falcao-pc406/src/runtime/catalog.ts");
+/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+
 
 
 
@@ -5641,21 +5966,21 @@ const TZ = 'America/Sao_Paulo';
 const shortNames = { adelson_luiz_de_junior: 'Adelson Jr.', carlos_henrique_de_fagundes: 'Carlos Henrique', edmilson_vicente_silva: 'Edmilson', eduardo_lincon_lima: 'Eduardo Lincon', jose_ivanildo_andrade_lima: 'José Ivanildo', josiel_francisco_silva: 'Josiel', luiz_henrique_da_caleo: 'Luiz Henrique', marcos_ferreira: 'Marcos', valesca_chaves: 'Valesca' };
 function dateBR(v, time = true) {
     if (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v))
-        return v.slice(8, 10) + '/' + v.slice(5, 7) + '/' + v.slice(2, 4);
-    const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)(v);
+        return v.slice(8, 10) + '/' + v.slice(5, 7) + '/' + v.slice(0, 4);
+    const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)(v);
     if (t === null)
         return 'Não informado';
-    const d = new Date(t), day = d.toLocaleDateString('pt-BR', { timeZone: TZ, day: '2-digit', month: '2-digit', year: '2-digit' });
+    const d = new Date(t), day = d.toLocaleDateString('pt-BR', { timeZone: TZ, day: '2-digit', month: '2-digit', year: 'numeric' });
     return day + (time ? ' às ' + d.toLocaleTimeString('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }) : '');
 }
 const monthBR = (v) => /^\d{4}-\d{2}$/.test(v) ? ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'][Number(v.slice(5)) - 1] + '/' + v.slice(2, 4) : 'Não informado';
 const chartLabel = (v) => /^\d{4}-\d{2}$/.test(v) ? monthBR(v) : /^\d{4}-\d{2}-\d{2}$/.test(v) ? dateBR(v, false) : v;
-const fieldAlias = (f) => ({ Creator: 'Criado por', CreationDate: 'Data de criação', Editor: 'Editado por', EditDate: 'Última edição' }[f.name] || f.alias || f.name);
+const fieldAlias = (f) => ({ Creator: 'Criado por', CreationDate: 'Data de criação', Editor: 'Editado por', EditDate: 'Última edição' }[f.name] || (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.titleFor)(f));
 function codeLabel(bundle, field, value, layerId, compact = false) {
     var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k;
     // Survey123 PC 406: sst_tratativas and sst_tecnicos_prov.
-    if (value === 'elvys_souza' && ['sst_correcao_responsavel', 'sst_inspecao_tecnico', 'responsavel_registro'].includes(field))
-        return compact ? 'Elvys Souza' : 'ELVYS SOUZA';
+    if ((0,_display_info__WEBPACK_IMPORTED_MODULE_0__.responsibleName)(value) && ['sst_correcao_responsavel', 'sst_inspecao_tecnico', 'responsavel_registro'].includes(field))
+        return 'Elvys Souza';
     if (value === null || value === undefined || value === '')
         return 'Não informado';
     if (compact && shortNames[String(value)] && ['sst_correcao_responsavel', 'sst_inspecao_tecnico', 'responsavel_registro'].includes(field))
@@ -5663,20 +5988,20 @@ function codeLabel(bundle, field, value, layerId, compact = false) {
     if (field === 'deadline')
         return { overdue: 'Vencidas', ontime: 'No prazo', unknown: 'Sem prazo válido' }[String(value)] || String(value);
     if (field === 'tipo_documento')
-        return ((_a = _pc406_labels__WEBPACK_IMPORTED_MODULE_3__.localChoices.tipo_g1) === null || _a === void 0 ? void 0 : _a[String(value)]) || ((_b = _pc406_labels__WEBPACK_IMPORTED_MODULE_3__.localChoices.tipo_g2) === null || _b === void 0 ? void 0 : _b[String(value)]) || String(value);
+        return ((_a = _pc406_labels__WEBPACK_IMPORTED_MODULE_4__.localChoices.tipo_g1) === null || _a === void 0 ? void 0 : _a[String(value)]) || ((_b = _pc406_labels__WEBPACK_IMPORTED_MODULE_4__.localChoices.tipo_g2) === null || _b === void 0 ? void 0 : _b[String(value)]) || String(value);
     if (['olhos_falcao', 'olhos_do_falcao'].includes(String(value)))
         return '🦅 Olhos do Falcão';
     const layer = (_c = bundle === null || bundle === void 0 ? void 0 : bundle.layers) === null || _c === void 0 ? void 0 : _c.find((l) => l.id === layerId), f = layer === null || layer === void 0 ? void 0 : layer.fields.find((f) => f.name.toLowerCase() === field.toLowerCase());
-    const subtypeField = (_d = layer === null || layer === void 0 ? void 0 : layer.metadata) === null || _d === void 0 ? void 0 : _d.typeIdField, subtype = (_f = (_e = layer === null || layer === void 0 ? void 0 : layer.metadata) === null || _e === void 0 ? void 0 : _e.types) === null || _f === void 0 ? void 0 : _f.find((t) => String(t.id) === String((bundle === null || bundle === void 0 ? void 0 : bundle._labelRow) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(bundle._labelRow, subtypeField)));
+    const subtypeField = (_d = layer === null || layer === void 0 ? void 0 : layer.metadata) === null || _d === void 0 ? void 0 : _d.typeIdField, subtype = (_f = (_e = layer === null || layer === void 0 ? void 0 : layer.metadata) === null || _e === void 0 ? void 0 : _e.types) === null || _f === void 0 ? void 0 : _f.find((t) => String(t.id) === String((bundle === null || bundle === void 0 ? void 0 : bundle._labelRow) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(bundle._labelRow, subtypeField)));
     const cv = (_j = (_h = (((_g = subtype === null || subtype === void 0 ? void 0 : subtype.domains) === null || _g === void 0 ? void 0 : _g[field]) || (f === null || f === void 0 ? void 0 : f.domain))) === null || _h === void 0 ? void 0 : _h.codedValues) === null || _j === void 0 ? void 0 : _j.find((x) => String(x.code) === String(value));
     if (cv)
         return cv.name;
-    const officialList = _official__WEBPACK_IMPORTED_MODULE_0__.official[{ tipo_documento_g1: 'tipo_g1', tipo_documento_g2: 'tipo_g2' }[field] || field];
-    const list = _pc406_labels__WEBPACK_IMPORTED_MODULE_3__.localChoices[_pc406_labels__WEBPACK_IMPORTED_MODULE_3__.localFields[field]] || _choice_labels__WEBPACK_IMPORTED_MODULE_2__.choiceLabels[_choice_labels__WEBPACK_IMPORTED_MODULE_2__.fieldLists[field]] || (officialList ? Object.fromEntries(officialList.map((x) => [x.code, x.label])) : undefined);
+    const officialList = _official__WEBPACK_IMPORTED_MODULE_1__.official[{ tipo_documento_g1: 'tipo_g1', tipo_documento_g2: 'tipo_g2' }[field] || field];
+    const list = _pc406_labels__WEBPACK_IMPORTED_MODULE_4__.localChoices[_pc406_labels__WEBPACK_IMPORTED_MODULE_4__.localFields[field]] || _choice_labels__WEBPACK_IMPORTED_MODULE_3__.choiceLabels[_choice_labels__WEBPACK_IMPORTED_MODULE_3__.fieldLists[field]] || (officialList ? Object.fromEntries(officialList.map((x) => [x.code, x.label])) : undefined);
     if (list === null || list === void 0 ? void 0 : list[String(value)])
         return list[String(value)];
-    if (field === 'sst_tipo' && _catalog__WEBPACK_IMPORTED_MODULE_4__.deviations[String(value)])
-        return _catalog__WEBPACK_IMPORTED_MODULE_4__.deviations[String(value)].label;
+    if (field === 'sst_tipo' && _catalog__WEBPACK_IMPORTED_MODULE_5__.deviations[String(value)])
+        return _catalog__WEBPACK_IMPORTED_MODULE_5__.deviations[String(value)].label;
     if (list && /g1|g2|documento|exposicao/.test(field))
         return String(value).split(/[,\s]+/).map(x => list[x] || 'Não cadastrado').join('; ');
     if (/^frente_[abc]$/.test(String(value)))
@@ -5689,7 +6014,7 @@ function codeLabel(bundle, field, value, layerId, compact = false) {
         // Derivar a posição do conjunto completo, sem depender dos filtros da tela.
         const ids = Array.from(new Set(((bundle === null || bundle === void 0 ? void 0 : bundle.layers) || [])
             .filter((l) => l.kind === 'inspections')
-            .flatMap((l) => (l.rows || []).map((r) => String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, field)))))).sort();
+            .flatMap((l) => (l.rows || []).map((r) => String((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, field)))))).sort();
         const pos = ids.indexOf(String(value));
         if (pos >= 0)
             return 'Não cadastrado · T' + String(pos + 1).padStart(2, '0');
@@ -5699,29 +6024,111 @@ function codeLabel(bundle, field, value, layerId, compact = false) {
     return String(value);
 }
 function timeBR(v) { if (typeof v === 'string' && /^\d{2}:\d{2}/.test(v))
-    return v.slice(0, 5); const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.ms)(v); return t === null ? 'Não informado' : new Date(t).toLocaleTimeString('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }); }
+    return v.slice(0, 5); const t = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.ms)(v); return t === null ? 'Não informado' : new Date(t).toLocaleTimeString('pt-BR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }); }
 function rowLabel(b, r, f) {
     if (!r)
         return 'Não informado';
+    if (['valor_homem_hora', 'custo_afastamento'].includes(f.toLowerCase()))
+        return (0,_display_info__WEBPACK_IMPORTED_MODULE_0__.monetary)(r, f);
     if (f === 'nota_analise_documental')
-        return decimal((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, f));
+        return decimal((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, f));
     if (f === 'nota_evento')
-        return decimal((0,_shared_scoring__WEBPACK_IMPORTED_MODULE_5__.eventPoints)(r));
+        return decimal((0,_shared_scoring__WEBPACK_IMPORTED_MODULE_6__.eventPoints)(r));
     if (f === 'sst_nota_final_inspecao')
-        return decimal((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, f));
+        return decimal((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, f));
     if (/^hora_/.test(f))
-        return timeBR((0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, f));
-    return codeLabel(Object.assign(Object.assign({}, b), { _labelRow: r }), f, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_1__.val)(r, f), r.layerId);
+        return timeBR((0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, f));
+    return codeLabel(Object.assign(Object.assign({}, b), { _labelRow: r }), f, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_2__.val)(r, f), r.layerId);
 }
 const decimal = (n) => n === null || n === undefined ? '—' : typeof n === 'number' ? n.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : String(n);
 
 
 /***/ },
 
+/***/ "./your-extensions/widgets/falcao-pc406/src/runtime/record-summary.tsx"
+/*!****************************************************************************************!*\
+  !*** ./your-extensions/widgets/falcao-pc406/src/runtime/record-summary.tsx ***!
+  \****************************************************************************************/
+(__unused_webpack_module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   Gallery: () => (/* binding */ Gallery),
+/* harmony export */   Summary: () => (/* binding */ Summary)
+/* harmony export */ });
+/* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
+/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! jimu-core */ "jimu-core");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _evidence__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./evidence */ "./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts");
+
+
+
+
+
+
+function Summary({ bundle, row, occurrence, onParent, compact = false }) {
+    const parent = occurrence ? row.parent : row;
+    const due = occurrence ? (0,_model__WEBPACK_IMPORTED_MODULE_3__.occurrenceDeadline)(row, Date.now()) : null;
+    const origin = parent ? (0,_model__WEBPACK_IMPORTED_MODULE_3__.presentationId)(parent, 'inspections', bundle === null || bundle === void 0 ? void 0 : bundle.layers) : 'Vínculo não identificado';
+    const fields = [
+        ...(occurrence ? [['Inspeção de origem', origin], ['Situação', (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.rowLabel)(bundle, row, 'sst_status')]] : []),
+        ['Frente de obra', (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.rowLabel)(bundle, parent, 'sst_inspecao_frente')],
+        ['Técnico SST', (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.rowLabel)(bundle, parent, 'sst_inspecao_tecnico')],
+        ...(due ? [
+            ['Responsável pela tratativa', (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.rowLabel)(bundle, row, 'sst_correcao_responsavel')],
+            ['Vencimento', (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.dateBR)(due.limit)], ['Prazo', (0,_display_info__WEBPACK_IMPORTED_MODULE_4__.durationText)(due.state)]
+        ] : [['Avaliação SST', (0,_display_info__WEBPACK_IMPORTED_MODULE_4__.assessment)(row)]])
+    ];
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-summary' + (compact ? ' fo-compact' : ''), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dl", { children: fields.map(([k, v]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dt", { children: k }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dd", { children: v })] }, k)) }), occurrence && parent && onParent && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { type: "button", onClick: () => onParent(parent), children: ["Abrir inspe\u00E7\u00E3o ", origin] })] });
+}
+function ImagePreview({ caption, url }) {
+    const dialog = jimu_core__WEBPACK_IMPORTED_MODULE_1__.React.useRef(null);
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { className: "fo-preview", type: "button", onClick: () => { var _a; return (_a = dialog.current) === null || _a === void 0 ? void 0 : _a.showModal(); }, "aria-label": 'Ampliar ' + caption, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { alt: caption, src: url }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: caption }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Ampliar imagem" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("dialog", { ref: dialog, "aria-label": caption, className: "fo-photo-view", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: caption }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { type: "button", onClick: () => { var _a; return (_a = dialog.current) === null || _a === void 0 ? void 0 : _a.close(); }, children: "Fechar imagem" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { alt: 'Ampliação · ' + caption, src: url })] })] });
+}
+function Gallery({ bundle, record }) {
+    const [state, setState] = jimu_core__WEBPACK_IMPORTED_MODULE_1__.React.useState(), [retry, again] = jimu_core__WEBPACK_IMPORTED_MODULE_1__.React.useState(0);
+    const layer = bundle.layers.find((l) => l.id === record.layerId);
+    const id = (0,_model__WEBPACK_IMPORTED_MODULE_3__.presentationId)(record, layer.kind, bundle.layers);
+    jimu_core__WEBPACK_IMPORTED_MODULE_1__.React.useEffect(() => {
+        let canceled = false, files = [];
+        const clear = () => files.forEach(f => URL.revokeObjectURL(f.url));
+        (0,_evidence__WEBPACK_IMPORTED_MODULE_5__.evidence)(bundle, record).then(items => {
+            files = items;
+            if (canceled)
+                clear();
+            else
+                setState({ record, bundle, items });
+        }).catch(() => { if (!canceled)
+            setState({ record, bundle, failed: true }); });
+        return () => { canceled = true; clear(); };
+    }, [record, bundle, retry]);
+    if ((state === null || state === void 0 ? void 0 : state.record) !== record || (state === null || state === void 0 ? void 0 : state.bundle) !== bundle)
+        return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { role: "status", children: ["Carregando evid\u00EAncias de ", id, "\u2026"] });
+    if (state.failed)
+        return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { role: "alert", children: ["N\u00E3o foi poss\u00EDvel carregar as evid\u00EAncias de ", id, ". ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setState(undefined); again(retry + 1); }, children: "Tentar novamente" })] });
+    if (!state.items.length)
+        return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Sem anexos dispon\u00EDveis para ", id, "."] });
+    const occ = layer.kind === 'occurrences';
+    const items = state.items.map((f) => (Object.assign(Object.assign({}, f), { title: (0,_display_info__WEBPACK_IMPORTED_MODULE_4__.photoTitle)(f, occ) })));
+    const corrected = (f) => f.title === 'Foto da correção';
+    const groups = occ ? [['Registro inicial', items.filter((f) => !corrected(f) && f.title === 'Foto da ocorrência')], ['Correção', items.filter(corrected)], ['Outros anexos', items.filter((f) => !corrected(f) && f.title !== 'Foto da ocorrência')]] : [['Anexos', items]];
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-gallery", children: groups.map(([name, files]) => files.length ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h4", { children: name }), files.map((p, i) => {
+                    const image = String(p.contentType).startsWith('image/');
+                    const caption = (image ? p.title : 'Documento') + ' · ' + id + ' · ' + (i + 1);
+                    return image ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(ImagePreview, { url: p.url, caption: caption }, p.id) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", { href: p.url, target: "_blank", rel: "noopener noreferrer", children: [caption, " \u00B7 Abrir documento \u2197"] }, p.id);
+                })] }, name) : null) });
+}
+
+
+/***/ },
+
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts"
-/*!***************************************************************************************!*\
+/*!****************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/report-revision.ts ***!
-  \***************************************************************************************/
+  \****************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5773,9 +6180,9 @@ function revisionReport(bundle, filters) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx"
-/*!********************************************************************************!*\
+/*!*********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx ***!
-  \********************************************************************************/
+  \*********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5801,9 +6208,9 @@ function RiskPanel({ bundle, inspections, occurrences, onDetails, updatedAt, com
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx"
-/*!*************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/score-memory.tsx ***!
-  \*************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5813,23 +6220,25 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */   scoreMemoryReport: () => (/* binding */ scoreMemoryReport)
 /* harmony export */ });
 /* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
-/* harmony import */ var _assessment_status__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./assessment-status */ "./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _assessment_status__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./assessment-status */ "./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
 
 
 
 
-function ScoreMemory({ months = [] }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { className: "fo-score-memory", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("summary", { children: "Mem\u00F3ria de c\u00E1lculo da pontua\u00E7\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [_shared_scoring__WEBPACK_IMPORTED_MODULE_3__.SCORE_VERSION, ". Compet\u00EAncia institucional independente do per\u00EDodo operacional."] }), months.map((m) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h3", { children: [(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.monthBR)(m.month), " ", m.memory.partial ? '· parcial, mês em andamento' : ''] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: (0,_assessment_status__WEBPACK_IMPORTED_MODULE_1__.assessmentStatus)(m).summary }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: m.memory.source }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Legal: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.legal), "/1.000 \u00B7 ", m.memory.docIntegrated ? 'média dos registros integrados elegíveis' : 'média dos registros documentais normais', ". Boas Pr\u00E1ticas: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.practices), "/300. Campo: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.field), "/1.000. Deflatores: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.penalty), ". Total: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.total), " \u00B7 Farol: ", (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_3__.scoreTraffic)(m.total), "."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [Object.entries(m.memory.states).map(([k, v]) => k + ': ' + v).join(' · '), ". Inspe\u00E7\u00F5es sem avalia\u00E7\u00E3o: ", (0,_assessment_status__WEBPACK_IMPORTED_MODULE_1__.assessmentStatus)(m).ids.join(', ') || 'nenhuma', "."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Confer\u00EAncia documental pelos totais: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.memory.documentary.percentage), "% de conformidade; ", (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.memory.documentary.points), " pontos proporcionais. A nota institucional usa o valor registrado, sem reescrever o servi\u00E7o."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-scroll", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("table", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("thead", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Componente" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Registro" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Data" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Valor" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Origem" })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("tbody", { children: [...m.memory.docEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Legal' }))), ...m.memory.categories.flatMap((g) => g.entries.map((r) => (Object.assign(Object.assign({}, r), { part: g.code })))), ...m.memory.fieldEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Campo' }))), ...m.memory.debitEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Deflator' })))].map((r) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: r.part }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: r.key }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.dateBR)(r.at) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(r.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: r.source })] }, r.part + r.key + r.source)) })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [m.memory.formula, ". ", m.memory.categories.map((g) => ({ dds: 'DDS', campanha_sst: 'Campanha SST', saude_mental: 'Saúde Mental' }[g.code] + ' (n=' + g.entries.length + '): ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(g.points) + '/100')).join(' · ')] }), m.missing.length > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: m.missing.join('; ') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: m.memory.notes.join(' ') })] }, m.month)), !months.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Sem registros eleg\u00EDveis na compet\u00EAncia." })] }); }
+
+function ScoreMemory({ months = [] }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { className: "fo-score-memory", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("summary", { children: "Mem\u00F3ria de c\u00E1lculo da pontua\u00E7\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [_shared_scoring__WEBPACK_IMPORTED_MODULE_4__.SCORE_VERSION, ". Compet\u00EAncia institucional independente do per\u00EDodo operacional."] }), months.map((m) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h3", { children: [(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.monthBR)(m.month), " ", m.memory.partial ? '· parcial, mês em andamento' : ''] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: (0,_assessment_status__WEBPACK_IMPORTED_MODULE_2__.assessmentStatus)(m).summary }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.friendly)(m.memory.source) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Legal: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.legal), "/1.000 \u00B7 ", m.memory.docIntegrated ? 'média dos registros integrados elegíveis' : 'média dos registros documentais normais', ". Boas Pr\u00E1ticas: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.practices), "/300. Campo: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.field), "/1.000. Deflatores: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.penalty), ". Total: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.total), " \u00B7 Farol: ", (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_4__.scoreTraffic)(m.total), "."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [Object.entries(m.memory.states).map(([k, v]) => k + ': ' + v).join(' · '), ". Inspe\u00E7\u00F5es sem avalia\u00E7\u00E3o: ", (0,_assessment_status__WEBPACK_IMPORTED_MODULE_2__.assessmentStatus)(m).ids.join(', ') || 'nenhuma', "."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Confer\u00EAncia documental pelos totais: ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.memory.documentary.percentage), "% de conformidade; ", (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.memory.documentary.points), " pontos proporcionais. A nota institucional usa o valor registrado, sem reescrever o servi\u00E7o."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-scroll", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("table", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("thead", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Componente" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Registro" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Data" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Valor" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Origem" })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("tbody", { children: [...m.memory.docEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Legal' }))), ...m.memory.categories.flatMap((g) => g.entries.map((r) => (Object.assign(Object.assign({}, r), { part: g.code })))), ...m.memory.fieldEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Campo' }))), ...m.memory.debitEntries.map((r) => (Object.assign(Object.assign({}, r), { part: 'Deflator' })))].map((r) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.friendly)(r.part) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: r.key }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.dateBR)(r.at) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(r.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.friendly)(r.source) })] }, r.part + r.key + r.source)) })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [m.memory.formula, ". ", m.memory.categories.map((g) => ({ dds: 'DDS', campanha_sst: 'Campanha SST', saude_mental: 'Saúde Mental' }[g.code] + ' (n=' + g.entries.length + '): ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(g.points) + '/100')).join(' · ')] }), m.missing.length > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: m.missing.join('; ') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: m.memory.notes.join(' ') })] }, m.month)), !months.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Sem registros eleg\u00EDveis na compet\u00EAncia." })] }); }
 function scoreMemoryReport(months) {
     return [{ text: 'Memória de cálculo da pontuação', fontSize: 13, bold: true, margin: [0, 12, 0, 6] }, ...months.flatMap(m => [
-            { text: (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.monthBR)(m.month) + (m.memory.partial ? ' · parcial' : ''), fontSize: 10, bold: true },
-            { text: `Legal ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.legal)}; eventos ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.practices)}; campo ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.field)}; deflatores ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.penalty)}; total ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(m.total)}; farol ${(0,_shared_scoring__WEBPACK_IMPORTED_MODULE_3__.scoreTraffic)(m.total)}.`, fontSize: 9 },
-            { text: (0,_assessment_status__WEBPACK_IMPORTED_MODULE_1__.assessmentStatus)(m).summary, fontSize: 9, bold: true },
+            { text: (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.monthBR)(m.month) + (m.memory.partial ? ' · parcial' : ''), fontSize: 10, bold: true },
+            { text: `Legal ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.legal)}; eventos ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.practices)}; campo ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.field)}; deflatores ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.penalty)}; total ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(m.total)}; farol ${(0,_shared_scoring__WEBPACK_IMPORTED_MODULE_4__.scoreTraffic)(m.total)}.`, fontSize: 9 },
+            { text: (0,_assessment_status__WEBPACK_IMPORTED_MODULE_2__.assessmentStatus)(m).summary, fontSize: 9, bold: true },
             { text: Object.entries(m.memory.states).map(([k, v]) => k + ': ' + v).join('; '), fontSize: 8 },
-            { text: m.memory.source + ' ' + m.memory.states.field + ' · ' + m.memory.stopped + ' paralisação(ões) × −200.', fontSize: 8 },
-            { text: m.memory.formula + '. ' + m.memory.categories.map((g) => ({ dds: 'DDS', campanha_sst: 'Campanha SST', saude_mental: 'Saúde Mental' }[g.code] + ' (n=' + g.entries.length + ') ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(g.points) + '/100')).join('; '), fontSize: 9 },
-            { text: [...m.memory.docEntries, ...m.memory.categories.flatMap((g) => g.entries.map((r) => (Object.assign(Object.assign({}, r), { source: g.code + ' · ' + r.source })))), ...m.memory.fieldEntries, ...m.memory.debitEntries].map((r) => `${r.key}: ${(0,_presentation__WEBPACK_IMPORTED_MODULE_2__.decimal)(r.value)} (${r.source})`).join('; '), fontSize: 8 },
+            { text: (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.friendly)(m.memory.source) + ' ' + m.memory.states.field + ' · ' + m.memory.stopped + ' paralisação(ões) × −200.', fontSize: 8 },
+            { text: m.memory.formula + '. ' + m.memory.categories.map((g) => ({ dds: 'DDS', campanha_sst: 'Campanha SST', saude_mental: 'Saúde Mental' }[g.code] + ' (n=' + g.entries.length + ') ' + (0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(g.points) + '/100')).join('; '), fontSize: 9 },
+            { text: [...m.memory.docEntries, ...m.memory.categories.flatMap((g) => g.entries.map((r) => (Object.assign(Object.assign({}, r), { source: g.code + ' · ' + r.source })))), ...m.memory.fieldEntries, ...m.memory.debitEntries].map((r) => `${r.key}: ${(0,_presentation__WEBPACK_IMPORTED_MODULE_3__.decimal)(r.value)} (${(0,_display_info__WEBPACK_IMPORTED_MODULE_1__.friendly)(r.source)})`).join('; '), fontSize: 8 },
             { text: m.missing.join('; ') || m.memory.notes.join(' '), fontSize: 8, margin: [0, 4, 0, 8] }
         ])];
 }
@@ -5838,9 +6247,9 @@ function scoreMemoryReport(months) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/assessment-access.ts"
-/*!************************************************************************************************!*\
+/*!*************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/assessment-access.ts ***!
-  \************************************************************************************************/
+  \*************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5865,9 +6274,9 @@ function assessmentAccess(owner, groups, configured, layers) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/compact-report.ts"
-/*!*********************************************************************************************!*\
+/*!**********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/compact-report.ts ***!
-  \*********************************************************************************************/
+  \**********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5875,12 +6284,14 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   inspectionDocument: () => (/* binding */ inspectionDocument)
 /* harmony export */ });
-/* harmony import */ var _occurrence_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _scoring__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
-/* harmony import */ var _domain__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _inspection_summary__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./inspection-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts");
-/* harmony import */ var _report_brand__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _occurrence_info__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _scoring__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _domain__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _inspection_summary__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./inspection-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts");
+/* harmony import */ var _report_brand__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
+
 
 
 
@@ -5890,7 +6301,7 @@ __webpack_require__.r(__webpack_exports__);
 const ink = '#1F3B4D', green = '#687B58', gray = '#777E77';
 const value = (v) => v === null || v === undefined ? '' : String(v);
 const num = (v) => v === null || v === undefined ? '—' : Number(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
-const date = _presentation__WEBPACK_IMPORTED_MODULE_1__.dateBR;
+const date = _presentation__WEBPACK_IMPORTED_MODULE_2__.dateBR;
 const line = (label, v) => ({ text: [{ text: label + ': ', bold: true }, value(v) || 'Não informado'], fontSize: 9, margin: [0, 0, 0, 4] });
 function split(v) { const out = []; let s = value(v); while (s.length > 700) {
     let cut = s.lastIndexOf(' ', 700);
@@ -5900,15 +6311,15 @@ function split(v) { const out = []; let s = value(v); while (s.length > 700) {
     s = s.slice(cut).trimStart();
 } if (s)
     out.push(s); return out; }
-const photo = (p, id, w, h) => ({ stack: [{ image: p.data, fit: [w, h], alignment: 'center' }, { text: `${p.kind} · ${id(p.record)}`, fontSize: 7, color: gray, margin: [0, 3, 0, 0] }], unbreakable: true });
+const photo = (p, id, w, h) => ({ stack: [{ image: p.data, fit: [w, h], alignment: 'center' }, { text: `${(0,_display_info__WEBPACK_IMPORTED_MODULE_0__.photoTitle)(p, !!(0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(p.record, 'tipo_ocorrencia'))} · ${id(p.record)}`, fontSize: 7, color: gray, margin: [0, 3, 0, 0] }], unbreakable: true });
 function photoRows(images, id) { const out = []; for (let i = 0; i < images.length; i += 2)
     out.push({ columns: images.slice(i, i + 2).map(p => (Object.assign({ width: 253 }, photo(p, id, 253, 115)))), columnGap: 15, unbreakable: true, margin: [0, 5, 0, 7] }); return out; }
 function inspectionDocument(row, children, filters, labels, context = {}, images = []) {
     var _a, _b;
-    const emitted = (_a = context.emittedAt) !== null && _a !== void 0 ? _a : Date.now(), a = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.attendance)(children, context.complete !== false), deadlines = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.managementDeadline)(children, context.complete !== false, emitted), calculated = (0,_scoring__WEBPACK_IMPORTED_MODULE_2__.inspectionPoints)(row, a.occurrences), score = Object.assign(Object.assign({}, (0,_domain__WEBPACK_IMPORTED_MODULE_3__.inspectionScore)(row, a.occurrences)), { final: calculated.points, penalty: calculated.penalty, difference: calculated.penalty }), sst = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.validSst)(row), code = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.presentationId)(row, 'inspections', context.layers || []);
-    const id = (r) => (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.presentationId)(r, r.layerId === row.layerId ? 'inspections' : 'occurrences', context.layers || []);
+    const emitted = (_a = context.emittedAt) !== null && _a !== void 0 ? _a : Date.now(), a = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.attendance)(children, context.complete !== false), deadlines = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.managementDeadline)(children, context.complete !== false, emitted), calculated = (0,_scoring__WEBPACK_IMPORTED_MODULE_3__.inspectionPoints)(row, a.occurrences), score = Object.assign(Object.assign({}, (0,_domain__WEBPACK_IMPORTED_MODULE_4__.inspectionScore)(row, a.occurrences)), { final: calculated.points, penalty: calculated.penalty, difference: calculated.penalty }), sst = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.validSst)(row), code = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.presentationId)(row, 'inspections', context.layers || []);
+    const id = (r) => (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.presentationId)(r, r.layerId === row.layerId ? 'inspections' : 'occurrences', context.layers || []);
     const unique = [...new Map(images.map(p => { var _a; return [`${p.record.layerId}:${p.record.oid}:${(_a = p.id) !== null && _a !== void 0 ? _a : p.name}`, p]; })).values()], own = unique.filter(p => p.record.layerId === row.layerId && p.record.oid === row.oid);
-    const info = [line('Contrato', `PC ${(0,_domain__WEBPACK_IMPORTED_MODULE_3__.pc)(row.contract)} · ${(0,_domain__WEBPACK_IMPORTED_MODULE_3__.contractName)(row.contract)}`), line('Frente', labels(row, 'sst_inspecao_frente')), line('Inspeção', date((0,_domain__WEBPACK_IMPORTED_MODULE_3__.when)(row))), line('Técnico SST', labels(row, 'sst_inspecao_tecnico')), ...((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(row, 'sst_inspecao_lider') !== null ? [line('Encarregado', labels(row, 'sst_inspecao_lider'))] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(row, 'sst_inspecao_gestor') !== null ? [line('Gestor', labels(row, 'sst_inspecao_gestor'))] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(row, 'sst_atividade_executada') !== null ? [line('Atividade', (0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(row, 'sst_atividade_executada'))] : [])];
+    const info = [line('Contrato', `PC ${(0,_domain__WEBPACK_IMPORTED_MODULE_4__.pc)(row.contract)} · ${(0,_domain__WEBPACK_IMPORTED_MODULE_4__.contractName)(row.contract)}`), line('Frente', labels(row, 'sst_inspecao_frente')), line('Inspeção', date((0,_domain__WEBPACK_IMPORTED_MODULE_4__.when)(row))), line('Técnico SST', labels(row, 'sst_inspecao_tecnico')), ...((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(row, 'sst_inspecao_lider') !== null ? [line('Encarregado', labels(row, 'sst_inspecao_lider'))] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(row, 'sst_inspecao_gestor') !== null ? [line('Gestor', labels(row, 'sst_inspecao_gestor'))] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(row, 'sst_atividade_executada') !== null ? [line('Atividade', (0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(row, 'sst_atividade_executada'))] : [])];
     const content = [{ columns: [{ text: 'RELATÓRIO DE INSPEÇÃO SST', fontSize: 13, bold: true }, { text: code, fontSize: code.length > 20 ? 8 : 11, bold: true, color: green, width: 160, alignment: 'right' }], margin: [0, 0, 0, 9] },
         { table: { widths: Array(6).fill('*'), body: [[['Atendimento', a.percentage === null ? '—' : num(a.percentage) + '%'], ['Ocorrências', num(a.total)], ['Concluídas', num(a.concluded)], ['Pendentes', num(a.pending)], ['Vencidas', num(deadlines.overdue)], ['Nota SST', sst === null ? 'Pendente' : num(sst) + '%']].map(([label, v]) => ({ stack: [{ text: label, fontSize: 7.5 }, { text: v, fontSize: 12, bold: true, color: green, margin: [0, 4, 0, 0] }], fillColor: '#D1E3C2', margin: [4, 6, 4, 6] }))] }, layout: 'noBorders', margin: [0, 0, 0, 6] },
         { canvas: [{ type: 'rect', x: 0, y: 0, w: 527, h: 4, color: '#EDEDED' }, ...(a.percentage === null ? [] : [{ type: 'rect', x: 0, y: 0, w: 527 * a.percentage / 100, h: 4, color: green }])], margin: [0, 0, 0, 5] },
@@ -5918,8 +6329,8 @@ function inspectionDocument(row, children, filters, labels, context = {}, images
         ...(score.final !== null || a.complete && score.penalty !== null ? [{ text: [...(score.final !== null ? [{ text: `Pontuação final publicada: ${num(score.final)}. `, bold: true }] : []), ...(a.complete && score.penalty !== null ? [{ text: `Penalidades: ${num(score.penalty)}. ` }] : [])], fontSize: 8, margin: [0, 0, 0, 6] }] : []),
         { text: !a.complete ? 'Dados insuficientes para apurar prazos.' : deadlines.unknown ? 'Prazos concedidos em dias; vencimentos aguardam confirmação da regra de contagem.' : deadlines.next ? `Prazo prioritário: ${id(deadlines.next.row)} · ${date(deadlines.next.limit)}. ${deadlines.confirmedOverdue || 0} ocorrência(s) em atraso.` : a.total === 0 ? 'Sem ocorrências. Atendimento de 100% por definição.' : 'Sem ocorrências pendentes.', fontSize: 8, color: gray, margin: [0, 0, 0, 8] }, ...photoRows(own.slice(1), id)];
     for (const o of a.occurrences) {
-        const d = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_4__.occurrenceDeadline)(o, emitted), ps = unique.filter(p => p.record.layerId === o.layerId && p.record.oid === o.oid).sort((x, y) => Number(x.keywords === 'sst_correcao_foto') - Number(y.keywords === 'sst_correcao_foto')), obs = split((0,_occurrence_info__WEBPACK_IMPORTED_MODULE_0__.occurrenceSummary)(o)), correction = split((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'sst_correcao_descricao'));
-        const body = [...((0,_occurrence_info__WEBPACK_IMPORTED_MODULE_0__.completionWarning)(o) ? [{ text: (0,_occurrence_info__WEBPACK_IMPORTED_MODULE_0__.completionWarning)(o), color: '#854600', fontSize: 9, bold: true, margin: [0, 0, 0, 4] }] : []), { text: `${value(labels(o, 'sst_grupo'))} · ${value(labels(o, 'sst_tipo'))}`, fontSize: 9, bold: true, margin: [0, 0, 0, 4] }, ...(obs.length ? [{ text: obs[0], fontSize: 9, margin: [0, 0, 0, 4] }] : []), { text: `Ocorrência: ${date((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'data_ocorreica', 'data_ocorrencia')) || 'Data não informada'} · Prazo: ${d.days === null ? 'não informado' : num(d.days) + (d.days === 1 ? ' dia' : ' dias')}${d.limit !== null ? ` · Limite: ${date(d.limit)} · ${d.state}` : ''}`, fontSize: 8, margin: [0, 0, 0, 4] }, ...(correction.length ? [{ text: [{ text: 'Correção: ', bold: true }, correction[0]], fontSize: 9, margin: [0, 0, 0, 4] }] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'sst_correcao_responsavel') !== null ? [{ text: `Responsável: ${value((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'sst_correcao_responsavel'))}${date((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'sst_correcao_em')) ? ' · ' + date((0,_domain__WEBPACK_IMPORTED_MODULE_3__.val)(o, 'sst_correcao_em')) : ''}`, fontSize: 8, margin: [0, 0, 0, 3] }] : [])];
+        const d = (0,_inspection_summary__WEBPACK_IMPORTED_MODULE_5__.occurrenceDeadline)(o, emitted), ps = unique.filter(p => p.record.layerId === o.layerId && p.record.oid === o.oid).sort((x, y) => Number(x.keywords === 'sst_correcao_foto') - Number(y.keywords === 'sst_correcao_foto')), obs = split((0,_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.occurrenceSummary)(o)), correction = split((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(o, 'sst_correcao_descricao'));
+        const body = [...((0,_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.completionWarning)(o) ? [{ text: (0,_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.completionWarning)(o), color: '#854600', fontSize: 9, bold: true, margin: [0, 0, 0, 4] }] : []), { text: `${value(labels(o, 'sst_grupo'))} · ${value(labels(o, 'sst_tipo'))}`, fontSize: 9, bold: true, margin: [0, 0, 0, 4] }, ...(obs.length ? [{ text: obs[0], fontSize: 9, margin: [0, 0, 0, 4] }] : []), { text: `Ocorrência: ${date((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(o, 'data_ocorreica', 'data_ocorrencia')) || 'Data não informada'} · Prazo: ${d.days === null ? 'não informado' : num(d.days) + (d.days === 1 ? ' dia' : ' dias')}${d.limit !== null ? ` · Limite: ${date(d.limit)} · ${d.state}` : ''}`, fontSize: 8, margin: [0, 0, 0, 4] }, ...(correction.length ? [{ text: [{ text: 'Correção: ', bold: true }, correction[0]], fontSize: 9, margin: [0, 0, 0, 4] }] : []), ...((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(o, 'sst_correcao_responsavel') !== null ? [{ text: `Responsável: ${value(labels(o, 'sst_correcao_responsavel'))}${date((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(o, 'sst_correcao_em')) ? ' · ' + date((0,_domain__WEBPACK_IMPORTED_MODULE_4__.val)(o, 'sst_correcao_em')) : ''}`, fontSize: 8, margin: [0, 0, 0, 3] }] : [])];
         content.push({ stack: [{ columns: [{ text: `${id(o)} · ${value(labels(o, 'tipo_ocorrencia'))}`, bold: true, fontSize: 10, color: green }, { text: value(labels(o, 'sst_status')) || 'Status não informado', bold: true, fontSize: 9, width: 120, alignment: 'right' }], margin: [0, 0, 0, 6] }, { columns: [{ width: '*', stack: body }, ...(ps.length === 1 ? [Object.assign({ width: 166 }, photo(ps[0], id, 166, 98))] : [])], columnGap: 12 }, ...(ps.length > 1 ? photoRows(ps.slice(0, 2), id) : [])], unbreakable: true, margin: [0, 7, 0, 6] });
         for (const [name, parts] of [['Observação', obs], ['Correção', correction]]) {
             for (const part of parts.slice(1))
@@ -5928,16 +6339,16 @@ function inspectionDocument(row, children, filters, labels, context = {}, images
         if (ps.length > 2)
             content.push(...photoRows(ps.slice(2), id));
     }
-    return { pageSize: 'A4', pageMargins: [34, 49, 34, 31], defaultStyle: { font: 'Roboto', fontSize: 9, color: ink }, header: () => ({ columns: [{ image: _report_brand__WEBPACK_IMPORTED_MODULE_5__.efficoLogo, fit: [84, 27] }, { width: '*', text: '' }, { image: _report_brand__WEBPACK_IMPORTED_MODULE_5__.falcaoLogo, fit: [27, 27], alignment: 'right' }], margin: [34, 10, 34, 0] }), footer: (page, total) => ({ columns: [{ text: `${code} · ${date(emitted)} · Falcão SST / EfficoGIS`, width: '*' }, { text: `${page} / ${total}`, width: 35, alignment: 'right' }], fontSize: 7, color: gray, margin: [34, 8, 34, 0] }), content };
+    return { pageSize: 'A4', pageMargins: [34, 49, 34, 31], defaultStyle: { font: 'Roboto', fontSize: 9, color: ink }, header: () => ({ columns: [{ image: _report_brand__WEBPACK_IMPORTED_MODULE_6__.efficoLogo, fit: [84, 27] }, { width: '*', text: '' }, { image: _report_brand__WEBPACK_IMPORTED_MODULE_6__.falcaoLogo, fit: [27, 27], alignment: 'right' }], margin: [34, 10, 34, 0] }), footer: (page, total) => ({ columns: [{ text: `${code} · ${date(emitted)} · Falcão SST / EfficoGIS`, width: '*' }, { text: `${page} / ${total}`, width: 35, alignment: 'right' }], fontSize: 7, color: gray, margin: [34, 8, 34, 0] }), content };
 }
 
 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts"
-/*!**********************************************************************************************!*\
+/*!***********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-report.ts ***!
-  \**********************************************************************************************/
+  \***********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6002,9 +6413,9 @@ function awardSection(s, bundle) { const award = s.recognition; return [{ text: 
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-summary.ts"
-/*!***********************************************************************************************!*\
+/*!************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/contract-summary.ts ***!
-  \***********************************************************************************************/
+  \************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6047,9 +6458,9 @@ function grouped(records, label) { const map = new Map(); for (const r of (0,_do
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/data.ts"
-/*!***********************************************************************************!*\
+/*!************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/data.ts ***!
-  \***********************************************************************************/
+  \************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6238,9 +6649,9 @@ function saveAssessment(bundle, row, value) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts"
-/*!*************************************************************************************!*\
+/*!**************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts ***!
-  \*************************************************************************************/
+  \**************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6370,9 +6781,9 @@ const deadlineText = (r) => { const t = due(r), days = number(val(r, 'sst_prazo_
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts"
-/*!************************************************************************************************!*\
+/*!*************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-report.ts ***!
-  \************************************************************************************************/
+  \*************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6387,9 +6798,9 @@ __webpack_require__.r(__webpack_exports__);
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts"
-/*!*************************************************************************************************!*\
+/*!**************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/inspection-summary.ts ***!
-  \*************************************************************************************************/
+  \**************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6454,9 +6865,9 @@ function managementDeadline(children, complete, asOf) { const a = attendance(chi
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management-report.ts"
-/*!************************************************************************************************!*\
+/*!*************************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/management-report.ts ***!
-  \************************************************************************************************/
+  \*************************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6505,9 +6916,9 @@ function managementDocument(bundle, f, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts"
-/*!*****************************************************************************************!*\
+/*!******************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts ***!
-  \*****************************************************************************************/
+  \******************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6592,9 +7003,9 @@ function componentGaps(score) { return [['Conformidade legal', 'legal', 1000], [
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts"
-/*!**********************************************************************************************!*\
+/*!***********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts ***!
-  \**********************************************************************************************/
+  \***********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6638,9 +7049,9 @@ function completionWarning(r) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-awards.ts"
-/*!********************************************************************************************!*\
+/*!*********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-awards.ts ***!
-  \********************************************************************************************/
+  \*********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6671,9 +7082,9 @@ function reportAwards(bundle, filters, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts"
-/*!*******************************************************************************************!*\
+/*!********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts ***!
-  \*******************************************************************************************/
+  \********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6690,9 +7101,9 @@ const falcaoLogo = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABOYAAATmCAYAAA
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-model.ts"
-/*!*******************************************************************************************!*\
+/*!********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-model.ts ***!
-  \*******************************************************************************************/
+  \********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6750,9 +7161,9 @@ function executiveDocument(contracts, inspections, occurrences, documents, event
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-source.ts"
-/*!********************************************************************************************!*\
+/*!*********************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-source.ts ***!
-  \********************************************************************************************/
+  \*********************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -6875,9 +7286,9 @@ function freshInspectionData(bundle, row) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts"
-/*!**************************************************************************************!*\
+/*!***************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/reports.ts ***!
-  \**************************************************************************************/
+  \***************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7001,9 +7412,9 @@ function exportExecutivePdf(bundle, filters, config) {
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts"
-/*!**************************************************************************************!*\
+/*!***************************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts ***!
-  \**************************************************************************************/
+  \***************************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7175,9 +7586,9 @@ function scoreTraffic(value, _config = {}) { return value === null ? 'Não avali
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts"
-/*!*********************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/simulator.ts ***!
-  \*********************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7197,9 +7608,9 @@ function simulate(stage) { const ins = []; const occ = []; if (stage === 'normal
 /***/ },
 
 /***/ "./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts"
-/*!*********************************************************************************!*\
+/*!**********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts ***!
-  \*********************************************************************************/
+  \**********************************************************************************/
 (__unused_webpack_module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -7611,43 +8022,45 @@ __webpack_require__.p = window.jimuConfig.baseUrl;
 // This entry needs to be wrapped in an IIFE because it needs to be in strict mode.
 (() => {
 "use strict";
-/*!*******************************************************************************!*\
+/*!********************************************************************************!*\
   !*** ./your-extensions/widgets/falcao-pc406/src/runtime/widget.tsx ***!
-  \*******************************************************************************/
+  \********************************************************************************/
 __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "default": () => (/* binding */ Widget)
 /* harmony export */ });
 /* harmony import */ var _emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @emotion/react/jsx-runtime */ "@emotion/react/jsx-runtime");
-/* harmony import */ var _shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./shared/occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
-/* harmony import */ var _assessment_status__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./assessment-status */ "./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts");
-/* harmony import */ var _financial_details__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./financial-details */ "./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx");
-/* harmony import */ var _monitor_data__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./monitor-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts");
-/* harmony import */ var _finance__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./finance */ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts");
-/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! jimu-core */ "jimu-core");
-/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
-/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
-/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
-/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
-/* harmony import */ var _shared_report_brand__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./shared/report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
-/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
-/* harmony import */ var _treatment__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./treatment */ "./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts");
-/* harmony import */ var _pdf__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./pdf */ "./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts");
-/* harmony import */ var _brand__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts");
-/* harmony import */ var _editors__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./editors */ "./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx");
-/* harmony import */ var _advanced_ui__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./advanced-ui */ "./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx");
-/* harmony import */ var _analytics__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./analytics */ "./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts");
-/* harmony import */ var _operational_map__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./operational-map */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx");
-/* harmony import */ var _monitoring__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./monitoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx");
-/* harmony import */ var _risk_ui__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./risk-ui */ "./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx");
-/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
-/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
-/* harmony import */ var _shared_management__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./shared/management */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts");
-/* harmony import */ var _evolution_css__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./evolution.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css");
-/* harmony import */ var _evidence__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./evidence */ "./your-extensions/widgets/falcao-pc406/src/runtime/evidence.ts");
-/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./style.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/style.css");
-/* harmony import */ var _revision_css__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./revision.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/revision.css");
-/* harmony import */ var _pc406_css__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./pc406.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css");
+/* harmony import */ var _display_info__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./display-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/display-info.ts");
+/* harmony import */ var _shared_occurrence_info__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./shared/occurrence-info */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/occurrence-info.ts");
+/* harmony import */ var _assessment_status__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./assessment-status */ "./your-extensions/widgets/falcao-pc406/src/runtime/assessment-status.ts");
+/* harmony import */ var _financial_details__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./financial-details */ "./your-extensions/widgets/falcao-pc406/src/runtime/financial-details.tsx");
+/* harmony import */ var _monitor_data__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./monitor-data */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitor-data.ts");
+/* harmony import */ var _finance__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./finance */ "./your-extensions/widgets/falcao-pc406/src/runtime/finance.ts");
+/* harmony import */ var jimu_core__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! jimu-core */ "jimu-core");
+/* harmony import */ var jimu_arcgis__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(/*! jimu-arcgis */ "jimu-arcgis");
+/* harmony import */ var _access__WEBPACK_IMPORTED_MODULE_9__ = __webpack_require__(/*! ./access */ "./your-extensions/widgets/falcao-pc406/src/runtime/access.ts");
+/* harmony import */ var _shared_domain__WEBPACK_IMPORTED_MODULE_10__ = __webpack_require__(/*! ./shared/domain */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/domain.ts");
+/* harmony import */ var _shared_scoring__WEBPACK_IMPORTED_MODULE_11__ = __webpack_require__(/*! ./shared/scoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/scoring.ts");
+/* harmony import */ var _shared_report_brand__WEBPACK_IMPORTED_MODULE_12__ = __webpack_require__(/*! ./shared/report-brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/report-brand.ts");
+/* harmony import */ var _model__WEBPACK_IMPORTED_MODULE_13__ = __webpack_require__(/*! ./model */ "./your-extensions/widgets/falcao-pc406/src/runtime/model.ts");
+/* harmony import */ var _treatment__WEBPACK_IMPORTED_MODULE_14__ = __webpack_require__(/*! ./treatment */ "./your-extensions/widgets/falcao-pc406/src/runtime/treatment.ts");
+/* harmony import */ var _pdf__WEBPACK_IMPORTED_MODULE_15__ = __webpack_require__(/*! ./pdf */ "./your-extensions/widgets/falcao-pc406/src/runtime/pdf.ts");
+/* harmony import */ var _brand__WEBPACK_IMPORTED_MODULE_16__ = __webpack_require__(/*! ./brand */ "./your-extensions/widgets/falcao-pc406/src/runtime/brand.ts");
+/* harmony import */ var _editors__WEBPACK_IMPORTED_MODULE_17__ = __webpack_require__(/*! ./editors */ "./your-extensions/widgets/falcao-pc406/src/runtime/editors.tsx");
+/* harmony import */ var _advanced_ui__WEBPACK_IMPORTED_MODULE_18__ = __webpack_require__(/*! ./advanced-ui */ "./your-extensions/widgets/falcao-pc406/src/runtime/advanced-ui.tsx");
+/* harmony import */ var _analytics__WEBPACK_IMPORTED_MODULE_19__ = __webpack_require__(/*! ./analytics */ "./your-extensions/widgets/falcao-pc406/src/runtime/analytics.ts");
+/* harmony import */ var _operational_map__WEBPACK_IMPORTED_MODULE_20__ = __webpack_require__(/*! ./operational-map */ "./your-extensions/widgets/falcao-pc406/src/runtime/operational-map.tsx");
+/* harmony import */ var _monitoring__WEBPACK_IMPORTED_MODULE_21__ = __webpack_require__(/*! ./monitoring */ "./your-extensions/widgets/falcao-pc406/src/runtime/monitoring.tsx");
+/* harmony import */ var _risk_ui__WEBPACK_IMPORTED_MODULE_22__ = __webpack_require__(/*! ./risk-ui */ "./your-extensions/widgets/falcao-pc406/src/runtime/risk-ui.tsx");
+/* harmony import */ var _critical__WEBPACK_IMPORTED_MODULE_23__ = __webpack_require__(/*! ./critical */ "./your-extensions/widgets/falcao-pc406/src/runtime/critical.ts");
+/* harmony import */ var _presentation__WEBPACK_IMPORTED_MODULE_24__ = __webpack_require__(/*! ./presentation */ "./your-extensions/widgets/falcao-pc406/src/runtime/presentation.ts");
+/* harmony import */ var _shared_management__WEBPACK_IMPORTED_MODULE_25__ = __webpack_require__(/*! ./shared/management */ "./your-extensions/widgets/falcao-pc406/src/runtime/shared/management.ts");
+/* harmony import */ var _evolution_css__WEBPACK_IMPORTED_MODULE_26__ = __webpack_require__(/*! ./evolution.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/evolution.css");
+/* harmony import */ var _record_summary__WEBPACK_IMPORTED_MODULE_27__ = __webpack_require__(/*! ./record-summary */ "./your-extensions/widgets/falcao-pc406/src/runtime/record-summary.tsx");
+/* harmony import */ var _detail_css__WEBPACK_IMPORTED_MODULE_28__ = __webpack_require__(/*! ./detail.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/detail.css");
+/* harmony import */ var _style_css__WEBPACK_IMPORTED_MODULE_29__ = __webpack_require__(/*! ./style.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/style.css");
+/* harmony import */ var _revision_css__WEBPACK_IMPORTED_MODULE_30__ = __webpack_require__(/*! ./revision.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/revision.css");
+/* harmony import */ var _pc406_css__WEBPACK_IMPORTED_MODULE_31__ = __webpack_require__(/*! ./pc406.css */ "./your-extensions/widgets/falcao-pc406/src/runtime/pc406.css");
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -7687,35 +8100,33 @@ var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _argume
 
 
 
+
+
 const pages = [['overview', 'Visão Geral', '⌂'], ['documents', 'Análise Documental', '▤'], ['events', 'Eventos Registrados', '▦'], ['inspections', 'Inspeções e Ocorrências', '☑'], ['indicators', 'Indicadores SST', '▥'], ['monitoring', 'Monitoramento', '◉']];
 const fmt = (v) => v === null || v === undefined ? '—' : typeof v === 'number' ? v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : String(v);
-const date = _presentation__WEBPACK_IMPORTED_MODULE_23__.dateBR;
+const date = _presentation__WEBPACK_IMPORTED_MODULE_24__.dateBR;
 const cleanContract = (v) => v.replace(/^PC\s*\d+\s*[-–—]\s*/i, '');
 const percent = (v) => v === null || v === undefined ? '—' : fmt(v) + '%';
-const label = (b, r, f) => (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.rowLabel)(b, r, f);
+const label = (b, r, f) => (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.rowLabel)(b, r, f);
 function Panel({ title, children, className = '' }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("section", { className: 'fo-panel ' + className, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h2", { children: title }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-body", children: children })] }); }
 function Empty({ children = 'Nenhum registro no período.' }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-empty", children: children }); }
 function Kpis({ items }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-kpis", children: items.map((x) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-kpi ' + (x.tone || ''), role: x.onClick ? "button" : undefined, tabIndex: x.onClick ? 0 : undefined, onClick: x.onClick, onKeyDown: e => { var _a; if (e.key === 'Enter')
             (_a = x.onClick) === null || _a === void 0 ? void 0 : _a.call(x); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: x.label }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: fmt(x.value) }), x.sub && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: x.sub })] }, x.label)) }); }
 function Badge({ value }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { className: 'fo-badge ' + (value === 'concluido' ? 'done' : value === 'pendente' ? 'pending' : ''), children: String(value || 'Não informado').replaceAll('_', ' ') }); }
-function Table({ rows, columns, onSelect }) { const [page, setPage] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(0), [search, setSearch] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''); const filtered = rows.filter((r) => columns.some((c) => { var _a; return typeof c.value(r) !== 'object' && String((_a = c.value(r)) !== null && _a !== void 0 ? _a : '').toLocaleLowerCase().includes(search.toLocaleLowerCase()); })); jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => setPage(0), [rows, search]); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-table-tools", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { "aria-label": "Pesquisar registros", placeholder: "Pesquisar registros\u2026", value: search, onChange: e => setSearch(e.target.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [filtered.length, " registros"] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-scroll", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("table", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("thead", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [columns.map((c) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { className: "fo-col-" + c.key, children: c.label }, c.key)), onSelect && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Ficha" })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("tbody", { children: filtered.slice(page * 15, page * 15 + 15).map((r) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [columns.map((c) => { var _a; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { className: "fo-col-" + c.key, children: (_a = c.value(r)) !== null && _a !== void 0 ? _a : '—' }, c.key); }), onSelect && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => onSelect(r), "aria-label": 'Consultar registro ' + r.oid, children: "Consultar" }) })] }, r.key)) })] }) }), !filtered.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, {}), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-pagination", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: !page, onClick: () => setPage(p => p - 1), children: "Anterior" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: ["P\u00E1gina ", page + 1, " de ", Math.max(1, Math.ceil(filtered.length / 15))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: (page + 1) * 15 >= filtered.length, onClick: () => setPage(p => p + 1), children: "Pr\u00F3xima" })] })] }); }
+function Table({ rows, columns, onSelect }) { const [page, setPage] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(0), [search, setSearch] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''); const filtered = rows.filter((r) => columns.some((c) => { var _a; return typeof c.value(r) !== 'object' && String((_a = c.value(r)) !== null && _a !== void 0 ? _a : '').toLocaleLowerCase().includes(search.toLocaleLowerCase()); })); jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => setPage(0), [rows, search]); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-table-tools", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { "aria-label": "Pesquisar registros", placeholder: "Pesquisar registros\u2026", value: search, onChange: e => setSearch(e.target.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [filtered.length, " registros"] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-scroll", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("table", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("thead", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [columns.map((c) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { className: "fo-col-" + c.key, children: c.label }, c.key)), onSelect && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("th", { children: "Ficha" })] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("tbody", { children: filtered.slice(page * 15, page * 15 + 15).map((r) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("tr", { children: [columns.map((c) => { var _a; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { className: "fo-col-" + c.key, children: (_a = c.value(r)) !== null && _a !== void 0 ? _a : '—' }, c.key); }), onSelect && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("td", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => onSelect(r), "aria-label": 'Consultar registro ' + r.oid, children: "Consultar" }) })] }, r.key)) })] }) }), !filtered.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, {}), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-pagination", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: !page, onClick: () => setPage(p => p - 1), children: "Anterior" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: ["P\u00E1gina ", page + 1, " de ", Math.max(1, Math.ceil(filtered.length / 15))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: (page + 1) * 15 >= filtered.length, onClick: () => setPage(p => p + 1), children: "Pr\u00F3xima" })] })] }); }
 function Bars({ data }) { const max = Math.max(1, ...data.map((d) => d.value)); return data.length ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-bars", children: data.map((d) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { title: d.fullLabel || d.label, children: d.displayLabel || d.label }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("i", { style: { width: Math.max(1, d.value / max * 100) + '%' } }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: fmt(d.value) })] }, d.label)) }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, {}); }
 function Line({ data }) { const valid = data.filter((d) => d.value !== null); if (!valid.length)
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Sem dados suficientes para exibir a evolu\u00E7\u00E3o." }); const max = Math.max(1, ...valid.map((d) => d.value)), min = Math.min(0, ...valid.map((d) => d.value)); const y = (v) => 120 - (v - min) / (max - min) * 95; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", { viewBox: "0 0 600 165", className: "fo-line", role: "img", "aria-label": "Evolu\u00E7\u00E3o no per\u00EDodo", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("line", { x1: "25", y1: "125", x2: "575", y2: "125", stroke: "#ddd" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("polyline", { fill: "none", stroke: "#687B58", strokeWidth: "3", points: valid.map((d, i) => `${35 + i * 520 / Math.max(1, valid.length - 1)},${y(d.value)}`).join(' ') }), valid.map((d, i) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("g", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("circle", { cx: 35 + i * 520 / Math.max(1, valid.length - 1), cy: y(d.value), r: "4", fill: "#687B58" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: 35 + i * 520 / Math.max(1, valid.length - 1), y: y(d.value) - 10, textAnchor: "middle", children: fmt(d.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: 35 + i * 520 / Math.max(1, valid.length - 1), y: "151", textAnchor: "middle", children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.chartLabel)(d.label) })] }, d.label))] }); }
-function Evidence({ bundle, record }) { const [items, setItems] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState([]), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''); jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { let cancel = false, urls = []; setItems([]); setError(''); (0,_access__WEBPACK_IMPORTED_MODULE_8__.assertScoped)(bundle, record); (0,_evidence__WEBPACK_IMPORTED_MODULE_26__.evidence)(bundle, record).then(ps => { urls = ps.map(p => p.url).filter(Boolean); if (cancel)
-    urls.forEach(u => URL.revokeObjectURL(u));
-else
-    setItems(ps); }).catch(e => !cancel && setError(e.message)); return () => { cancel = true; urls.forEach(u => URL.revokeObjectURL(u)); }; }, [record.key, bundle]); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "alert", children: error }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-photos", children: items.filter(p => p.url).map(p => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("a", { href: p.url, target: "_blank", rel: "noopener noreferrer", children: [String(p.contentType).startsWith('image/') ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { alt: p.name, src: p.url }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { className: "fo-file-icon", children: "PDF / documento" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [p.keywords === 'sst_correcao_foto' ? 'Foto da correção · ' : p.keywords === 'sst_foto_principal' ? 'Foto da inspeção · ' : '', p.name] })] }, p.id)) }), !items.length && !error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Sem anexos dispon\u00EDveis para este registro." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Fotos pertencem ao registro selecionado; a foto da inspe\u00E7\u00E3o n\u00E3o substitui a evid\u00EAncia da ocorr\u00EAncia." })] }); }
-function Map({ records, onSelect }) { const node = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useRef(null), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''); jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { let view, handle, cancel = false; (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_7__.loadArcGISJSAPIModules)(['esri/Map', 'esri/views/MapView', 'esri/layers/GraphicsLayer', 'esri/Graphic']).then((_a) => __awaiter(this, [_a], void 0, function* ([Map, MapView, GraphicsLayer, Graphic]) { if (cancel)
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Sem dados suficientes para exibir a evolu\u00E7\u00E3o." }); const max = Math.max(1, ...valid.map((d) => d.value)), min = Math.min(0, ...valid.map((d) => d.value)); const y = (v) => 120 - (v - min) / (max - min) * 95; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("svg", { viewBox: "0 0 600 165", className: "fo-line", role: "img", "aria-label": "Evolu\u00E7\u00E3o no per\u00EDodo", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("line", { x1: "25", y1: "125", x2: "575", y2: "125", stroke: "#ddd" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("polyline", { fill: "none", stroke: "#687B58", strokeWidth: "3", points: valid.map((d, i) => `${35 + i * 520 / Math.max(1, valid.length - 1)},${y(d.value)}`).join(' ') }), valid.map((d, i) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("g", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("circle", { cx: 35 + i * 520 / Math.max(1, valid.length - 1), cy: y(d.value), r: "4", fill: "#687B58" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: 35 + i * 520 / Math.max(1, valid.length - 1), y: y(d.value) - 10, textAnchor: "middle", children: fmt(d.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("text", { x: 35 + i * 520 / Math.max(1, valid.length - 1), y: "151", textAnchor: "middle", children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.chartLabel)(d.label) })] }, d.label))] }); }
+function Map({ records, onSelect }) { const node = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useRef(null), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''); jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { let view, handle, cancel = false; (0,jimu_arcgis__WEBPACK_IMPORTED_MODULE_8__.loadArcGISJSAPIModules)(['esri/Map', 'esri/views/MapView', 'esri/layers/GraphicsLayer', 'esri/Graphic']).then((_a) => __awaiter(this, [_a], void 0, function* ([Map, MapView, GraphicsLayer, Graphic]) { if (cancel)
     return; const valid = records.filter((r) => r.geometry); const layer = new GraphicsLayer({ graphics: valid.map((r) => new Graphic({ geometry: r.geometry, attributes: { key: r.key }, symbol: { type: 'simple-marker', color: '#687B58', size: 12, outline: { color: 'white', width: 2 } } })) }); view = new MapView({ container: node.current, map: new Map({ basemap: 'gray-vector', layers: [layer] }), center: [-46.63, -23.55], zoom: 9 }); yield view.when(); if (cancel) {
     view.destroy();
     return;
 } if (valid.length)
     yield view.goTo(layer.graphics).catch(() => { }); handle = view.on('click', (e) => __awaiter(this, void 0, void 0, function* () { const h = yield view.hitTest(e, { include: [layer] }), r = valid.find((r) => { var _a, _b, _c; return r.key === ((_c = (_b = (_a = h.results[0]) === null || _a === void 0 ? void 0 : _a.graphic) === null || _b === void 0 ? void 0 : _b.attributes) === null || _c === void 0 ? void 0 : _c.key); }); if (r)
     onSelect(r); })); })).catch(e => !cancel && setError(e.message)); return () => { cancel = true; handle === null || handle === void 0 ? void 0 : handle.remove(); view === null || view === void 0 ? void 0 : view.destroy(); }; }, [records]); return error ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: error }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { ref: node, className: "fo-map" }), !records.some((r) => r.geometry) && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Sem localiza\u00E7\u00E3o de inspe\u00E7\u00F5es dispon\u00EDvel." })] }); }
-function Correction({ bundle, row, onSaved }) { const baseline = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useRef(row); const reason = (0,_model__WEBPACK_IMPORTED_MODULE_12__.isConcluded)(row) ? 'Ocorrência já concluída. Consulte os dados registrados na ficha.' : (0,_treatment__WEBPACK_IMPORTED_MODULE_13__.treatmentCapability)(bundle, row), choices = (0,_treatment__WEBPACK_IMPORTED_MODULE_13__.responsibleChoices)(bundle.layers.find((l) => l.id === row.layerId), row); const [description, setDescription] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [responsible, setResponsible] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [at, setAt] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [file, setFile] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(null), [confirm, setConfirm] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(false), [busy, setBusy] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(false), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Registrar corre\u00E7\u00E3o e concluir", children: reason ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: reason }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("form", { onSubmit: (e) => __awaiter(this, void 0, void 0, function* () { e.preventDefault(); if (!file || !confirm)
+function Correction({ bundle, row, onSaved }) { const baseline = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useRef(row); const reason = (0,_model__WEBPACK_IMPORTED_MODULE_13__.isConcluded)(row) ? 'Ocorrência já concluída. Consulte os dados registrados na ficha.' : (0,_treatment__WEBPACK_IMPORTED_MODULE_14__.treatmentCapability)(bundle, row), choices = (0,_treatment__WEBPACK_IMPORTED_MODULE_14__.responsibleChoices)(bundle.layers.find((l) => l.id === row.layerId), row); const [description, setDescription] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [responsible, setResponsible] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [at, setAt] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [file, setFile] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(null), [confirm, setConfirm] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(false), [busy, setBusy] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(false), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Registrar corre\u00E7\u00E3o e concluir", children: reason ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: reason }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("form", { onSubmit: (e) => __awaiter(this, void 0, void 0, function* () { e.preventDefault(); if (!file || !confirm)
             return; setBusy(true); setError(''); try {
-            yield (0,_treatment__WEBPACK_IMPORTED_MODULE_13__.conclude)(bundle, baseline.current, { description, responsible, date: at, file });
+            yield (0,_treatment__WEBPACK_IMPORTED_MODULE_14__.conclude)(bundle, baseline.current, { description, responsible, date: at, file });
             yield onSaved();
         }
         catch (e) {
@@ -7724,21 +8135,21 @@ function Correction({ bundle, row, onSaved }) { const baseline = jimu_core__WEBP
         finally {
             setBusy(false);
         } }), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Corre\u00E7\u00E3o realizada", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("textarea", { required: true, maxLength: 2000, value: description, onChange: e => setDescription(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Respons\u00E1vel pela corre\u00E7\u00E3o", choices.length ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { required: true, value: responsible, onChange: e => setResponsible(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "", children: "Selecione" }), choices.map((c) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: String(c.code), children: c.name }, String(c.code)))] }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { required: true, value: responsible, onChange: e => setResponsible(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Data e hora da corre\u00E7\u00E3o", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { required: true, type: "datetime-local", value: at, onChange: e => setAt(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Fotografia da corre\u00E7\u00E3o", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { required: true, type: "file", accept: "image/jpeg,image/png,image/webp", onChange: e => { var _a; return setFile(((_a = e.target.files) === null || _a === void 0 ? void 0 : _a[0]) || null); } })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { className: "fo-confirm", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "checkbox", checked: confirm, onChange: e => setConfirm(e.target.checked) }), "Confirmo a corre\u00E7\u00E3o, a evid\u00EAncia e a conclus\u00E3o desta ocorr\u00EAncia."] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: "fo-primary", disabled: busy || !confirm, children: busy ? 'Aguardando confirmação do serviço…' : 'Confirmar conclusão' }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-error", role: "alert", children: error })] }) }); }
-function RecordDetail({ bundle, row, filters, onSelect, onSaved, onPdf, busyPdf, pdf, pdfError }) { const layer = bundle.layers.find((l) => l.id === row.layerId), isInspection = layer.kind === 'inspections', occ = (0,_model__WEBPACK_IMPORTED_MODULE_12__.children)(row, bundle.layers.flatMap((l) => l.rows)), a = (0,_model__WEBPACK_IMPORTED_MODULE_12__.attendance)(occ); const [tab, setTab] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('data'); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: (0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(row, layer.kind, bundle.layers), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-detail-heading", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h3", { children: ["PC ", bundle.config.contract.pc, " \u2014 ", cleanContract((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.contractName)(row.contract))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(row)) }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: busyPdf, onClick: () => onPdf(row), children: busyPdf ? 'Preparando PDF…' : 'PDF da inspeção' }), pdf && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("a", { className: "fo-download", href: pdf.url, download: pdf.name, children: "Baixar PDF da inspe\u00E7\u00E3o" }), pdfError && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "alert", className: "fo-error", children: pdfError })] })] }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Nota SST', value: (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, 'sst_nota_sst_inspecao') }, { label: 'Atendimento', value: percent(a.percentage) }, { label: 'Ocorrências', value: a.total }, { label: 'Concluídas', value: a.concluded }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { max: 100, value: a.percentage || 0, "aria-label": "Atendimento das ocorr\u00EAncias" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-tabs", children: [['data', 'Resumo'], ['history', 'Auditoria']].map(([code, title]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": tab === code, onClick: () => setTab(code), children: title }, code)) }), tab === 'data' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dl", { className: "fo-fields", children: layer.fields.filter((f) => !['objectid', 'globalid', 'parentglobalid', 'cid', 'n_cat', 'creator', 'editor', 'creationdate', 'editdate'].includes(f.name.toLowerCase()) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, f.name) !== null).map((f) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dt", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.fieldAlias)(f) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dd", { children: /date/i.test(f.type) ? date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, f.name)) : label(bundle, row, f.name) })] }, f.name)) }), tab === 'evidence' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Evidence, { bundle: bundle, record: row }), tab === 'history' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dl", { className: "fo-fields", children: ['Creator', 'CreationDate', 'Editor', 'EditDate'].filter(f => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, f) !== null).map(f => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dt", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.fieldAlias)({ name: f }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dd", { children: /Date/.test(f) ? date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, f)) : fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, f)) })] }, f)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Metadados de cria\u00E7\u00E3o e \u00FAltima edi\u00E7\u00E3o. N\u00E3o h\u00E1 trilha completa de altera\u00E7\u00F5es ou hist\u00F3rico de reportes publicado." })] }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Ocorr\u00EAncias vinculadas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(OccurrenceTable, { bundle: bundle, records: occ, onSelect: onSelect }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Evid\u00EAncias da inspe\u00E7\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Evidence, { bundle: bundle, record: row }), occ.map((o) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("summary", { children: [(0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(o, 'occurrences'), " \u2014 fotografias e corre\u00E7\u00E3o"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(o, 'sst_correcao_descricao')) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Evidence, { bundle: bundle, record: o })] }, o.key))] }), !isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Evid\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Evidence, { bundle: bundle, record: row })] }), layer.kind === 'occurrences' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Prazo e evid\u00EAncias da corre\u00E7\u00E3o", children: [(0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.completionWarning)(row) && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "note", className: "fo-notice", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.completionWarning)(row) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_model__WEBPACK_IMPORTED_MODULE_12__.occurrenceDeadline)(row, Date.now()).state, " \u00B7 Prazo concedido: ", fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, 'sst_prazo_dias')), " dia(s)"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Corre\u00E7\u00E3o: ", fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, 'sst_correcao_descricao'))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Respons\u00E1vel: ", label(bundle, row, 'sst_correcao_responsavel'), " \u00B7 ", date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(row, 'sst_correcao_em'))] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Correction, { bundle: bundle, row: row, onSaved: onSaved }, row.key)] })] }); }
-function OccurrenceTable({ bundle, records, onSelect }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: records, onSelect: onSelect, columns: [{ key: 'id', label: 'Ocorrência', value: (r) => (0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(r, 'occurrences', bundle.layers) }, { key: 'type', label: 'Tipo', value: (r) => label(bundle, r, 'tipo_ocorrencia') }, { key: 'group', label: 'Grupo', value: (r) => label(bundle, r, 'sst_grupo') }, { key: 'subtype', label: 'Tipo específico', value: _advanced_ui__WEBPACK_IMPORTED_MODULE_17__.deviationLabel }, { key: 'obs', label: 'Descrição', value: (r) => (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.occurrenceSummary)(r) }, { key: 'limit', label: 'Data-limite', value: (r) => date((0,_model__WEBPACK_IMPORTED_MODULE_12__.occurrenceDeadline)(r, Date.now()).limit) }, { key: 'due', label: 'Prazo', value: (r) => (0,_model__WEBPACK_IMPORTED_MODULE_12__.occurrenceDeadline)(r, Date.now()).state }, { key: 'status', label: 'Status', value: (r) => label(bundle, r, 'sst_status') }, { key: 'responsible', label: 'Responsável pela correção', value: (r) => label(bundle, r, 'sst_correcao_responsavel') }] }); }
+function RecordDetail({ bundle, row, filters, onSelect, onSaved, onPdf, busyPdf, pdf, pdfError }) { const layer = bundle.layers.find((l) => l.id === row.layerId), isInspection = layer.kind === 'inspections', occ = (0,_model__WEBPACK_IMPORTED_MODULE_13__.children)(row, bundle.layers.flatMap((l) => l.rows)), a = (0,_model__WEBPACK_IMPORTED_MODULE_13__.attendance)(occ); const [tab, setTab] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('data'); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: (0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(row, layer.kind, bundle.layers), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-detail-heading", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("h3", { children: ["PC ", bundle.config.contract.pc, " \u2014 ", cleanContract((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.contractName)(row.contract))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [isInspection ? 'Inspeção' : layer.kind === 'occurrences' ? 'Ocorrência' : 'Registro', " \u00B7 ", date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(row))] }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { disabled: busyPdf, onClick: () => onPdf(row), children: busyPdf ? 'Preparando PDF…' : 'PDF da inspeção' }), pdf && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("a", { className: "fo-download", href: pdf.url, download: pdf.name, children: "Baixar PDF da inspe\u00E7\u00E3o" }), pdfError && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "alert", className: "fo-error", children: pdfError })] })] }), (isInspection || layer.kind === "occurrences") && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_27__.Summary, { bundle: bundle, row: row, occurrence: !isInspection, onParent: onSelect }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Nota SST', value: (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.assessment)(row) === 'Pendente' ? 'Ainda não atribuída' : (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.assessment)(row) }, { label: 'Atendimento', value: percent(a.percentage) }, { label: 'Ocorrências', value: a.total }, { label: 'Concluídas', value: a.concluded }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { max: 100, value: a.percentage || 0, "aria-label": "Atendimento das ocorr\u00EAncias" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-tabs", children: [['data', 'Resumo'], ['history', 'Auditoria']].map(([code, title]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": tab === code, onClick: () => setTab(code), children: title }, code)) }), tab === 'data' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dl", { className: "fo-fields", children: layer.fields.filter((f) => !['objectid', 'globalid', 'parentglobalid', 'cid', 'n_cat', 'creator', 'editor', 'creationdate', 'editdate'].includes(f.name.toLowerCase()) && (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, f.name) !== null).map((f) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dt", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.fieldAlias)(f) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dd", { children: /date/i.test(f.type) ? date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, f.name)) : label(bundle, row, f.name) })] }, f.name)) }), tab === 'evidence' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_27__.Gallery, { bundle: bundle, record: row }), tab === 'history' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dl", { className: "fo-fields", children: ['Creator', 'CreationDate', 'Editor', 'EditDate'].filter(f => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, f) !== null).map(f => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dt", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.fieldAlias)({ name: f }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("dd", { children: /Date/.test(f) ? date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, f)) : fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, f)) })] }, f)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Metadados de cria\u00E7\u00E3o e \u00FAltima edi\u00E7\u00E3o. N\u00E3o h\u00E1 trilha completa de altera\u00E7\u00F5es ou hist\u00F3rico de reportes publicado." })] }), isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Ocorr\u00EAncias vinculadas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(OccurrenceTable, { bundle: bundle, records: occ, onSelect: onSelect }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Evid\u00EAncias da inspe\u00E7\u00E3o" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_27__.Gallery, { bundle: bundle, record: row }), occ.map((o) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("details", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("summary", { children: [(0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(o, 'occurrences'), " \u2014 fotografias e corre\u00E7\u00E3o"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(o, 'sst_correcao_descricao')) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_27__.Gallery, { bundle: bundle, record: o })] }, o.key))] }), !isInspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h3", { children: "Evid\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_record_summary__WEBPACK_IMPORTED_MODULE_27__.Gallery, { bundle: bundle, record: row })] }), layer.kind === 'occurrences' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Prazo e evid\u00EAncias da corre\u00E7\u00E3o", children: [(0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_2__.completionWarning)(row) && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { role: "note", className: "fo-notice", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_2__.completionWarning)(row) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [(0,_display_info__WEBPACK_IMPORTED_MODULE_1__.durationText)((0,_model__WEBPACK_IMPORTED_MODULE_13__.occurrenceDeadline)(row, Date.now()).state), " \u00B7 Prazo concedido: ", (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.days)((0,_model__WEBPACK_IMPORTED_MODULE_13__.occurrenceDeadline)(row, Date.now()).days)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Corre\u00E7\u00E3o: ", fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, 'sst_correcao_descricao'))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Respons\u00E1vel: ", label(bundle, row, 'sst_correcao_responsavel'), " \u00B7 Conclus\u00E3o: ", date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(row, 'sst_correcao_em'))] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Correction, { bundle: bundle, row: row, onSaved: onSaved }, row.key)] })] }); }
+function OccurrenceTable({ bundle, records, onSelect }) { return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: records, onSelect: onSelect, columns: [{ key: 'id', label: 'Ocorrência', value: (r) => (0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(r, 'occurrences', bundle.layers) }, { key: 'type', label: 'Tipo', value: (r) => label(bundle, r, 'tipo_ocorrencia') }, { key: 'group', label: 'Grupo', value: (r) => label(bundle, r, 'sst_grupo') }, { key: 'subtype', label: 'Tipo específico', value: _advanced_ui__WEBPACK_IMPORTED_MODULE_18__.deviationLabel }, { key: 'obs', label: 'Descrição', value: (r) => (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_2__.occurrenceSummary)(r) }, { key: 'limit', label: 'Data-limite', value: (r) => date((0,_model__WEBPACK_IMPORTED_MODULE_13__.occurrenceDeadline)(r, Date.now()).limit) }, { key: 'due', label: 'Prazo', value: (r) => (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.durationText)((0,_model__WEBPACK_IMPORTED_MODULE_13__.occurrenceDeadline)(r, Date.now()).state) }, { key: 'status', label: 'Status', value: (r) => label(bundle, r, 'sst_status') }, { key: 'responsible', label: 'Responsável pela correção', value: (r) => label(bundle, r, 'sst_correcao_responsavel') }] }); }
 function Widget(props) {
     var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l;
     const cfg = props.config;
     const key = 'falcao-operacional:PC' + cfg.contract.pc;
-    const [tab, setTab] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(cfg.page || 'overview');
-    const [filters, setFilters] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(() => { try {
-        const restored = Object.assign(Object.assign(Object.assign({}, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.emptyFilters)()), JSON.parse(sessionStorage.getItem(key) || '{}')), { pc: '', technician: '', front: '' });
-        return restored.start && restored.end && restored.start > restored.end ? (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.emptyFilters)() : restored;
+    const [tab, setTab] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(cfg.page || 'overview');
+    const [filters, setFilters] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(() => { try {
+        const restored = Object.assign(Object.assign(Object.assign({}, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.emptyFilters)()), JSON.parse(sessionStorage.getItem(key) || '{}')), { pc: '', technician: '', front: '' });
+        return restored.start && restored.end && restored.start > restored.end ? (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.emptyFilters)() : restored;
     }
     catch (_a) {
-        return (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.emptyFilters)();
+        return (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.emptyFilters)();
     } });
-    const [invalidDates, setInvalidDates] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(null);
+    const [invalidDates, setInvalidDates] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(null);
     const displayedDates = invalidDates || filters;
     const changeDate = (field, value) => {
         const dates = { start: displayedDates.start, end: displayedDates.end, [field]: value };
@@ -7753,16 +8164,16 @@ function Widget(props) {
         setInvalidDates(null);
         setFilters(Object.assign(Object.assign({}, filters), dates));
     };
-    const [bundle, setBundle] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(), [loading, setLoading] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(false), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [selected, setSelected] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(), [search, setSearch] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [quick, setQuick] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('all'), [listMode, setListMode] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('inspections'), [pdf, setPdf] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(), [busyPdf, setBusyPdf] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(false);
-    const [focusRecords, setFocusRecords] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(null);
-    const session = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useRef(0);
-    const [reportMode, setReportMode] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('contract');
-    const [focusPage, setFocusPage] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('');
-    const [noteFilter, setNoteFilter] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('all'), [noteMin, setNoteMin] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [noteMax, setNoteMax] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState(''), [criticalFilter, setCriticalFilter] = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useState('all');
+    const [bundle, setBundle] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(), [loading, setLoading] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(false), [error, setError] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [selected, setSelected] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(), [search, setSearch] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [quick, setQuick] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('all'), [listMode, setListMode] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('inspections'), [pdf, setPdf] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(), [busyPdf, setBusyPdf] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(false);
+    const [focusRecords, setFocusRecords] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(null);
+    const session = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useRef(0);
+    const [reportMode, setReportMode] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('contract');
+    const [focusPage, setFocusPage] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('');
+    const [noteFilter, setNoteFilter] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('all'), [noteMin, setNoteMin] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [noteMax, setNoteMax] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState(''), [criticalFilter, setCriticalFilter] = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useState('all');
     const refresh = () => __awaiter(this, void 0, void 0, function* () { generation.current++; const selectedKey = selected === null || selected === void 0 ? void 0 : selected.key; const seq = ++session.current; setLoading(true); setError(''); if (!selectedKey)
         setSelected(undefined); if (pdf)
         URL.revokeObjectURL(pdf.url); setPdf(undefined); try {
-        const result = yield (0,_access__WEBPACK_IMPORTED_MODULE_8__.loadOperational)(cfg);
+        const result = yield (0,_access__WEBPACK_IMPORTED_MODULE_9__.loadOperational)(cfg);
         if (seq === session.current) {
             setBundle(result);
             if (selectedKey)
@@ -7779,18 +8190,18 @@ function Widget(props) {
         if (seq === session.current)
             setLoading(false);
     } });
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { refresh(); return () => { session.current++; }; }, [cfg.contract.pc, (_a = cfg.security) === null || _a === void 0 ? void 0 : _a.scopedItemId]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { try {
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { refresh(); return () => { session.current++; }; }, [cfg.contract.pc, (_a = cfg.security) === null || _a === void 0 ? void 0 : _a.scopedItemId]);
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { try {
         sessionStorage.setItem(key, JSON.stringify(filters));
     }
     catch (_a) { } }, [filters]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { setTab(cfg.page || 'overview'); }, [cfg.page]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => () => { if (pdf)
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { setTab(cfg.page || 'overview'); }, [cfg.page]);
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => () => { if (pdf)
         URL.revokeObjectURL(pdf.url); }, [pdf]);
-    const poller = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useRef(new _monitor_data__WEBPACK_IMPORTED_MODULE_4__.MonitorData());
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { if (!bundle)
+    const poller = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useRef(new _monitor_data__WEBPACK_IMPORTED_MODULE_5__.MonitorData());
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { if (!bundle)
         return; poller.current.bundle = bundle; poller.current.lastFull = bundle.loadedAt || Date.now(); poller.current.watermark = bundle.loadedAt || Date.now(); }, [bundle]);
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useEffect(() => { let active = true; const timer = setInterval(() => __awaiter(this, void 0, void 0, function* () { if (document.visibilityState === 'hidden' || loading || poller.current.busy || !poller.current.bundle)
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useEffect(() => { let active = true; const timer = setInterval(() => __awaiter(this, void 0, void 0, function* () { if (document.visibilityState === 'hidden' || loading || poller.current.busy || !poller.current.bundle)
         return; try {
         const b = yield poller.current.poll(cfg);
         if (active) {
@@ -7805,17 +8216,17 @@ function Widget(props) {
         if (active)
             setError('Atualização automática indisponível: ' + e.message);
     } }), 60000); return () => { active = false; clearInterval(timer); }; }, [cfg.contract.pc, loading]);
-    const all = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useMemo(() => (bundle === null || bundle === void 0 ? void 0 : bundle.layers.flatMap(l => l.rows)) || [], [bundle]);
+    const all = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useMemo(() => (bundle === null || bundle === void 0 ? void 0 : bundle.layers.flatMap(l => l.rows)) || [], [bundle]);
     const kind = (k) => all.filter(r => { var _a; return ((_a = bundle === null || bundle === void 0 ? void 0 : bundle.layers.find(l => l.id === r.layerId)) === null || _a === void 0 ? void 0 : _a.kind) === k; });
     const allIns = kind('inspections'), allOcc = kind('occurrences'), allDoc = kind('documents'), allEvt = kind('events'), contracts = kind('contracts');
-    const inspections = (0,_model__WEBPACK_IMPORTED_MODULE_12__.windowRows)(allIns, filters, 'inspections'), occurrences = (0,_model__WEBPACK_IMPORTED_MODULE_12__.windowRows)(allOcc.filter(_model__WEBPACK_IMPORTED_MODULE_12__.active), Object.assign(Object.assign({}, filters), { asOf: bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt }), 'occurrences'), documents = (0,_model__WEBPACK_IMPORTED_MODULE_12__.windowRows)(allDoc, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), 'documents'), events = (0,_model__WEBPACK_IMPORTED_MODULE_12__.windowRows)(allEvt, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), 'events');
-    const summary = (0,_model__WEBPACK_IMPORTED_MODULE_12__.operationalSummary)(inspections, occurrences, Date.now(), allOcc), prod = (0,_model__WEBPACK_IMPORTED_MODULE_12__.productivity)(allOcc.filter(r => (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r.parent, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r.parent, 'sst_inspecao_frente') === filters.front)), filters.start, filters.end), safety = (0,_model__WEBPACK_IMPORTED_MODULE_12__.observedSafety)(allOcc, Math.min((bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt) || Date.now(), Date.parse(filters.end + 'T23:59:59-03:00')));
+    const inspections = (0,_model__WEBPACK_IMPORTED_MODULE_13__.windowRows)(allIns, filters, 'inspections'), occurrences = (0,_model__WEBPACK_IMPORTED_MODULE_13__.windowRows)(allOcc.filter(_model__WEBPACK_IMPORTED_MODULE_13__.active), Object.assign(Object.assign({}, filters), { asOf: bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt }), 'occurrences'), documents = (0,_model__WEBPACK_IMPORTED_MODULE_13__.windowRows)(allDoc, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), 'documents'), events = (0,_model__WEBPACK_IMPORTED_MODULE_13__.windowRows)(allEvt, Object.assign(Object.assign({}, filters), { technician: '', front: '' }), 'events');
+    const summary = (0,_model__WEBPACK_IMPORTED_MODULE_13__.operationalSummary)(inspections, occurrences, Date.now(), allOcc), prod = (0,_model__WEBPACK_IMPORTED_MODULE_13__.productivity)(allOcc.filter(r => (!filters.technician || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r.parent, 'sst_inspecao_tecnico') === filters.technician) && (!filters.front || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r.parent, 'sst_inspecao_frente') === filters.front)), filters.start, filters.end), safety = (0,_model__WEBPACK_IMPORTED_MODULE_13__.observedSafety)(allOcc, Math.min((bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt) || Date.now(), Date.parse(filters.end + 'T23:59:59-03:00')));
     const availability = Object.fromEntries(['documents', 'events', 'inspections', 'occurrences'].map(k => [k, !!(bundle === null || bundle === void 0 ? void 0 : bundle.layers.some(l => l.kind === k))]));
-    const scores = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_10__.contractScores)(contracts, allDoc, allEvt, allIns, allOcc, Object.assign(Object.assign({}, cfg), { scoreAsOf: (_b = bundle === null || bundle === void 0 ? void 0 : bundle.config) === null || _b === void 0 ? void 0 : _b.scoreAsOf, sourceAvailability: availability })), contractScore = contracts[0] ? scores.get(contracts[0].key) : undefined, competences = (contractScore === null || contractScore === void 0 ? void 0 : contractScore.months.map(m => m.month)) || [], competence = filters.competence && competences.includes(filters.competence) ? filters.competence : competences.at(-1) || '', institutionalFilters = Object.assign(Object.assign({}, filters), { competence }), month = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_10__.monthFor)(contractScore, competence), cost = (0,_finance__WEBPACK_IMPORTED_MODULE_5__.accidentCosts)(occurrences, (bundle === null || bundle === void 0 ? void 0 : bundle.layers) || [], cfg);
-    const options = (rows, field) => [...new Set(rows.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, field)).filter(v => v !== null))].sort();
+    const scores = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_11__.contractScores)(contracts, allDoc, allEvt, allIns, allOcc, Object.assign(Object.assign({}, cfg), { scoreAsOf: (_b = bundle === null || bundle === void 0 ? void 0 : bundle.config) === null || _b === void 0 ? void 0 : _b.scoreAsOf, sourceAvailability: availability })), contractScore = contracts[0] ? scores.get(contracts[0].key) : undefined, competences = (contractScore === null || contractScore === void 0 ? void 0 : contractScore.months.map(m => m.month)) || [], competence = filters.competence && competences.includes(filters.competence) ? filters.competence : competences.at(-1) || '', institutionalFilters = Object.assign(Object.assign({}, filters), { competence }), month = (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_11__.monthFor)(contractScore, competence), cost = (0,_finance__WEBPACK_IMPORTED_MODULE_6__.accidentCosts)(occurrences, (bundle === null || bundle === void 0 ? void 0 : bundle.layers) || [], cfg);
+    const options = (rows, field) => [...new Set(rows.map(r => field === "sst_correcao_responsavel" ? (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.personKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, field)) : (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, field)).filter(v => v !== null))].sort();
     const pdfContext = JSON.stringify([cfg.contract.pc, tab, reportMode, selected === null || selected === void 0 ? void 0 : selected.key, filters, invalidDates, competence, listMode, quick, search, noteFilter, noteMin, noteMax, criticalFilter]);
-    const generation = jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useRef(0);
-    jimu_core__WEBPACK_IMPORTED_MODULE_6__.React.useLayoutEffect(() => {
+    const generation = jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useRef(0);
+    jimu_core__WEBPACK_IMPORTED_MODULE_7__.React.useLayoutEffect(() => {
         setPdf(undefined);
         return () => { generation.current++; };
     }, [pdfContext]);
@@ -7827,14 +8238,14 @@ function Widget(props) {
     const makePdf = (r) => __awaiter(this, void 0, void 0, function* () { var _a, _b; if (!bundle || busyPdf || invalidDates || loading)
         return; const ticket = ++generation.current; setBusyPdf(true); setError(''); if (pdf)
         URL.revokeObjectURL(pdf.url); setPdf(undefined); try {
-        const current = yield (0,_access__WEBPACK_IMPORTED_MODULE_8__.loadOperational)(cfg);
+        const current = yield (0,_access__WEBPACK_IMPORTED_MODULE_9__.loadOperational)(cfg);
         const currentRow = r ? current.layers.flatMap(l => l.rows).find(x => x.key === r.key) : undefined;
         if (ticket !== generation.current)
             return;
         if (r && !currentRow)
             throw Error('Inspeção não retornada na releitura.');
         const f = Object.assign(Object.assign({}, filters), { asOf: current.loadedAt, scope: tab === 'inspections' && parentFiltered ? [...visibleParents] : undefined, pc: ((_b = (_a = current.layers.find(l => l.kind === 'contracts')) === null || _a === void 0 ? void 0 : _a.rows[0]) === null || _b === void 0 ? void 0 : _b.key) || '' });
-        const result = yield (0,_pdf__WEBPACK_IMPORTED_MODULE_14__.exportPdf)(current, Object.assign(Object.assign({}, f), { competence }), currentRow, reportMode);
+        const result = yield (0,_pdf__WEBPACK_IMPORTED_MODULE_15__.exportPdf)(current, Object.assign(Object.assign({}, f), { competence }), currentRow, reportMode);
         if (ticket !== generation.current) {
             URL.revokeObjectURL(result.url);
             return;
@@ -7853,27 +8264,27 @@ function Widget(props) {
     finally {
         setBusyPdf(false);
     } });
-    const frontGroups = (rows) => (0,_model__WEBPACK_IMPORTED_MODULE_12__.groupBy)(rows, 'sst_inspecao_frente', true).map(g => {
+    const frontGroups = (rows) => (0,_model__WEBPACK_IMPORTED_MODULE_13__.groupBy)(rows, 'sst_inspecao_frente', true).map(g => {
         var _a;
-        const parent = (_a = g.rows[0]) === null || _a === void 0 ? void 0 : _a.parent, raw = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(parent, 'sst_inspecao_frente');
-        const name = raw == null ? 'Sem frente informada' : (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.codeLabel)(bundle, 'sst_inspecao_frente', raw, parent === null || parent === void 0 ? void 0 : parent.layerId);
+        const parent = (_a = g.rows[0]) === null || _a === void 0 ? void 0 : _a.parent, raw = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(parent, 'sst_inspecao_frente');
+        const name = raw == null ? 'Sem frente informada' : (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.codeLabel)(bundle, 'sst_inspecao_frente', raw, parent === null || parent === void 0 ? void 0 : parent.layerId);
         return Object.assign(Object.assign({}, g), { displayLabel: name, fullLabel: name });
     });
-    const officialAll = contractScore, officialMonths = (contractScore === null || contractScore === void 0 ? void 0 : contractScore.months) || [], officialScore = (_c = month === null || month === void 0 ? void 0 : month.total) !== null && _c !== void 0 ? _c : null, officialTraffic = (0,_shared_management__WEBPACK_IMPORTED_MODULE_24__.executiveTraffic)(officialScore, cfg);
+    const officialAll = contractScore, officialMonths = (contractScore === null || contractScore === void 0 ? void 0 : contractScore.months) || [], officialScore = (_c = month === null || month === void 0 ? void 0 : month.total) !== null && _c !== void 0 ? _c : null, officialTraffic = (0,_shared_management__WEBPACK_IMPORTED_MODULE_25__.executiveTraffic)(officialScore, cfg);
     const showRecords = (rows, pageHint) => { var _a; const k = (_a = bundle === null || bundle === void 0 ? void 0 : bundle.layers.find(l => { var _a; return l.id === ((_a = rows[0]) === null || _a === void 0 ? void 0 : _a.layerId); })) === null || _a === void 0 ? void 0 : _a.kind; const target = pageHint || (k === 'documents' ? 'documents' : k === 'events' ? 'events' : tab === 'indicators' ? 'indicators' : 'inspections'); setTab(target); setSelected(undefined); setFocusPage(target); setFocusRecords(rows); if (target === 'documents' || target === 'events')
         setFilters(Object.assign(Object.assign({}, filters), { technician: '', front: '', type: '', status: '', group: '', responsible: '' })); };
     const matchingParents = new Set(occurrences.map(o => { var _a; return (_a = o.parent) === null || _a === void 0 ? void 0 : _a.key; }));
     const filterByChild = ['type', 'status', 'group', 'subtype', 'deadline', 'responsible'].some(k => filters[k]);
-    const inspected = inspections.filter(r => { const a = (0,_model__WEBPACK_IMPORTED_MODULE_12__.attendance)((0,_model__WEBPACK_IMPORTED_MODULE_12__.children)(r, allOcc)), critical = (0,_critical__WEBPACK_IMPORTED_MODULE_22__.criticalInspection)(r, allOcc), note = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_nota_sst_inspecao', 'nota_analise_sst')); if (filterByChild && !matchingParents.has(r.key))
+    const inspected = inspections.filter(r => { const a = (0,_model__WEBPACK_IMPORTED_MODULE_13__.attendance)((0,_model__WEBPACK_IMPORTED_MODULE_13__.children)(r, allOcc)), critical = (0,_critical__WEBPACK_IMPORTED_MODULE_23__.criticalInspection)(r, allOcc), note = (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_nota_sst_inspecao', 'nota_analise_sst')); if (filterByChild && !matchingParents.has(r.key))
         return false; if (noteFilter === 'missing' && note !== null || noteFilter === 'evaluated' && note === null || noteMin !== '' && (note === null || note < Number(noteMin)) || noteMax !== '' && (note === null || note > Number(noteMax)) || criticalFilter !== 'all' && !(criticalFilter === 'paralysis' ? critical.paralysis : criticalFilter === 'pending' ? critical.pulse : critical.severity === criticalFilter))
-        return false; const q = listMode === 'inspections' ? search.toLocaleLowerCase() : ''; return (!q || [(0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(r, 'inspections'), date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_inspecao_tecnico'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_inspecao_frente')].join(' ').toLocaleLowerCase().includes(q)) && (listMode !== 'inspections' || quick === 'all' || quick === 'complete' && a.total > 0 && a.percentage === 100 || quick === 'partial' && a.percentage > 0 && a.percentage < 100 || quick === 'pending' && a.percentage === 0 || quick === 'incomplete' && a.total > 0 && a.percentage < 100 || quick === 'without' && a.total === 0); });
+        return false; const q = listMode === 'inspections' ? search.toLocaleLowerCase() : ''; return (!q || [(0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(r, 'inspections'), date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_inspecao_tecnico'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_inspecao_frente')].join(' ').toLocaleLowerCase().includes(q)) && (listMode !== 'inspections' || quick === 'all' || quick === 'complete' && a.total > 0 && a.percentage === 100 || quick === 'partial' && a.percentage > 0 && a.percentage < 100 || quick === 'pending' && a.percentage === 0 || quick === 'incomplete' && a.total > 0 && a.percentage < 100 || quick === 'without' && a.total === 0); });
     const visibleParents = new Set(inspected.map(r => r.key));
     const parentFiltered = noteFilter !== 'all' || noteMin !== '' || noteMax !== '' || criticalFilter !== 'all' || (listMode === 'inspections' && (!!search || quick !== 'all'));
     const scopedOcc = parentFiltered ? occurrences.filter(o => { var _a; return visibleParents.has((_a = o.parent) === null || _a === void 0 ? void 0 : _a.key); }) : occurrences;
-    const scopedSummary = (0,_model__WEBPACK_IMPORTED_MODULE_12__.operationalSummary)(inspected, scopedOcc, bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt, allOcc);
-    const listOcc = scopedOcc.filter(r => listMode === 'pending' ? !(0,_model__WEBPACK_IMPORTED_MODULE_12__.isConcluded)(r) : listMode === 'done' ? (0,_model__WEBPACK_IMPORTED_MODULE_12__.isConcluded)(r) : true);
-    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("main", { className: "fo-app", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", { className: "fo-header", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-brand", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _brand__WEBPACK_IMPORTED_MODULE_15__.efficoHeader, alt: "EfficoGIS" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {}), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _shared_report_brand__WEBPACK_IMPORTED_MODULE_11__.falcaoLogo, alt: "Falc\u00E3o SST" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: ["FALC\u00C3O SST ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("i", { children: ["| PC ", cfg.contract.pc] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: cleanContract(cfg.contract.name) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-header-score traffic-' + officialTraffic, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["Nota da compet\u00EAncia \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.monthBR)(competence)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: fmt(officialScore) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: officialTraffic })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("nav", { "aria-label": "P\u00E1ginas do contrato", children: pages.map(([id, title, icon]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { "aria-current": tab === id ? 'page' : undefined, onClick: () => { setTab(id); setSelected(undefined); setFocusRecords(null); setFocusPage(''); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { "aria-hidden": "true", children: icon }), title] }, id)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-content", children: tab === 'monitoring' ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_monitoring__WEBPACK_IMPORTED_MODULE_20__.Monitoring, { config: cfg, filters: filters, officialScore: officialScore, traffic: officialTraffic }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-title", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h1", { children: (_d = pages.find(p => p[0] === tab)) === null || _d === void 0 ? void 0 : _d[1] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Gest\u00E3o di\u00E1ria de seguran\u00E7a e sa\u00FAde do trabalho \u00B7 PC ", cfg.contract.pc] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { "aria-label": "Tipo de relat\u00F3rio", value: reportMode, onChange: e => setReportMode(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "contract", children: "Relat\u00F3rio do contrato" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "occurrences", children: "Ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "treatments", children: "Tratativas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "productivity", children: "Produtividade" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: refresh, disabled: loading, children: "\u21BB Atualizar" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: "fo-primary", onClick: () => makePdf(), disabled: !bundle || busyPdf || !!invalidDates, children: busyPdf ? 'Preparando PDF…' : 'Gerar PDF' })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-filters", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Compet\u00EAncia institucional", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: competence, onChange: e => setFilters(Object.assign(Object.assign({}, filters), { competence: e.target.value })), children: competences.map(c => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: c, children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.monthBR)(c) }, c)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["De", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "date", value: displayedDates.start, "aria-invalid": !!invalidDates, onChange: e => changeDate('start', e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["At\u00E9", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "date", min: displayedDates.start, value: displayedDates.end, "aria-invalid": !!invalidDates, onChange: e => changeDate('end', e.target.value) })] }), [['technician', 'Técnico SST', options(allIns, 'sst_inspecao_tecnico')], ['front', 'Frente', options(allIns, 'sst_inspecao_frente')], ...(tab === 'inspections' ? [['type', 'Tipo', options(allOcc, 'tipo_ocorrencia')], ['status', 'Status', options(allOcc, 'sst_status')], ['group', 'Grupo SST', options(allOcc, 'sst_grupo')], ['subtype', 'Tipo específico', options(allOcc.filter(r => !filters.group || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_grupo') === filters.group), 'sst_tipo')], ['deadline', 'Prazo', Object.keys(_model__WEBPACK_IMPORTED_MODULE_12__.deadlineLabels)], ['responsible', 'Responsável pela correção', options(allOcc, 'sst_correcao_responsavel')]] : []), ...(tab === 'events' ? [['eventType', 'Tipo de evento', options(allEvt, 'tipo_evento')]] : []), ...(tab === 'documents' ? [['documentType', 'Tipo de documento', [...new Set(allDoc.flatMap(r => [(0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tipo_documento_g1'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tipo_documento_g2')].flatMap(v => String(v || '').split(/\s+/)).filter(Boolean)))]]] : [])].map(([key, label, values]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [label, (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: filters[key] || '', onChange: e => setFilters(Object.assign(Object.assign(Object.assign({}, filters), { [key]: e.target.value }), (key === 'group' ? { subtype: '' } : {}))), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "", children: "Todos" }), values.map((v) => { var _a; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: v, children: key === 'deadline' ? _model__WEBPACK_IMPORTED_MODULE_12__.deadlineLabels[v] : (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.codeLabel)(bundle, { technician: 'sst_inspecao_tecnico', front: 'sst_inspecao_frente', type: 'tipo_ocorrencia', status: 'sst_status', group: 'sst_grupo', subtype: 'sst_tipo', deadline: 'deadline', documentType: 'tipo_documento', eventType: 'tipo_evento', responsible: 'sst_correcao_responsavel' }[key], v, (_a = allIns[0]) === null || _a === void 0 ? void 0 : _a.layerId) }, v); })] })] }, key)), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setInvalidDates(null); setFilters(Object.assign(Object.assign({}, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.emptyFilters)()), { competence })); setQuick('all'); setSearch(''); setListMode('inspections'); setSelected(undefined); setFocusRecords(null); setNoteFilter('all'); setNoteMin(''); setNoteMax(''); setCriticalFilter('all'); }, children: "Limpar filtros operacionais" }), invalidDates && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { role: "alert", style: { flexBasis: '100%', color: '#b42318', background: '#fff4ed', padding: '8px' }, children: "A data final deve ser igual ou posterior \u00E0 inicial. Os indicadores mant\u00EAm o \u00FAltimo per\u00EDodo v\u00E1lido. Corrija as datas ou limpe os filtros para gerar o PDF." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["\u00DAltima atualiza\u00E7\u00E3o: ", bundle ? (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.dateBR)(bundle.loadedAt) : 'a consultar'] })] }), loading && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { role: "status", className: "fo-empty", children: "Consultando ArcGIS com sua conta\u2026" }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { role: "alert", className: "fo-error", children: error }), prepared && !prepared.inspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("a", { className: "fo-download", href: prepared.url, download: prepared.name, children: "Baixar PDF preparado" }), bundle && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [bundle.warnings.map(w => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: w }, w)), summary.unknownStatuses > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { className: "fo-notice", children: [summary.unknownStatuses, " ocorr\u00EAncia(s) com status fora do fluxo local. Somente ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "concluido" }), " conta como conclus\u00E3o."] }), tab === 'overview' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_17__.Overview, { institutionScore: contractScore, onNavigate: setTab, bundle: bundle, filters: institutionalFilters, inspections: inspections, occurrences: occurrences, documents: documents, events: events, allOccurrences: allOcc, allInspections: allIns, onRecords: showRecords, onSelect: openRecord, Panel: Panel, Kpis: Kpis, Line: Line, Bars: Bars, Map: _operational_map__WEBPACK_IMPORTED_MODULE_19__.OperationalMap }), tab === 'inspections' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-filters", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota SST", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: noteFilter, onChange: e => setNoteFilter(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "all", children: "Todas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "missing", children: "N\u00E3o avaliadas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "evaluated", children: "Avaliadas" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota m\u00EDnima", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0", max: "100", value: noteMin, onChange: e => setNoteMin(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota m\u00E1xima", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0", max: "100", value: noteMax, onChange: e => setNoteMax(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Criticidade", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: criticalFilter, onChange: e => setCriticalFilter(e.target.value), children: [["all", "Todas"], ["desvio", "Desvio"], ["incidente", "Incidente"], ["acidente", "Acidente"], ["fatalidade", "Fatalidade"], ["paralysis", "Paralisação"], ["pending", "Críticas pendentes"]].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Cart\u00F5es e gr\u00E1ficos seguem os filtros. Atendimento considera todas as ocorr\u00EAncias vinculadas \u00E0 inspe\u00E7\u00E3o. Cada registro usa sua pr\u00F3pria data. As abas de tratativas refinam apenas a lista." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Inspeções', value: scopedSummary.total }, { label: 'Atendidas (100%)', value: scopedSummary.complete }, { label: 'Parciais', value: scopedSummary.partial }, { label: 'Pendentes', value: scopedSummary.unattended }, { label: 'Ocorrências', value: scopedSummary.occurrences }, { label: 'Concluídas', value: scopedSummary.done }, { label: 'Pendentes de conclusão', value: scopedSummary.pending }, { label: 'Vencidas', value: scopedSummary.overdue }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Mapa de monitoramento geogr\u00E1fico SST", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_operational_map__WEBPACK_IMPORTED_MODULE_19__.OperationalMap, { bundle: bundle, inspections: inspected, occurrences: allOcc, displayOccurrences: scopedOcc, onSelect: openRecord, focusKey: selected === null || selected === void 0 ? void 0 : selected.key, config: cfg }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_17__.InspectionInsights, { bundle: bundle, filters: filters, inspections: inspected, occurrences: scopedOcc, onRecords: showRecords, onTechnician: (technician) => setFilters(Object.assign(Object.assign({}, filters), { technician })), Panel: Panel, Kpis: Kpis, Bars: Bars, Line: Line }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-tabs", children: [['inspections', 'Inspeções'], ['occurrences', 'Ocorrências'], ['pending', 'Tratativas pendentes'], ['done', 'Tratativas concluídas']].map(([id, title]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": listMode === id, onClick: () => setListMode(id), children: title }, id)) }), listMode !== 'inspections' ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(OccurrenceTable, { bundle: bundle, records: listOcc, onSelect: setSelected }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-central", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: 'Inspeções (' + inspected.length + ')', children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { className: "fo-full", "aria-label": "Buscar inspe\u00E7\u00E3o", placeholder: "C\u00F3digo, data, t\u00E9cnico ou frente", value: search, onChange: e => setSearch(e.target.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { className: "fo-full", value: quick, onChange: e => setQuick(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "all", children: "Todas as inspe\u00E7\u00F5es" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "pending", children: "Pendentes" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "partial", children: "Parcialmente atendidas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "complete", children: "Integralmente atendidas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "without", children: "Sem ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "incomplete", children: "Atendimento inferior a 100%" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-quick", children: [['Hoje', (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)(Date.now())], ['Últimos 7 dias', (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)(Date.now() - 6 * 86400000)], ['Mês atual', (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)(Date.now()).slice(0, 7) + '-01']].map(([title, start]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setFilters(Object.assign(Object.assign({}, filters), { start, end: (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)(Date.now()) })), children: title }, title)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-ins-list", children: [inspected.map(r => { const a = (0,_model__WEBPACK_IMPORTED_MODULE_12__.attendance)((0,_model__WEBPACK_IMPORTED_MODULE_12__.children)(r, allOcc)), c = (0,_critical__WEBPACK_IMPORTED_MODULE_22__.criticalInspection)(r, allOcc); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { className: ((selected === null || selected === void 0 ? void 0 : selected.key) === r.key ? 'selected ' : '') + (c.pulse ? 'fo-ins-critical ' : c.overdue ? 'fo-ins-overdue ' : c.complete ? 'fo-ins-done ' : c.unknown ? 'fo-ins-pending ' : a.total === 0 ? 'fo-ins-without ' : a.percentage > 0 ? 'fo-ins-partial ' : 'fo-ins-pending '), onClick: () => setSelected(r), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(r, 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Badge, { value: c.unknown ? 'Atendimento a verificar' : a.state })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [label(bundle, r, 'sst_inspecao_frente'), " \u00B7 ", label(bundle, r, 'sst_inspecao_tecnico')] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [a.total, " ocorr\u00EAncia(s)"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: c.unknown ? 'A verificar' : percent(a.percentage) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [c.paralysis ? '■ Paralisação · ' : '', c.complete ? '✓ Atendida · ' : '', c.overdue ? c.overdue + ' vencida(s) · ' : '', "Nota SST: ", fmt((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_nota_sst_inspecao'))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { max: 100, value: a.percentage || 0 })] }, r.key); }), !inspected.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, {})] })] }), selected ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters, onSelect: setSelected, onSaved: refresh, onPdf: makePdf, busyPdf: busyPdf, pdf: (prepared === null || prepared === void 0 ? void 0 : prepared.inspection) === selected.key ? prepared : undefined, pdfError: error }, selected.key) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ficha da inspe\u00E7\u00E3o", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Selecione uma inspe\u00E7\u00E3o para consultar ocorr\u00EAncias, fotografias e tratativas." }) })] }), listMode !== 'inspections' && selected && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters, onSelect: setSelected, onSaved: refresh, onPdf: makePdf, busyPdf: busyPdf, pdf: (prepared === null || prepared === void 0 ? void 0 : prepared.inspection) === selected.key ? prepared : undefined, pdfError: error }, selected.key)] }), tab === 'documents' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_editors__WEBPACK_IMPORTED_MODULE_16__.DocumentEditor, { bundle: bundle, onSaved: refresh }), (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.documentSummary)(documents).empty > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: "Existem avalia\u00E7\u00F5es com zero documentos. A nota 1000 segue o XLSForm e n\u00E3o comprova conformidade integral." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Avaliações documentais', value: documents.length }, { label: 'Não conformidade (%)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.documentSummary)(documents).percentage }, { label: 'Nota documental média', value: (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_10__.mean)(documents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'nota_analise_documental')))) }, { label: 'Itens analisados', value: documents.length && documents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_analisados')) !== null) ? documents.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_analisados')), 0) : null }, { label: 'Itens não conformes', value: documents.length && documents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_nao_conforme')) !== null) ? documents.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_nao_conforme')), 0) : null }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Irregularidades por tipo de documento", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_advanced_ui__WEBPACK_IMPORTED_MODULE_17__.irregularTypes)(documents) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Quantidade de avalia\u00E7\u00F5es que citaram o tipo, n\u00E3o identifica\u00E7\u00E3o individual de arquivos/colaboradores." })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Conformidade documental", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Hist\u00F3rico de avalia\u00E7\u00F5es agregadas do contrato. Documentos e colaboradores n\u00E3o s\u00E3o individualizados na origem; avalia\u00E7\u00F5es anteriores permanecem preservadas." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: documents, onSelect: setSelected, columns: [{ key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) }, { key: 'responsible', label: 'Responsável', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'responsavel_analise') }, { key: 'g1', label: 'Requisitos G1', value: (r) => label(bundle, r, 'tipo_documento_g1') }, { key: 'g2', label: 'Requisitos G2', value: (r) => label(bundle, r, 'tipo_documento_g2') }, { key: 'total', label: 'Analisados', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_analisados') }, { key: 'nc', label: 'Não conformes', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_nao_conforme') }, { key: 'note', label: 'Nota', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'nota_analise_documental') }, { key: 'notes', label: 'Observações', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_doc_observacoes') }] })] }), selected && ((_e = bundle.layers.find(l => l.id === selected.layerId)) === null || _e === void 0 ? void 0 : _e.kind) === 'documents' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters })] }), tab === 'events' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_editors__WEBPACK_IMPORTED_MODULE_16__.EventEditor, { bundle: bundle, onSaved: refresh }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Eventos registrados', value: events.length }, { label: 'Boas Práticas da competência', value: (_f = month === null || month === void 0 ? void 0 : month.practices) !== null && _f !== void 0 ? _f : null }, { label: 'Duração total (min)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.eventSummary)(events).duration }, { label: 'Participação média (%)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.eventSummary)(events).participation }, { label: 'Participantes registrados', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.eventSummary)(events).participants }, { label: 'DDS', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tipo_evento') === 'dds').length }, { label: 'Campanhas SST', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tipo_evento') === 'campanha_sst').length }, { label: 'Saúde mental', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tipo_evento') === 'saude_mental').length }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid two", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Eventos por categoria", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.groupBy)(events, 'tipo_evento').map(g => (Object.assign(Object.assign({}, g), { label: label(bundle, g.rows[0], 'tipo_evento') }))) }), (0,_analytics__WEBPACK_IMPORTED_MODULE_18__.eventSummary)(events).types.map(g => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [label(bundle, g.rows[0], 'tipo_evento'), ": ", fmt(g.points), " pontos"] }, g.label))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Evolu\u00E7\u00E3o dos eventos", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.byDay)(events) }) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Eventos do contrato", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: events, onSelect: setSelected, columns: [{ key: 'id', label: 'Código', value: (r) => (0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(r, 'events') }, { key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) }, { key: 'time', label: 'Horário', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'hora_evento') }, { key: 'type', label: 'Categoria', value: (r) => label(bundle, r, 'tipo_evento') }, { key: 'theme', label: 'Tema', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'tema') }, { key: 'duration', label: 'Duração (min)', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'duracao_evento') }, { key: 'workforce', label: 'Efetivo', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_efetito_pc') }, { key: 'partpct', label: 'Participação (%)', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'sst_evento_part_pct') }, { key: 'people', label: 'Participantes', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'total_colaboradores_presente') }, { key: 'note', label: 'Pontos antes do teto mensal', value: (r) => (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_10__.eventPoints)(r) }] }) }), selected && ((_g = bundle.layers.find(l => l.id === selected.layerId)) === null || _g === void 0 ? void 0 : _g.kind) === 'events' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters })] }), tab === 'indicators' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [month && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { style: { padding: '10px 14px', background: '#f2f5f7', color: '#253b46' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("strong", { children: ["Compet\u00EAncia do contrato \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.monthBR)(competence)] }), " \u00B7 ", (0,_assessment_status__WEBPACK_IMPORTED_MODULE_2__.assessmentStatus)(month).summary] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Nota da competência', value: officialScore }, { label: 'Boas Práticas', value: (_h = month === null || month === void 0 ? void 0 : month.practices) !== null && _h !== void 0 ? _h : null }, { label: 'Deflatores', value: (_j = month === null || month === void 0 ? void 0 : month.penalty) !== null && _j !== void 0 ? _j : null }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_financial_details__WEBPACK_IMPORTED_MODULE_3__.FinancialDetails, { bundle: bundle, occurrences: occurrences }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_risk_ui__WEBPACK_IMPORTED_MODULE_21__.RiskPanel, { bundle: bundle, storageScope: (_k = bundle.user) === null || _k === void 0 ? void 0 : _k.username, updatedAt: bundle.loadedAt, inspections: allIns, occurrences: allOcc, filters: filters, config: cfg, onRecords: showRecords }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Inspeções', value: summary.total }, { label: 'Ocorrências registradas', value: summary.occurrences }, { label: 'Tratativas concluídas', value: summary.done, sub: percent(summary.rate) + ' das ocorrências' }, { label: 'Tratativas pendentes', value: summary.pending }, { label: 'Dias desde o último acidente registrado', value: safety.days }, { label: 'Custo de acidentes informado', value: (0,_finance__WEBPACK_IMPORTED_MODULE_5__.moneyBR)(cost.total), sub: cost.coverage }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid two fo-diagnostic-context", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: 'Pirâmide de Bird — PC ' + cfg.contract.pc, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-bird", children: (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.bird)(occurrences).map((x, i) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { role: "button", tabIndex: 0, onClick: () => showRecords(occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.type)(r) === x.code)), onKeyDown: e => { if (e.key === 'Enter')
-                                                                    showRecords(occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.type)(r) === x.code)); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { style: { width: 40 + i * 20 + '%', background: ['#ae3e43', '#c76b6b', '#dab246', '#687B58'][i] }, children: x.count }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.codeLabel)(bundle, 'tipo_ocorrencia', x.code) })] }, x.code)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Quatro categorias oficiais; n\u00E3o inclui quase acidentes." })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ocorr\u00EAncias por frente", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: frontGroups(occurrences) }) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_17__.Diagnostic, { bundle: bundle, allOccurrences: allOcc, filters: filters, onRecords: showRecords, Panel: Panel, Kpis: Kpis, Line: Line }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Evolu\u00E7\u00E3o mensal das ocorr\u00EAncias", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-month-history", children: [...new Set(occurrences.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).slice(0, 7)))].sort().map(m => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => showRecords(occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).startsWith(m))), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.monthBR)(m) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).startsWith(m)).length, " ocorr\u00EAncias"] }), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.bird)(occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).startsWith(m))).map(x => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [(0,_presentation__WEBPACK_IMPORTED_MODULE_23__.codeLabel)(bundle, 'tipo_ocorrencia', x.code), ": ", x.count, " "] }, x.code))] }, m)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: [...new Set(occurrences.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).slice(0, 7)))].sort().map(m => ({ label: m, value: occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_12__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) || 0).startsWith(m)).length })) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid three", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Produtividade di\u00E1ria \u2014 conclus\u00F5es", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.byDay)(prod.completed, 'sst_correcao_em') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Evolu\u00E7\u00E3o do saldo de tratativas", children: (0,_model__WEBPACK_IMPORTED_MODULE_12__.backlog)(allOcc, filters.start, filters.end) === null ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Hist\u00F3rico insuficiente para reconstruir o saldo." }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.backlog)(allOcc, filters.start, filters.end) || [] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Produtividade e previs\u00E3o", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Média por dia útil', value: prod.rate }, { label: 'Saldo atual do contrato', value: prod.pending }, { label: 'Dias úteis estimados', value: prod.needed }, { label: 'Previsão', value: prod.eta ? (0,_presentation__WEBPACK_IMPORTED_MODULE_23__.dateBR)(prod.eta, false) : null }, { label: 'Tempo médio de atendimento (dias)', value: prod.averageDays }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [prod.missing > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("strong", { children: ["Previs\u00E3o e m\u00E9dia indispon\u00EDveis \u00B7 ", prod.missing, " conclus\u00E3o(\u00F5es) sem data de corre\u00E7\u00E3o. "] }), prod.rule] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid three", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Inspe\u00E7\u00F5es por dia", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.byDay)(inspections) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ocorr\u00EAncias por dia", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.byDay)(occurrences) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Pend\u00EAncias por frente", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: frontGroups(occurrences.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_12__.isConcluded)(r))) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Inspe\u00E7\u00F5es por t\u00E9cnico", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.groupBy)(inspections, 'sst_inspecao_tecnico') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Conclus\u00F5es por respons\u00E1vel", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_12__.groupBy)(prod.completed, 'sst_correcao_responsavel') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Seguran\u00E7a \u2014 hist\u00F3rico consultado", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Acidentes com afastamento', value: safety.withLeave }, { label: 'Acidentes sem afastamento', value: safety.withoutLeave }, { label: 'Dias de afastamento', value: safety.leaveDays }, { label: 'Maior intervalo observado sem acidentes', value: safety.record }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Aus\u00EAncia de registros n\u00E3o comprova aus\u00EAncia de acidentes. Recorde limitado ao hist\u00F3rico acess\u00EDvel." })] })] })] }), focusRecords && focusPage === tab && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Registros que comp\u00F5em o indicador", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setFocusRecords(null), children: "Limpar filtro do indicador" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: (0,_model__WEBPACK_IMPORTED_MODULE_12__.windowRows)(focusRecords, filters, ((_l = bundle.layers.find(l => { var _a; return l.id === ((_a = focusRecords[0]) === null || _a === void 0 ? void 0 : _a.layerId); })) === null || _l === void 0 ? void 0 : _l.kind) || 'occurrences'), onSelect: r => { setFocusRecords(null); openRecord(r); }, columns: [{ key: 'id', label: 'Código', value: (r) => { var _a; return (0,_model__WEBPACK_IMPORTED_MODULE_12__.presentationId)(r, ((_a = bundle.layers.find(l => l.id === r.layerId)) === null || _a === void 0 ? void 0 : _a.kind) || 'unknown'); } }, { key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.when)(r)) }, { key: 'text', label: 'Descrição', value: (r) => { var _a; return ((_a = bundle === null || bundle === void 0 ? void 0 : bundle.layers.find(l => l.id === r.layerId)) === null || _a === void 0 ? void 0 : _a.kind) === 'occurrences' ? (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_1__.occurrenceSummary)(r) : (0,_shared_domain__WEBPACK_IMPORTED_MODULE_9__.val)(r, 'obs_sst', 'tema', 'sst_atividade_executada', 'sst_doc_observacoes'); } }] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("footer", { children: ["Falc\u00E3o SST | EfficoGIS \u00B7 PC ", cfg.contract.pc, " \u00B7 ", bundle ? 'Atualização ' + date(bundle.loadedAt) : 'Autenticação ArcGIS necessária'] })] }) })] });
+    const scopedSummary = (0,_model__WEBPACK_IMPORTED_MODULE_13__.operationalSummary)(inspected, scopedOcc, bundle === null || bundle === void 0 ? void 0 : bundle.loadedAt, allOcc);
+    const listOcc = scopedOcc.filter(r => listMode === 'pending' ? !(0,_model__WEBPACK_IMPORTED_MODULE_13__.isConcluded)(r) : listMode === 'done' ? (0,_model__WEBPACK_IMPORTED_MODULE_13__.isConcluded)(r) : true);
+    return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("main", { className: "fo-app", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("header", { className: "fo-header", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-brand", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _brand__WEBPACK_IMPORTED_MODULE_16__.efficoHeader, alt: "EfficoGIS" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", {}), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("img", { src: _shared_report_brand__WEBPACK_IMPORTED_MODULE_12__.falcaoLogo, alt: "Falc\u00E3o SST" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: ["FALC\u00C3O SST ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("i", { children: ["| PC ", cfg.contract.pc] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: cleanContract(cfg.contract.name) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: 'fo-header-score traffic-' + officialTraffic, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["Nota da compet\u00EAncia \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.monthBR)(competence)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { children: fmt(officialScore) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: officialTraffic })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("nav", { "aria-label": "P\u00E1ginas do contrato", children: pages.map(([id, title, icon]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { "aria-current": tab === id ? 'page' : undefined, onClick: () => { setTab(id); setSelected(undefined); setFocusRecords(null); setFocusPage(''); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { "aria-hidden": "true", children: icon }), title] }, id)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-content", children: tab === 'monitoring' ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_monitoring__WEBPACK_IMPORTED_MODULE_21__.Monitoring, { config: cfg, filters: filters, officialScore: officialScore, traffic: officialTraffic }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-title", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("h1", { children: (_d = pages.find(p => p[0] === tab)) === null || _d === void 0 ? void 0 : _d[1] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: ["Gest\u00E3o di\u00E1ria de seguran\u00E7a e sa\u00FAde do trabalho \u00B7 PC ", cfg.contract.pc] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { "aria-label": "Tipo de relat\u00F3rio", value: reportMode, onChange: e => setReportMode(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "contract", children: "Relat\u00F3rio do contrato" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "occurrences", children: "Ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "treatments", children: "Tratativas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "productivity", children: "Produtividade" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: refresh, disabled: loading, children: "\u21BB Atualizar" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { className: "fo-primary", onClick: () => makePdf(), disabled: !bundle || busyPdf || !!invalidDates, children: busyPdf ? 'Preparando PDF…' : 'Gerar PDF' })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-filters", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Compet\u00EAncia institucional", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: competence, onChange: e => setFilters(Object.assign(Object.assign({}, filters), { competence: e.target.value })), children: competences.map(c => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: c, children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.monthBR)(c) }, c)) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["De", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "date", value: displayedDates.start, "aria-invalid": !!invalidDates, onChange: e => changeDate('start', e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["At\u00E9", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "date", min: displayedDates.start, value: displayedDates.end, "aria-invalid": !!invalidDates, onChange: e => changeDate('end', e.target.value) })] }), [['technician', 'Técnico SST', options(allIns, 'sst_inspecao_tecnico')], ['front', 'Frente', options(allIns, 'sst_inspecao_frente')], ...(tab === 'inspections' ? [['type', 'Tipo', options(allOcc, 'tipo_ocorrencia')], ['status', 'Status', options(allOcc, 'sst_status')], ['group', 'Grupo SST', options(allOcc, 'sst_grupo')], ['subtype', 'Tipo específico', options(allOcc.filter(r => !filters.group || (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_grupo') === filters.group), 'sst_tipo')], ['deadline', 'Prazo', Object.keys(_model__WEBPACK_IMPORTED_MODULE_13__.deadlineLabels)], ['responsible', 'Responsável pela correção', options(allOcc, 'sst_correcao_responsavel')]] : []), ...(tab === 'events' ? [['eventType', 'Tipo de evento', options(allEvt, 'tipo_evento')]] : []), ...(tab === 'documents' ? [['documentType', 'Tipo de documento', [...new Set(allDoc.flatMap(r => [(0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tipo_documento_g1'), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tipo_documento_g2')].flatMap(v => String(v || '').split(/\s+/)).filter(Boolean)))]]] : [])].map(([key, label, values]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: [label, (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: (key === "responsible" ? (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.personKey)(filters[key]) : filters[key]) || '', onChange: e => setFilters(Object.assign(Object.assign(Object.assign({}, filters), { [key]: e.target.value }), (key === 'group' ? { subtype: '' } : {}))), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "", children: "Todos" }), values.map((v) => { var _a; return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: v, children: key === 'deadline' ? _model__WEBPACK_IMPORTED_MODULE_13__.deadlineLabels[v] : (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.codeLabel)(bundle, { technician: 'sst_inspecao_tecnico', front: 'sst_inspecao_frente', type: 'tipo_ocorrencia', status: 'sst_status', group: 'sst_grupo', subtype: 'sst_tipo', deadline: 'deadline', documentType: 'tipo_documento', eventType: 'tipo_evento', responsible: 'sst_correcao_responsavel' }[key], v, (_a = allIns[0]) === null || _a === void 0 ? void 0 : _a.layerId) }, v); })] })] }, key)), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => { setInvalidDates(null); setFilters(Object.assign(Object.assign({}, (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.emptyFilters)()), { competence })); setQuick('all'); setSearch(''); setListMode('inspections'); setSelected(undefined); setFocusRecords(null); setNoteFilter('all'); setNoteMin(''); setNoteMax(''); setCriticalFilter('all'); }, children: "Limpar filtros operacionais" }), invalidDates && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("strong", { role: "alert", style: { flexBasis: '100%', color: '#b42318', background: '#fff4ed', padding: '8px' }, children: "A data final deve ser igual ou posterior \u00E0 inicial. Os indicadores mant\u00EAm o \u00FAltimo per\u00EDodo v\u00E1lido. Corrija as datas ou limpe os filtros para gerar o PDF." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: ["\u00DAltima atualiza\u00E7\u00E3o: ", bundle ? (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.dateBR)(bundle.loadedAt) : 'a consultar'] })] }), loading && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { role: "status", className: "fo-empty", children: "Consultando ArcGIS com sua conta\u2026" }), error && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { role: "alert", className: "fo-error", children: error }), prepared && !prepared.inspection && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("a", { className: "fo-download", href: prepared.url, download: prepared.name, children: "Baixar PDF preparado" }), bundle && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [bundle.warnings.map(w => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: w }, w)), summary.unknownStatuses > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { className: "fo-notice", children: [summary.unknownStatuses, " ocorr\u00EAncia(s) com status fora do fluxo local. Somente ", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: "concluido" }), " conta como conclus\u00E3o."] }), tab === 'overview' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_18__.Overview, { institutionScore: contractScore, onNavigate: setTab, bundle: bundle, filters: institutionalFilters, inspections: inspections, occurrences: occurrences, documents: documents, events: events, allOccurrences: allOcc, allInspections: allIns, onRecords: showRecords, onSelect: openRecord, Panel: Panel, Kpis: Kpis, Line: Line, Bars: Bars, Map: _operational_map__WEBPACK_IMPORTED_MODULE_20__.OperationalMap }), tab === 'inspections' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-filters", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota SST", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { value: noteFilter, onChange: e => setNoteFilter(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "all", children: "Todas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "missing", children: "N\u00E3o avaliadas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "evaluated", children: "Avaliadas" })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota m\u00EDnima", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0", max: "100", value: noteMin, onChange: e => setNoteMin(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Nota m\u00E1xima", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { type: "number", min: "0", max: "100", value: noteMax, onChange: e => setNoteMax(e.target.value) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("label", { children: ["Criticidade", (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("select", { value: criticalFilter, onChange: e => setCriticalFilter(e.target.value), children: [["all", "Todas"], ["desvio", "Desvio"], ["incidente", "Incidente"], ["acidente", "Acidente"], ["fatalidade", "Fatalidade"], ["paralysis", "Paralisação"], ["pending", "Críticas pendentes"]].map(([k, l]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: k, children: l }, k)) })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Cart\u00F5es e gr\u00E1ficos seguem os filtros. Atendimento considera todas as ocorr\u00EAncias vinculadas \u00E0 inspe\u00E7\u00E3o. Cada registro usa sua pr\u00F3pria data. As abas de tratativas refinam apenas a lista." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Inspeções', value: scopedSummary.total }, { label: 'Atendidas (100%)', value: scopedSummary.complete }, { label: 'Parciais', value: scopedSummary.partial }, { label: 'Pendentes', value: scopedSummary.unattended }, { label: 'Ocorrências', value: scopedSummary.occurrences }, { label: 'Concluídas', value: scopedSummary.done }, { label: 'Pendentes de conclusão', value: scopedSummary.pending }, { label: 'Vencidas', value: scopedSummary.overdue }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Mapa de monitoramento geogr\u00E1fico SST", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_operational_map__WEBPACK_IMPORTED_MODULE_20__.OperationalMap, { bundle: bundle, inspections: inspected, occurrences: allOcc, displayOccurrences: scopedOcc, onSelect: openRecord, focusKey: selected === null || selected === void 0 ? void 0 : selected.key, config: cfg }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_18__.InspectionInsights, { bundle: bundle, filters: filters, inspections: inspected, occurrences: scopedOcc, onRecords: showRecords, onTechnician: (technician) => setFilters(Object.assign(Object.assign({}, filters), { technician })), Panel: Panel, Kpis: Kpis, Bars: Bars, Line: Line }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-tabs", children: [['inspections', 'Inspeções'], ['occurrences', 'Ocorrências'], ['pending', 'Tratativas pendentes'], ['done', 'Tratativas concluídas']].map(([id, title]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { "aria-pressed": listMode === id, onClick: () => setListMode(id), children: title }, id)) }), listMode !== 'inspections' ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(OccurrenceTable, { bundle: bundle, records: listOcc, onSelect: setSelected }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-central", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: 'Inspeções (' + inspected.length + ')', children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("input", { className: "fo-full", "aria-label": "Buscar inspe\u00E7\u00E3o", placeholder: "C\u00F3digo, data, t\u00E9cnico ou frente", value: search, onChange: e => setSearch(e.target.value) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("select", { className: "fo-full", value: quick, onChange: e => setQuick(e.target.value), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "all", children: "Todas as inspe\u00E7\u00F5es" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "pending", children: "Pendentes" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "partial", children: "Parcialmente atendidas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "complete", children: "Integralmente atendidas" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "without", children: "Sem ocorr\u00EAncias" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("option", { value: "incomplete", children: "Atendimento inferior a 100%" })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-quick", children: [['Hoje', (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)(Date.now())], ['Últimos 7 dias', (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)(Date.now() - 6 * 86400000)], ['Mês atual', (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)(Date.now()).slice(0, 7) + '-01']].map(([title, start]) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setFilters(Object.assign(Object.assign({}, filters), { start, end: (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)(Date.now()) })), children: title }, title)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-ins-list", children: [inspected.map(r => { const a = (0,_model__WEBPACK_IMPORTED_MODULE_13__.attendance)((0,_model__WEBPACK_IMPORTED_MODULE_13__.children)(r, allOcc)), c = (0,_critical__WEBPACK_IMPORTED_MODULE_23__.criticalInspection)(r, allOcc); return (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { className: ((selected === null || selected === void 0 ? void 0 : selected.key) === r.key ? 'selected ' : '') + (c.pulse ? 'fo-ins-critical ' : c.overdue ? 'fo-ins-overdue ' : c.complete ? 'fo-ins-done ' : c.unknown ? 'fo-ins-pending ' : a.total === 0 ? 'fo-ins-without ' : a.percentage > 0 ? 'fo-ins-partial ' : 'fo-ins-pending '), onClick: () => setSelected(r), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(r, 'inspections') }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Badge, { value: c.unknown ? 'Atendimento a verificar' : a.state })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [label(bundle, r, 'sst_inspecao_frente'), " \u00B7 ", label(bundle, r, 'sst_inspecao_tecnico')] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [a.total, " ocorr\u00EAncia(s)"] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("b", { children: ["Atendimento \u00B7 ", c.unknown ? 'A verificar' : percent(a.percentage)] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [c.paralysis ? '■ Paralisação · ' : '', c.complete ? '✓ Atendida · ' : '', c.overdue ? c.overdue + ' vencida(s) · ' : '', "Avalia\u00E7\u00E3o SST \u00B7 ", (0,_display_info__WEBPACK_IMPORTED_MODULE_1__.assessment)(r)] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("progress", { "aria-label": "Atendimento das ocorr\u00EAncias", max: 100, value: a.percentage || 0 })] }, r.key); }), !inspected.length && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, {})] })] }), selected ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters, onSelect: setSelected, onSaved: refresh, onPdf: makePdf, busyPdf: busyPdf, pdf: (prepared === null || prepared === void 0 ? void 0 : prepared.inspection) === selected.key ? prepared : undefined, pdfError: error }, selected.key) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ficha da inspe\u00E7\u00E3o", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Selecione uma inspe\u00E7\u00E3o para consultar ocorr\u00EAncias, fotografias e tratativas." }) })] }), listMode !== 'inspections' && selected && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters, onSelect: setSelected, onSaved: refresh, onPdf: makePdf, busyPdf: busyPdf, pdf: (prepared === null || prepared === void 0 ? void 0 : prepared.inspection) === selected.key ? prepared : undefined, pdfError: error }, selected.key)] }), tab === 'documents' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_editors__WEBPACK_IMPORTED_MODULE_17__.DocumentEditor, { bundle: bundle, onSaved: refresh }), (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.documentSummary)(documents).empty > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { className: "fo-notice", children: "Existem avalia\u00E7\u00F5es com zero documentos. A nota 1000 segue o XLSForm e n\u00E3o comprova conformidade integral." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Avaliações documentais', value: documents.length }, { label: 'Não conformidade (%)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.documentSummary)(documents).percentage }, { label: 'Nota documental média', value: (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_11__.mean)(documents.map(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'nota_analise_documental')))) }, { label: 'Itens analisados', value: documents.length && documents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_analisados')) !== null) ? documents.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_analisados')), 0) : null }, { label: 'Itens não conformes', value: documents.length && documents.every(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_nao_conforme')) !== null) ? documents.reduce((s, r) => s + (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.number)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_nao_conforme')), 0) : null }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Irregularidades por tipo de documento", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_advanced_ui__WEBPACK_IMPORTED_MODULE_18__.irregularTypes)(documents) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Quantidade de avalia\u00E7\u00F5es que citaram o tipo, n\u00E3o identifica\u00E7\u00E3o individual de arquivos/colaboradores." })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Conformidade documental", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("p", { children: "Hist\u00F3rico de avalia\u00E7\u00F5es agregadas do contrato. Documentos e colaboradores n\u00E3o s\u00E3o individualizados na origem; avalia\u00E7\u00F5es anteriores permanecem preservadas." }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: documents, onSelect: setSelected, columns: [{ key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) }, { key: 'responsible', label: 'Responsável', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'responsavel_analise') }, { key: 'g1', label: 'Requisitos G1', value: (r) => label(bundle, r, 'tipo_documento_g1') }, { key: 'g2', label: 'Requisitos G2', value: (r) => label(bundle, r, 'tipo_documento_g2') }, { key: 'total', label: 'Analisados', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_analisados') }, { key: 'nc', label: 'Não conformes', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_nao_conforme') }, { key: 'note', label: 'Nota', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'nota_analise_documental') }, { key: 'notes', label: 'Observações', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_doc_observacoes') }] })] }), selected && ((_e = bundle.layers.find(l => l.id === selected.layerId)) === null || _e === void 0 ? void 0 : _e.kind) === 'documents' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters })] }), tab === 'events' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_editors__WEBPACK_IMPORTED_MODULE_17__.EventEditor, { bundle: bundle, onSaved: refresh }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Eventos registrados', value: events.length }, { label: 'Boas Práticas da competência', value: (_f = month === null || month === void 0 ? void 0 : month.practices) !== null && _f !== void 0 ? _f : null }, { label: 'Duração total (min)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.eventSummary)(events).duration }, { label: 'Participação média (%)', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.eventSummary)(events).participation }, { label: 'Participantes registrados', value: (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.eventSummary)(events).participants }, { label: 'DDS', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tipo_evento') === 'dds').length }, { label: 'Campanhas SST', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tipo_evento') === 'campanha_sst').length }, { label: 'Saúde mental', value: events.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tipo_evento') === 'saude_mental').length }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid two", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Eventos por categoria", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.groupBy)(events, 'tipo_evento').map(g => (Object.assign(Object.assign({}, g), { label: label(bundle, g.rows[0], 'tipo_evento') }))) }), (0,_analytics__WEBPACK_IMPORTED_MODULE_19__.eventSummary)(events).types.map(g => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { children: [label(bundle, g.rows[0], 'tipo_evento'), ": ", fmt(g.points), " pontos"] }, g.label))] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Evolu\u00E7\u00E3o dos eventos", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.byDay)(events) }) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Eventos do contrato", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: events, onSelect: setSelected, columns: [{ key: 'id', label: 'Código', value: (r) => (0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(r, 'events') }, { key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) }, { key: 'time', label: 'Horário', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'hora_evento') }, { key: 'type', label: 'Categoria', value: (r) => label(bundle, r, 'tipo_evento') }, { key: 'theme', label: 'Tema', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'tema') }, { key: 'duration', label: 'Duração (min)', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'duracao_evento') }, { key: 'workforce', label: 'Efetivo', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_efetito_pc') }, { key: 'partpct', label: 'Participação (%)', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'sst_evento_part_pct') }, { key: 'people', label: 'Participantes', value: (r) => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'total_colaboradores_presente') }, { key: 'note', label: 'Pontos antes do teto mensal', value: (r) => (0,_shared_scoring__WEBPACK_IMPORTED_MODULE_11__.eventPoints)(r) }] }) }), selected && ((_g = bundle.layers.find(l => l.id === selected.layerId)) === null || _g === void 0 ? void 0 : _g.kind) === 'events' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(RecordDetail, { bundle: bundle, row: selected, filters: filters })] }), tab === 'indicators' && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.Fragment, { children: [month && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("p", { style: { padding: '10px 14px', background: '#f2f5f7', color: '#253b46' }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("strong", { children: ["Compet\u00EAncia do contrato \u00B7 ", (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.monthBR)(competence)] }), " \u00B7 ", (0,_assessment_status__WEBPACK_IMPORTED_MODULE_3__.assessmentStatus)(month).summary] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Nota da competência', value: officialScore }, { label: 'Boas Práticas', value: (_h = month === null || month === void 0 ? void 0 : month.practices) !== null && _h !== void 0 ? _h : null }, { label: 'Deflatores', value: (_j = month === null || month === void 0 ? void 0 : month.penalty) !== null && _j !== void 0 ? _j : null }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_financial_details__WEBPACK_IMPORTED_MODULE_4__.FinancialDetails, { bundle: bundle, occurrences: occurrences }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_risk_ui__WEBPACK_IMPORTED_MODULE_22__.RiskPanel, { bundle: bundle, storageScope: (_k = bundle.user) === null || _k === void 0 ? void 0 : _k.username, updatedAt: bundle.loadedAt, inspections: allIns, occurrences: allOcc, filters: filters, config: cfg, onRecords: showRecords }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Inspeções', value: summary.total }, { label: 'Ocorrências registradas', value: summary.occurrences }, { label: 'Tratativas concluídas', value: summary.done, sub: percent(summary.rate) + ' das ocorrências' }, { label: 'Tratativas pendentes', value: summary.pending }, { label: 'Dias desde o último acidente registrado', value: safety.days }, { label: 'Custo de acidentes informado', value: (0,_finance__WEBPACK_IMPORTED_MODULE_6__.moneyBR)(cost.total), sub: cost.coverage }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid two fo-diagnostic-context", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: 'Pirâmide de Bird — PC ' + cfg.contract.pc, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-bird", children: (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.bird)(occurrences).map((x, i) => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { role: "button", tabIndex: 0, onClick: () => showRecords(occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.type)(r) === x.code)), onKeyDown: e => { if (e.key === 'Enter')
+                                                                    showRecords(occurrences.filter(r => (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.type)(r) === x.code)); }, children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { style: { width: 40 + i * 20 + '%', background: ['#ae3e43', '#c76b6b', '#dab246', '#687B58'][i] }, children: x.count }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("span", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.codeLabel)(bundle, 'tipo_ocorrencia', x.code) })] }, x.code)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Quatro categorias oficiais; n\u00E3o inclui quase acidentes." })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ocorr\u00EAncias por frente", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: frontGroups(occurrences) }) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(_advanced_ui__WEBPACK_IMPORTED_MODULE_18__.Diagnostic, { bundle: bundle, allOccurrences: allOcc, filters: filters, onRecords: showRecords, Panel: Panel, Kpis: Kpis, Line: Line }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Evolu\u00E7\u00E3o mensal das ocorr\u00EAncias", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("div", { className: "fo-month-history", children: [...new Set(occurrences.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).slice(0, 7)))].sort().map(m => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("button", { onClick: () => showRecords(occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).startsWith(m))), children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("b", { children: (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.monthBR)(m) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("span", { children: [occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).startsWith(m)).length, " ocorr\u00EAncias"] }), (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.bird)(occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).startsWith(m))).map(x => (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [(0,_presentation__WEBPACK_IMPORTED_MODULE_24__.codeLabel)(bundle, 'tipo_ocorrencia', x.code), ": ", x.count, " "] }, x.code))] }, m)) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: [...new Set(occurrences.map(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).slice(0, 7)))].sort().map(m => ({ label: m, value: occurrences.filter(r => (0,_model__WEBPACK_IMPORTED_MODULE_13__.dateKey)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.ms)((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) || 0).startsWith(m)).length })) })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid three", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Produtividade di\u00E1ria \u2014 conclus\u00F5es", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.byDay)(prod.completed, 'sst_correcao_em') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Evolu\u00E7\u00E3o do saldo de tratativas", children: (0,_model__WEBPACK_IMPORTED_MODULE_13__.backlog)(allOcc, filters.start, filters.end) === null ? (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Empty, { children: "Hist\u00F3rico insuficiente para reconstruir o saldo." }) : (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Line, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.backlog)(allOcc, filters.start, filters.end) || [] }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Produtividade e previs\u00E3o", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Média por dia útil', value: prod.rate }, { label: 'Saldo atual do contrato', value: prod.pending }, { label: 'Dias úteis estimados', value: prod.needed }, { label: 'Previsão', value: prod.eta ? (0,_presentation__WEBPACK_IMPORTED_MODULE_24__.dateBR)(prod.eta, false) : null }, { label: 'Tempo médio de atendimento (dias)', value: prod.averageDays }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("small", { children: [prod.missing > 0 && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("strong", { children: ["Previs\u00E3o e m\u00E9dia indispon\u00EDveis \u00B7 ", prod.missing, " conclus\u00E3o(\u00F5es) sem data de corre\u00E7\u00E3o. "] }), prod.rule] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("div", { className: "fo-grid three", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Inspe\u00E7\u00F5es por dia", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.byDay)(inspections) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Ocorr\u00EAncias por dia", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.byDay)(occurrences) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Pend\u00EAncias por frente", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: frontGroups(occurrences.filter(r => !(0,_model__WEBPACK_IMPORTED_MODULE_13__.isConcluded)(r))) }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Inspe\u00E7\u00F5es por t\u00E9cnico", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.groupBy)(inspections, 'sst_inspecao_tecnico') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Panel, { title: "Conclus\u00F5es por respons\u00E1vel", children: (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Bars, { data: (0,_model__WEBPACK_IMPORTED_MODULE_13__.groupBy)(prod.completed, 'sst_correcao_responsavel') }) }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Seguran\u00E7a \u2014 hist\u00F3rico consultado", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Kpis, { items: [{ label: 'Acidentes com afastamento', value: safety.withLeave }, { label: 'Acidentes sem afastamento', value: safety.withoutLeave }, { label: 'Dias de afastamento', value: safety.leaveDays }, { label: 'Maior intervalo observado sem acidentes', value: safety.record }] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("small", { children: "Aus\u00EAncia de registros n\u00E3o comprova aus\u00EAncia de acidentes. Recorde limitado ao hist\u00F3rico acess\u00EDvel." })] })] })] }), focusRecords && focusPage === tab && (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)(Panel, { title: "Registros que comp\u00F5em o indicador", children: [(0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)("button", { onClick: () => setFocusRecords(null), children: "Limpar filtro do indicador" }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsx)(Table, { rows: (0,_model__WEBPACK_IMPORTED_MODULE_13__.windowRows)(focusRecords, filters, ((_l = bundle.layers.find(l => { var _a; return l.id === ((_a = focusRecords[0]) === null || _a === void 0 ? void 0 : _a.layerId); })) === null || _l === void 0 ? void 0 : _l.kind) || 'occurrences'), onSelect: r => { setFocusRecords(null); openRecord(r); }, columns: [{ key: 'id', label: 'Código', value: (r) => { var _a; return (0,_model__WEBPACK_IMPORTED_MODULE_13__.presentationId)(r, ((_a = bundle.layers.find(l => l.id === r.layerId)) === null || _a === void 0 ? void 0 : _a.kind) || 'unknown'); } }, { key: 'date', label: 'Data', value: (r) => date((0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.when)(r)) }, { key: 'text', label: 'Descrição', value: (r) => { var _a; return ((_a = bundle === null || bundle === void 0 ? void 0 : bundle.layers.find(l => l.id === r.layerId)) === null || _a === void 0 ? void 0 : _a.kind) === 'occurrences' ? (0,_shared_occurrence_info__WEBPACK_IMPORTED_MODULE_2__.occurrenceSummary)(r) : (0,_shared_domain__WEBPACK_IMPORTED_MODULE_10__.val)(r, 'obs_sst', 'tema', 'sst_atividade_executada', 'sst_doc_observacoes'); } }] })] })] }), (0,_emotion_react_jsx_runtime__WEBPACK_IMPORTED_MODULE_0__.jsxs)("footer", { children: ["Falc\u00E3o SST | EfficoGIS \u00B7 PC ", cfg.contract.pc, " \u00B7 ", bundle ? 'Atualização ' + date(bundle.loadedAt) : 'Autenticação ArcGIS necessária'] })] }) })] });
 }
 
 })();
