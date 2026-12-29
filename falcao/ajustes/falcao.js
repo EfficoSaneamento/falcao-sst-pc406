@@ -301,7 +301,7 @@
      O DOM do widget não é alterado: só um botão e um painel são acrescentados, e a troca é feita por CSS
      (atributo data-fx-olhos no <html>). A página recebe o login do app para não pedir de novo. */
 
-  var OLHOS_URL = noAjuste('../olhos/?embutido=1');
+  var OLHOS_URL = noAjuste('../olhos/?embutido=1&v=op06-12');
   var PORTAL_REST = 'https://efficoutilities.maps.arcgis.com/sharing/rest';
   function navFalcao(app) { return app.querySelector('.fo-header nav'); }
   function passarSessao() {

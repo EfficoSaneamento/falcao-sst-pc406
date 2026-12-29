@@ -1,0 +1,13 @@
+Olhos do Falcão — componentes para inferência no navegador
+
+model.onnx — construction-ppe-safety, mancalazure, best.onnx sem alteração.
+https://huggingface.co/mancalazure/construction-ppe-safety/tree/70cc801710f246765f70ada7248d9560ec749bb2
+Licença indicada pelo distribuidor: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+O arquivo exportado inclui metadados Ultralytics AGPL-3.0 https://ultralytics.com/license
+
+vision.onnx — CLIP ViT-B/32, OpenAI, conversão quantizada de Xenova.
+https://huggingface.co/Xenova/clip-vit-base-patch32/tree/6b7c523703ae26e39be4b03774966f8571c7f523
+CLIP-LICENSE.txt (MIT). labels.json contém vetores de texto gerados localmente para a revisão de EPI.
+
+ONNX Runtime Web 1.22.0, Microsoft, ONNX-LICENSE.txt (MIT).
+https://github.com/microsoft/onnxruntime/tree/v1.22.0

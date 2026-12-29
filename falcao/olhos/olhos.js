@@ -145,7 +145,7 @@
       .forEach(function (x) { k.appendChild(el('div', { classe: 'ol-kpi' }, [el('span', { texto: x[0] }), el('strong', { texto: String(x[1]) })])); });
     var f = $('ol-faixa-ia');
     f.hidden = !!estado.sugestoes;
-    if (!estado.sugestoes) f.textContent = 'A análise automática por IA ainda não está ativa. Revise as fotos e registre as ocorrências que identificar; as sugestões aparecerão aqui quando a IA for ligada.';
+    if (!estado.sugestoes) f.textContent = 'IA local experimental · Abra uma foto para verificar possíveis desvios de EPI. A avaliação é do técnico.';
   }
 
   function inspecaoVisivel(i) {
@@ -229,7 +229,7 @@
   function desenharVisor() {
     var i = estado.insp, f = i._fotos[estado.fotoIdx];
     var img = $('ol-img'); img.removeAttribute('src'); img.alt = 'Foto ' + (estado.fotoIdx + 1) + ' da inspeção da obra ' + (i.sst_codigo_obra || '');
-    urlFoto(1, i.objectid, f).then(function (u) { if (i._fotos[estado.fotoIdx] === f) img.src = u; }).catch(tratarErro);
+    urlFoto(1, i.objectid, f).then(function (u) { if (sec.isConnected && estado.insp === i && i._fotos[estado.fotoIdx] === f) { img.src = u; if (!estado.sugestoes) RevisaoLocal.abrir(sec,img,i,f); } }).catch(tratarErro);
     $('ol-contador').textContent = (estado.fotoIdx + 1) + ' de ' + i._fotos.length;
     $('ol-ant').hidden = $('ol-prox').hidden = i._fotos.length < 2;
     var p = limpar($('ol-painel'));
@@ -239,7 +239,7 @@
     // sugestões da IA
     var sec = el('section', { classe: 'ol-bloco' }, [el('h3', { texto: 'Sugestões da IA' })]);
     var sugs = sugestoesDaFoto(i, f).filter(function (s) { return s.origem !== 'tecnico'; });
-    if (!estado.sugestoes) sec.appendChild(el('p', { classe: 'ol-nota', texto: 'A análise automática ainda não está ativa. Registre abaixo o que você identificar.' }));
+    if (!estado.sugestoes) { document.getElementById('ia-marcas')?.remove(); }
     else if (!sugs.length) sec.appendChild(el('p', { classe: 'ol-nota', texto: 'A IA ainda não analisou esta foto ou não encontrou desvios.' }));
     sugs.forEach(function (s) { sec.appendChild(cartaoSugestao(i, f, s)); });
     p.appendChild(sec);
