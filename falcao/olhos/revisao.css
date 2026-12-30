@@ -36,9 +36,7 @@
 .ia-info summary{cursor:pointer;font-weight:600}
 .ia-done .ia-num{background:#e5f4ef;color:var(--sea)}
 .ia-done .ol-nota{margin:0;overflow-wrap:anywhere}
-#ia-marcas>div{border-radius:6px}
 #ia-marcas:has(.ia-ativo)>div:not(.ia-ativo){opacity:.12}
-#ia-marcas>.ia-ativo{box-shadow:0 0 0 2px white,0 0 0 5px #143249!important;z-index:2}
 .ol-nav,.ol-contador,.ol-fechar{z-index:3}
 @media(max-width:430px){.ol-visor-painel:has(.ia-ui){padding:14px}.ia-card{padding:10px}.ia-actions .ol-bt{padding:7px}}
 .ia-comentario,.ia-registro{flex:1 0 100%;min-width:0;display:grid;gap:5px;margin:0 0 5px;font-size:13px;font-weight:600;color:var(--ink)}
@@ -50,3 +48,12 @@
 .ia-sync,.ia-conflito:not(:empty){font-size:12px;background:#f1f5f7;color:#344e60;margin:8px 0;padding:8px;border-radius:7px;overflow-wrap:anywhere}
 .ia-conflito:not(:empty){background:#fff3d9;color:#764300;white-space:pre-wrap}
 .ia-sync button{margin:0 4px}
+.ia-ignorados .ia-card{margin-top:8px;opacity:.75}
+.ol-visor-foto{overflow:hidden}
+#ol-img{transition:transform .25s ease}
+#ia-marcas{transition:left .25s ease,top .25s ease,width .25s ease,height .25s ease}
+#ia-marcas>div{border-width:1.5px!important;border-radius:8px;box-shadow:0 0 0 1px #0003!important;opacity:.65}
+#ia-marcas>.ia-ativo{border-width:2.5px!important;box-shadow:0 0 0 1px #0006!important;opacity:1;z-index:2}
+.ol-nav,.ol-fechar{background:rgba(15,29,38,.65)}
+.ol-nav:hover,.ol-fechar:hover{background:rgba(15,29,38,.9)}
+@media(prefers-reduced-motion:reduce){#ol-img,#ia-marcas{transition:none}}

@@ -33,6 +33,63 @@ const RevisaoLocal = (() => {
     }
     return kept
   }
+  // Pessoas localizadas pelo detector (classe 5), para saber de quem é cada faixa.
+  function pessoas({data},w,h){
+    const norm=(v,l)=>Math.max(0,Math.min(1,(v-(640-l)/2)/l)),lista=[]
+    for(let k=0;k<8400;k++){
+      const v=j=>data[j*8400+k]
+      if(v(9)>=.25)lista.push({score:v(9),x:norm(v(0)-v(2)/2,w),y:norm(v(1)-v(3)/2,h),r:norm(v(0)+v(2)/2,w),b:norm(v(1)+v(3)/2,h)})
+    }
+    const area=p=>(p.r-p.x)*(p.b-p.y),unicas=[]
+    for(const p of lista.sort((p,o)=>o.score-p.score)){
+      if(!unicas.some(o=>{const i=comum(p,o);return i/(area(p)+area(o)-i)>.6}))unicas.push(p)
+    }
+    return unicas
+  }
+  const comum=(p,o)=>Math.max(0,Math.min(p.r,o.r)-Math.max(p.x,o.x))*Math.max(0,Math.min(p.b,o.b)-Math.max(p.y,o.y))
+  // Faixa refletiva verde-limão no uniforme: procura tiras alongadas dessa cor no tronco, nas mangas e na barra da camisa.
+  // Calibrado com fotos do PC 406. Na dúvida devolve false e a sugestão de colete continua.
+  function temFaixa(img,a,gente=[]){
+    const W=img.naturalWidth,H=img.naturalHeight,m=.12,mx=.35,my=.3,aw=a.r-a.x,ah=a.b-a.y
+    const bw=aw*W,bh=ah*H,q=200/(Math.max(bw,bh)*(1+2*m)),menor=Math.min(bw,bh)*(1+2*m)*q
+    const area=p=>(p.r-p.x)*(p.b-p.y),dentro=(p,X,Y)=>X>=p.x&&X<=p.r&&Y>=p.y&&Y<=p.b
+    const donos=gente.filter(p=>comum(a,p)>.7*area(a)).sort((p,o)=>area(p)-area(o)),dono=donos[0]
+    const outros=gente.filter(p=>!donos.includes(p))
+    const cv=document.createElement('canvas')
+    const w=cv.width=Math.max(1,Math.round(bw*(1+2*mx)*q)),h=cv.height=Math.max(1,Math.round(bh*(1+2*my)*q))
+    const c=cv.getContext('2d',{willReadFrequently:true})
+    c.drawImage(img,a.x*W-bw*mx,a.y*H-bh*my,bw*(1+2*mx),bh*(1+2*my),0,0,w,h)
+    const d=c.getImageData(0,0,w,h).data,mask=new Uint8Array(w*h)
+    for(let k=0;k<w*h;k++){
+      const r=d[4*k],g=d[4*k+1],b=d[4*k+2],max=Math.max(r,g,b),dif=max-Math.min(r,g,b)
+      if(max<115||dif/max<.27||max===b&&max!==g&&max!==r)continue
+      const matiz=60*(max===g?2+(b-r)/dif:(g-b)/dif)
+      if(matiz<56||matiz>110)continue
+      const x=k%w,X=a.x+aw*((x+.5)/w*(1+2*mx)-mx),Y=a.y+ah*(((k-x)/w+.5)/h*(1+2*my)-my)
+      const tronco=X>=a.x&&X<=a.r&&Y>=a.y-ah*m&&Y<=a.b+ah*m
+      // fora do tronco, só vale o que está na mesma pessoa e não pertence a um colega ao lado
+      if(tronco||dono&&Y>=a.y+ah*.2&&dentro(dono,X,Y)&&!outros.some(p=>dentro(p,X,Y)))mask[k]=1
+    }
+    const pilha=[]
+    for(let k0=0;k0<w*h;k0++){
+      if(mask[k0]!==1)continue
+      mask[k0]=2;pilha.push(k0)
+      let n=0,sx=0,sy=0,xx=0,yy=0,xy=0
+      while(pilha.length){
+        const k=pilha.pop(),x=k%w,y=(k-x)/w
+        n++;sx+=x;sy+=y;xx+=x*x;yy+=y*y;xy+=x*y
+        for(let Y=Math.max(0,y-2);Y<=Math.min(h-1,y+2);Y++)for(let X=Math.max(0,x-2);X<=Math.min(w-1,x+2);X++){
+          const v=Y*w+X
+          if(mask[v]===1){mask[v]=2;pilha.push(v)}
+        }
+      }
+      if(n<20)continue
+      const cx=sx/n,cy=sy/n,A=xx/n-cx*cx,B=yy/n-cy*cy,C=xy/n-cx*cy,D=Math.sqrt((A-B)**2/4+C*C)
+      const comprimento=Math.sqrt(12*((A+B)/2+D)),largura=Math.sqrt(12*Math.max(.08,(A+B)/2-D))
+      if(comprimento/largura>=2.5&&comprimento/menor>=.15)return true
+    }
+    return false
+  }
   let vision,labels
   const versao='clip-vit-base-patch32@6b7c5237-v1'
   function interpretar(scores,capacete){
@@ -86,6 +143,7 @@ const RevisaoLocal = (() => {
   async function abrir(sec,img,i,f){
     observer?.disconnect()
     document.getElementById('ia-marcas')?.remove()
+    img.style.transform=''
     const user=()=>OlhosDados.sessao()?.usuario
     const tecnico=user()
     function add(p,tag,text,cls='ol-nota'){
@@ -141,7 +199,13 @@ const RevisaoLocal = (() => {
       fila=job.catch(()=>{})
       const out=await job
       if(!atual())return
-      const pontos=detectar(out,w,h)
+      const coords=p=>[p.x,p.y,p.r,p.b].map(v=>Math.round(v*640)).join()
+      const decidido=a=>!historico||historico.some(d=>d.ponto?.epi===a.epi&&coords(d.ponto)===coords(a))
+      const detectados=detectar(out,w,h)
+      const gente=pessoas(out,w,h)
+      const pontos=detectados.filter(a=>a.epi!=='colete de segurança'||decidido(a)||!temFaixa(img,a,gente))
+      const dispensados=detectados.length-pontos.length
+      if(dispensados)add(sec,'p','Faixa refletiva identificada no uniforme: '+(dispensados===1?'1 sugestão de colete dispensada.':dispensados+' sugestões de colete dispensadas.'))
 
       const heads=detectar(out,w,h,true)
       msg.textContent=(pontos.length?'Confira os pontos de EPI. ':'Sem alertas do detector inicial. ')+(heads.length?'Analisando protetor auricular e jugular…':'Sem cabeça localizada. Confira protetor auricular e jugular manualmente.')
@@ -167,7 +231,48 @@ const RevisaoLocal = (() => {
         b.onclick=()=>selecionar(k)
         return b
       })
-      function selecionar(k){ sec.querySelector('.ia-focus[aria-pressed=true]')?.click()
+      // Itens descartados ou não visíveis saem da lista e ficam recolhidos no fim do painel
+      const restantes=[total,manual]
+      let ignorados
+      function ignorar(card,k){
+        if(ignorados?.contains(card))return
+        const group=card.closest('.ia-group')
+        if(!ignorados){ignorados=document.createElement('details');ignorados.className='ia-info ia-ignorados';add(ignorados,'summary','','');panels[1].after(ignorados)}
+        ignorados.append(card)
+        ignorados.firstChild.textContent='Itens ignorados ('+(ignorados.children.length-1)+')'
+        if(group&&!group.querySelector('.ia-card')){group.hidden=true;if(ampliado?.group===group)ampliar(null)
+          const lista=[...panels[k].children].filter(g=>!g.hidden);if(lista[0]&&!lista.some(g=>g.open))lista[0].open=true}
+        buttons[k].firstElementChild.textContent=String(--restantes[k])
+        buttons[k].disabled=!restantes[k]
+        tabs.hidden=!restantes[0]&&!restantes[1]
+        if(tabs.hidden){panels.forEach(p=>{p.hidden=true});msg.textContent='Nenhum item pendente nesta foto. Revise também o restante da imagem.'}
+        else if(!restantes[k]&&!panels[k].hidden)selecionar(1-k)
+      }
+      // Zoom na foto principal: aproxima a área do recorte e leva as marcações junto
+      let ampliado=null,base
+      function enquadrar(){
+        const alvo=ampliado?.area,{x,y,w,h}=base
+        let s=1,dx=0,dy=0
+        if(alvo){
+          const p=img.parentElement
+          s=Math.max(1,Math.min(6,.92*p.clientWidth/((alvo.r-alvo.x)*w),.92*p.clientHeight/((alvo.b-alvo.y)*h)))
+          dx=p.clientWidth/2-x-(alvo.x+alvo.r)/2*w*s
+          dy=p.clientHeight/2-y-(alvo.y+alvo.b)/2*h*s
+          img.style.transformOrigin=(x-img.offsetLeft)+'px '+(y-img.offsetTop)+'px'
+        }
+        img.style.transform=alvo?'translate('+dx+'px,'+dy+'px) scale('+s+')':''
+        // a camada muda de tamanho em vez de escala, para a linha das marcações continuar fina
+        Object.assign(layer.style,{left:x+dx+'px',top:y+dy+'px',width:w*s+'px',height:h*s+'px'})
+      }
+      function ampliar(novo){
+        if(ampliado===novo)return
+        if(ampliado){ampliado.group.classList.remove('ampliado');ampliado.zoom.textContent='Ampliar recorte'}
+        ampliado=novo
+        if(novo){novo.group.classList.add('ampliado');novo.zoom.textContent='Reduzir recorte'}
+        enquadrar()
+      }
+      function selecionar(k){ if(ampliado)ampliar(null)
+        sec.querySelector('.ia-focus[aria-pressed=true]')?.click()
         panels.forEach((p,i)=>{p.hidden=i!==k;buttons[i].setAttribute('aria-pressed',String(i===k))})
         msg.textContent=k?'Confira os recortes. Se faltar detalhe, marque “Não visível”.':heads.length?'Confira cada ponto na foto antes de decidir.':'Confira protetor e jugular manualmente. Nenhuma cabeça localizada.'
       }
@@ -185,7 +290,8 @@ const RevisaoLocal = (() => {
       function resize(){
         const s=Math.min(img.clientWidth/img.naturalWidth,img.clientHeight/img.naturalHeight)
         const width=img.naturalWidth*s,height=img.naturalHeight*s
-        Object.assign(layer.style,{left:img.offsetLeft+(img.clientWidth-width)/2+'px',top:img.offsetTop+(img.clientHeight-height)/2+'px',width:width+'px',height:height+'px'})
+        base={x:img.offsetLeft+(img.clientWidth-width)/2,y:img.offsetTop+(img.clientHeight-height)/2,w:width,h:height}
+        enquadrar()
       }
       observer=new ResizeObserver(resize);observer.observe(img);observer.observe(img.parentElement);resize()
       for(const [n,a] of pontos.entries()){
@@ -193,8 +299,7 @@ const RevisaoLocal = (() => {
         const key=[tecnico,i.globalid,String(f.id),hash,a.complementar?modelo+versao:modelo,a.epi,...[a.x,a.y,a.r,a.b].map(x=>Math.round(x*640))]
         const mark=add(layer,'div','','')
         mark.style.cssText='position:absolute;border:3px solid #ffbf27;box-shadow:0 0 0 1px #222;left:'+a.x*100+'%;top:'+a.y*100+'%;width:'+(a.r-a.x)*100+'%;height:'+(a.b-a.y)*100+'%'
-        add(mark,'b',String(n+1),'').style.cssText='background:#ffbf27;color:#142432;padding:2px 5px'
-        if(a.complementar){mark.style.borderColor='#67ccff';if(!a.recorte)mark.firstChild.style.cssText+=';position:absolute;right:0;top:0'}
+        if(a.complementar)mark.style.borderColor='#67ccff'
         const panel=panels[Number(!!a.incerto)]
         let parent=panel
         if(a.complementar){
@@ -202,7 +307,7 @@ const RevisaoLocal = (() => {
           const id=recorte+'-'+!!a.incerto
           if(!grupos.has(id)){
             const group=add(panel,'details','','ia-group')
-            group.open=!panel.children[1]
+            group.open=![...panel.children].some(g=>g!==group&&!g.hidden)
             const head=add(group,'summary','','')
             const canvas=mini.cloneNode()
             canvas.getContext('2d').drawImage(mini,0,0)
@@ -212,27 +317,27 @@ const RevisaoLocal = (() => {
             add(text,'small','Conferência de EPI','')
             const zoom=add(group,'button','Ampliar recorte','ia-zoom')
             zoom.type='button'
-            zoom.onclick=()=>{
-              const grande=group.classList.toggle('ampliado')
-              zoom.textContent=grande?'Reduzir recorte':'Ampliar recorte'
-            }
+            const vista={group,zoom,area:{x:a.x,y:a.y,r:a.r,b:a.b}}
+            zoom.onclick=()=>ampliar(ampliado===vista?null:vista)
+            group.ontoggle=()=>{if(!group.open&&ampliado===vista)ampliar(null)}
             grupos.set(id,group)
           }
           parent=grupos.get(id)
+          parent.hidden=false
         }
         const card=add(parent,'article','','ia-card'+(a.complementar?' ia-extra':''))
         const title=add(card,'div','','ia-title')
-        add(title,'span',String(n+1),'ia-num')
         const content=add(title,'div','','')
         add(content,'strong',a.epi[0].toUpperCase()+a.epi.slice(1),'')
         const desc=a.incerto?(a.original.split('(')[1]||'').replace(').',''):a.complementar?a.original.split(' — ')[1]:'Possível ausência'
         add(content,'small',desc.charAt(0).toUpperCase()+desc.slice(1),'')
         const focus=add(title,'button','◎','ia-focus')
         focus.type='button'
-        focus.setAttribute('aria-label','Destacar ponto '+(n+1)+' na foto')
+        focus.setAttribute('aria-label','Destacar '+a.epi+' na foto')
         focus.title='Destacar na foto'
         focus.onclick=()=>{
           const active=mark.classList.contains('ia-ativo')
+          if(!active&&ampliado&&!ampliado.group.contains(card))ampliar(null)
           layer.querySelectorAll('.ia-ativo').forEach(e=>e.classList.remove('ia-ativo'))
           sec.querySelectorAll('.ia-focus').forEach(e=>e.setAttribute('aria-pressed','false'))
           mark.classList.toggle('ia-ativo',!active)
@@ -253,6 +358,7 @@ const RevisaoLocal = (() => {
             add(registro,'strong','Comentário do técnico','')
             add(registro,'p',d.comentario,'')
           }
+          if(mark.hidden)ignorar(card,Number(!!a.incerto))
         }
         let saved
         try{saved=await banco(key)||await banco(key.map((v,j)=>j===3?anterior:v))}catch{add(actions,'p','Histórico indisponível. Aprovação bloqueada.');continue}
@@ -302,5 +408,5 @@ const RevisaoLocal = (() => {
       equipe.sync()
     }catch(e){msg.textContent='Análise local indisponível. Revise manualmente.';console.warn('IA local',e.message)}
   }
-  return {abrir,detectar,banco,interpretar}
+  return {abrir,detectar,banco,interpretar,pessoas,temFaixa}
 })()
